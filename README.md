@@ -6,7 +6,7 @@
 >
 > Cite: Priya Life Science (2026). LUSMID 0.1, public draft. https://doi.org/10.5281/zenodo.25329179
 >
-> The web page priyalifescience.com/lusmid is not open yet.
+> Web page: https://priyalifescience.com/lusmid
 
 **LUSMID: an open data standard for AI-ready GMP records.** Designed to support work under EU GMP Annex 22 (draft).
 
