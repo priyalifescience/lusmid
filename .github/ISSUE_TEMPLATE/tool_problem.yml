@@ -1,0 +1,22 @@
+name: Problem with the tool
+description: The lusmid command stops, or gives a result that looks wrong
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "**Never post real GMP records, client data, patient data or staff data.** Show the problem with a made-up example."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations: {required: true}
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and output
+      render: text
+  - type: input
+    id: system
+    attributes:
+      label: System and Python version
+      placeholder: "Windows 11, Python 3.12"

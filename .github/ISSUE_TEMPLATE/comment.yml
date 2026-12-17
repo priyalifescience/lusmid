@@ -1,0 +1,22 @@
+name: Comment on the draft standard
+description: Suggest a change, ask a question or point out a mistake in the standard or the guides
+labels: ["comment"]
+body:
+  - type: markdown
+    attributes:
+      value: "**Never post real GMP records, client data, patient data or staff data.** Use made-up examples. For comments in confidence, write to info@priyalifescience.com."
+  - type: input
+    id: where
+    attributes:
+      label: Document and section
+      placeholder: "Standard, section 6.17"
+    validations: {required: true}
+  - type: textarea
+    id: comment
+    attributes:
+      label: Your comment
+    validations: {required: true}
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed wording (optional)

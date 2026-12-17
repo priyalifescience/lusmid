@@ -1,12 +1,81 @@
-# lusmid: self-check tool for LUSMID data packages (public draft)
+<p align="center">
+  <a href="https://priyalifescience.com/lusmid"><img src="docs/img/lusmid-banner.png" alt="LUSMID: an open data standard for AI-ready GMP records, by Priya Life Science" width="100%"></a>
+</p>
+
+<h1 align="center">LUSMID</h1>
+
+<p align="center">
+  <b>Check your pharma data before AI uses it.</b><br>
+  A free, open draft standard and an offline self-check tool for AI-ready GMP records.<br>
+  By <a href="https://priyalifescience.com"><b>Priya Life Science</b></a>.
+</p>
+
+<p align="center">
+  <a href="https://priyalifescience.com/lusmid"><img alt="Website" src="https://img.shields.io/badge/website-priyalifescience.com/lusmid-86BC24?style=for-the-badge&labelColor=111111"></a>
+  <a href="docs/LUSMID_Full_Guide_0.1.pdf"><img alt="Read the Full Guide" src="https://img.shields.io/badge/read-Full%20Guide-86BC24?style=for-the-badge&labelColor=111111"></a>
+  <a href="docs/LUSMID_Standard_0.1.pdf"><img alt="Read the Standard" src="https://img.shields.io/badge/read-Standard-86BC24?style=for-the-badge&labelColor=111111"></a>
+  <a href="../../releases"><img alt="Download the release" src="https://img.shields.io/badge/download-release%200.1-86BC24?style=for-the-badge&labelColor=111111"></a>
+  <a href="https://doi.org/10.5281/zenodo.25329179"><img alt="DOI 10.5281/zenodo.25329179" src="https://img.shields.io/badge/DOI-10.5281/zenodo.25329179-1682D4?style=for-the-badge&labelColor=111111"></a>
+  <a href="https://www.kaggle.com/datasets/sreepriyaprasannan/lusmid-ai-ready-gmp-data"><img alt="Kaggle: dataset" src="https://img.shields.io/badge/kaggle-dataset-20BEFF?style=for-the-badge&labelColor=111111&logo=kaggle&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="https://priyalifescience.com/lusmid/standard"><img alt="Status: public draft 0.1" src="https://img.shields.io/badge/status-public%20draft%200.1-86BC24?style=flat-square&labelColor=111111"></a>
+  <a href="LICENSE"><img alt="Code licence: Apache 2.0" src="https://img.shields.io/badge/code-Apache%202.0-86BC24?style=flat-square&labelColor=111111"></a>
+  <a href="#licence"><img alt="Standard licence: CC BY 4.0" src="https://img.shields.io/badge/standard-CC%20BY%204.0-86BC24?style=flat-square&labelColor=111111"></a>
+  <a href="#install"><img alt="Python 3.10 or later" src="https://img.shields.io/badge/python-3.10%2B-86BC24?style=flat-square&labelColor=111111&logo=python&logoColor=white"></a>
+  <img alt="Works offline" src="https://img.shields.io/badge/works-offline-86BC24?style=flat-square&labelColor=111111">
+</p>
+
+<p align="center">
+  <a href="#documents">Documents</a> ·
+  <a href="#the-four-levels">The four levels</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#try-it-on-the-examples">Try it</a> ·
+  <a href="real_data_test/README.md">Real-data test</a> ·
+  <a href="#known-limits">Known limits</a> ·
+  <a href="#who-makes-lusmid">Who makes it</a>
+</p>
 
 > **Public draft 0.1, December 2026.** A self-check, not a certification. No authority has reviewed or endorsed it. Please send comments: see [CONTRIBUTING.md](CONTRIBUTING.md).
->
-> Start here: [Full Guide](docs/LUSMID_Full_Guide_0.1.pdf) · [Standard](docs/LUSMID_Standard_0.1.pdf) · [Guide for contract manufacturers](docs/LUSMID_Contract_Manufacturers_Guide_0.1.pdf) · [Local AI setup](docs/LUSMID_Local_AI_Setup_Guide_0.1.pdf) · [Real-data test](real_data_test/README.md)
->
-> Cite: Priya Life Science (2026). LUSMID 0.1, public draft. https://doi.org/10.5281/zenodo.25329179
->
-> Web page: https://priyalifescience.com/lusmid
+
+<table align="center">
+<tr>
+<td align="center" width="25%"><h2>236</h2><sub>numbered requirements</sub></td>
+<td align="center" width="25%"><h2>96</h2><sub>automatic checks</sub></td>
+<td align="center" width="25%"><h2>3,330,058</h2><sub>rows of open data in <a href="real_data_test/README.md">our own test</a></sub></td>
+<td align="center" width="25%"><h2>0</h2><sub>network calls by the checker</sub></td>
+</tr>
+</table>
+
+## Documents
+
+| Document | What it is for | Read | Edit |
+|---|---|:---:|:---:|
+| **Standard** | The rules: 236 numbered requirements | [![PDF](https://img.shields.io/badge/open-PDF-86BC24?style=flat-square&labelColor=111111)](docs/LUSMID_Standard_0.1.pdf) | [![Word](https://img.shields.io/badge/get-Word-86BC24?style=flat-square&labelColor=111111)](docs/LUSMID_Standard_0.1.docx) |
+| **Full Guide** | Start here: what LUSMID is and how to use it, step by step | [![PDF](https://img.shields.io/badge/open-PDF-86BC24?style=flat-square&labelColor=111111)](docs/LUSMID_Full_Guide_0.1.pdf) | [![Word](https://img.shields.io/badge/get-Word-86BC24?style=flat-square&labelColor=111111)](docs/LUSMID_Full_Guide_0.1.docx) |
+| **Guide for contract manufacturers** | For CDMOs and contract labs that hold client data | [![PDF](https://img.shields.io/badge/open-PDF-86BC24?style=flat-square&labelColor=111111)](docs/LUSMID_Contract_Manufacturers_Guide_0.1.pdf) | [![Word](https://img.shields.io/badge/get-Word-86BC24?style=flat-square&labelColor=111111)](docs/LUSMID_Contract_Manufacturers_Guide_0.1.docx) |
+| **Local AI Setup Guide** | How to run a language model on your own computer | [![PDF](https://img.shields.io/badge/open-PDF-86BC24?style=flat-square&labelColor=111111)](docs/LUSMID_Local_AI_Setup_Guide_0.1.pdf) | [![Word](https://img.shields.io/badge/get-Word-86BC24?style=flat-square&labelColor=111111)](docs/LUSMID_Local_AI_Setup_Guide_0.1.docx) |
+| **Real-data test** | What we tested, and what the tool missed | [Open](real_data_test/README.md) | |
+| **Legal notices** | Terms, liability and third-party licences | [Open](LEGAL_NOTICES.md) · [Third parties](THIRD_PARTY_NOTICES.md) | |
+
+## The four levels
+
+Each level includes the ones before it. Stop where it is useful.
+
+```mermaid
+flowchart LR
+  A["<b>Level 1</b><br>Described<br>28 checks"] --> B["<b>Level 2</b><br>Traceable<br>34 checks"] --> C["<b>Level 3</b><br>AI-ready<br>23 checks<br><i>provisional</i>"] --> D["<b>Level 3+C</b><br>Module C<br>11 checks<br><i>provisional</i>"]
+  classDef g fill:#86BC24,stroke:#111111,color:#111111
+  classDef p fill:#F4F5F1,stroke:#111111,color:#111111,stroke-dasharray:4 3
+  class A,B g
+  class C,D p
+```
+
+Provisional means that version 0.1 gives advice at Levels 3 and 3+C. It never confirms more than Level 2. A separate fail-safe
+[use gate](#use-gate-fail-safe) stays closed until the AI use is declared and answered for.
+
+## About the tool
 
 **LUSMID: an open data standard for AI-ready GMP records.** Designed to support work under EU GMP Annex 22 (draft).
 
@@ -592,3 +661,34 @@ Priya Life Science approves you, your product or your data.
 The software, schemas and shapes in this repository are under the Apache License 2.0 (`LICENSE`). The text of the LUSMID
 standard is under CC BY 4.0. The fictional example data is CC0 1.0. Stored third-party vocabularies and schemas keep
 their own terms: see `THIRD_PARTY_NOTICES.md`.
+
+## Who makes LUSMID
+
+LUSMID is made in Ireland by [Priya Life Science](https://priyalifescience.com), a life-science publisher founded by
+**Sreepriya Prasannan**, Founder & Editor.
+
+<p>
+  <a href="https://github.com/priyalifescience"><img alt="Sreepriya Prasannan on GitHub" src="https://img.shields.io/badge/GitHub-Sreepriya%20Prasannan-86BC24?style=for-the-badge&labelColor=111111&logo=github&logoColor=white"></a>
+  <a href="https://www.kaggle.com/sreepriyaprasannan"><img alt="Sreepriya Prasannan on Kaggle" src="https://img.shields.io/badge/Kaggle-sreepriyaprasannan-20BEFF?style=for-the-badge&labelColor=111111&logo=kaggle&logoColor=white"></a>
+  <a href="https://priyalifescience.com/about"><img alt="About Priya Life Science" src="https://img.shields.io/badge/about-Priya%20Life%20Science-86BC24?style=for-the-badge&labelColor=111111"></a>
+</p>
+
+| More from Priya Life Science | |
+|---|---|
+| [Airmid Éireann](https://github.com/priyalifescience/airmed) | Ireland's open pharma data: 95 open datasets |
+| [Ireland Clinical Trials Performance Index](https://github.com/priyalifescience/ireland-trials-index) | Ireland and 10 European countries compared |
+| [Private AI server kit](https://github.com/priyalifescience/private-ai-server-kit) | Run a private, local AI server in a small life-science company |
+| [EU GMP Annex 22 explained](https://priyalifescience.com/guides/eu-gmp-annex-22) | Our free guide to the draft, section by section |
+
+Comments and corrections: use the [forms](../../issues/new/choose) or write to info@priyalifescience.com.
+
+---
+
+<p align="center">
+  <img src="docs/img/lusmid-icon.svg" alt="LUSMID icon" width="56"><br>
+  <a href="https://priyalifescience.com/lusmid"><b>priyalifescience.com/lusmid</b></a> ·
+  <a href="https://priyalifescience.com/lusmid/standard">Standard</a> ·
+  <a href="https://priyalifescience.com/lusmid/guides">Guides</a> ·
+  <a href="https://priyalifescience.com/lusmid/proof">Test results</a> ·
+  <a href="https://priyalifescience.com/lusmid/legal">Legal</a>
+</p>
