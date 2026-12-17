@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/lusmid/schemas/0.1/retention.schema.json",
+  "title": "LUSMID 0.1 evidence/retention.json (DRAFT, IRI proposed only)",
+  "description": "Spec text 0.9, clause 6.9 (R6-15, R6-16): one entry per retention class in use, as flat fields. retain_until is the maximum over evidence/retention_inputs.csv. Used by P2-RET-01 (and P3C-RET-01 at 3+C).",
+  "type": "object",
+  "required": ["$schema", "entries"],
+  "properties": {
+    "$schema": { "const": "https://w3id.org/lusmid/schemas/0.1/retention.schema.json" },
+    "entries": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/entry" } }
+  },
+  "$defs": {
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "entry": {
+      "type": "object",
+      "required": ["retention_class", "product_type", "basis", "retain_until", "read_only", "location_class", "last_restore_test"],
+      "properties": {
+        "retention_class": { "enum": ["batch_record_commercial", "batch_record_imp", "batch_record_special",
+                                      "ma_supporting_raw", "process_validation_raw", "ai_test_evidence", "site_defined"] },
+        "product_type": { "enum": ["commercial", "imp", "atmp", "blood_plasma", "other"] },
+        "basis": { "type": "string", "minLength": 1, "description": "label of the preset or the site rule (R6-16: presets are labelled draft values)" },
+        "retain_until": { "$ref": "#/$defs/date" },
+        "read_only": { "type": "boolean" },
+        "location_class": { "type": "string", "minLength": 1 },
+        "last_restore_test": { "$ref": "#/$defs/date" },
+        "site_period": { "type": "string", "description": "batch_record_special / site_defined: period entered by the site" },
+        "legal_basis": { "type": "string", "description": "batch_record_special: legal basis of the period" },
+        "physical_test_object_sets": {
+          "type": "array",
+          "description": "ai_test_evidence (Module C, R6-15): one set per location of retained physical test objects, wherever physical_object_id is used. Build decision (build/spec_issues_P42.md): {location_ref, ids, retain_until}; the IDs are test IDs, so the sets live in the sealed test package's retention.json and `lusmid seal` drops them from the development copy.",
+          "items": {
+            "type": "object",
+            "required": ["location_ref", "ids", "retain_until"],
+            "properties": {
+              "location_ref": { "type": "string", "minLength": 1 },
+              "ids": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+              "retain_until": { "$ref": "#/$defs/date" }
+            }
+          }
+        },
+        "restore_test_interval_days": {
+          "type": "integer", "minimum": 1,
+          "description": "ai_test_evidence (P3C-RET-01): the interval within which the site requires a restore test, in days (build decision, build/spec_issues_P42.md)"
+        }
+      },
+      "allOf": [
+        { "if": { "properties": { "retention_class": { "enum": ["batch_record_special", "site_defined"] } } },
+          "then": { "required": ["site_period"] } },
+        { "if": { "properties": { "retention_class": { "const": "batch_record_special" } } },
+          "then": { "required": ["legal_basis"] } }
+      ]
+    }
+  }
+}

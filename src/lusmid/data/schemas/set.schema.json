@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/lusmid/schemas/0.1/set.schema.json",
+  "title": "LUSMID 0.1 evidence/set.json (DRAFT, IRI proposed only)",
+  "description": "Spec text 0.9, R4-19 and R6-43 (4.7, 6.14.1): the development package of a package set lists the sealed test package's canonical hash and the split.json hash. Written by `lusmid seal`. Build decisions (build/spec_issues_P42.md): `sealed_test_package.canonical_hash` is the sealed hash, i.e. the canonical hash (R5-08) of the sealed test package's descriptor with the resources of the test-run outputs (evidence/test_usage_log.csv, evidence/predictions.parquet) left out, so outputs added in the custody environment after the test plan was approved do not break the binding; when no test-run output is listed it equals the canonical hash. `split_json_sha256` is the sha256 of the bytes of evidence/split.json, which both members carry unchanged. `test_records` is the number of test records sealed (a count, never IDs). `sealed_with` names the tool that sealed the set. The development package's own canonical hash cannot be listed here (the file is inside it, R5-08).",
+  "type": "object",
+  "required": ["$schema", "development_package", "sealed_test_package", "split_json_sha256"],
+  "properties": {
+    "$schema": { "const": "https://w3id.org/lusmid/schemas/0.1/set.schema.json" },
+    "development_package": {
+      "type": "object",
+      "required": ["name"],
+      "properties": { "name": { "type": "string", "minLength": 1 } }
+    },
+    "sealed_test_package": {
+      "type": "object",
+      "required": ["name", "canonical_hash"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "canonical_hash": { "$ref": "#/$defs/sha256hex" },
+        "dataset_version": { "type": "string", "minLength": 1 },
+        "test_records": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "split_json_sha256": { "$ref": "#/$defs/sha256hex" },
+    "split_tables": {
+      "type": "object",
+      "description": "Build decision P53-B1 (build/spec_issues_P53_B.md): the files of the split tables at seal time, each {path, sha256}. `full`: the full package's split tables (their list hash, sorted '<sha256>  <path>' lines, is split.json dataset_hash); `development` and `sealed_test`: each member's filtered split tables. The sealed test package's seal activity repeats the development entries, so they are bound by the sealed hash. P3C-SEP-01 checks them in the set run.",
+      "required": ["full", "development", "sealed_test"],
+      "properties": {
+        "full": { "$ref": "#/$defs/tableList" },
+        "development": { "$ref": "#/$defs/tableList" },
+        "sealed_test": { "$ref": "#/$defs/tableList" }
+      }
+    },
+    "sealed_with": { "type": "string", "minLength": 1 }
+  },
+  "$defs": {
+    "sha256hex": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "tableList": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "sha256"],
+        "properties": {
+          "path": { "type": "string", "minLength": 1 },
+          "sha256": { "$ref": "#/$defs/sha256hex" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1389 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileProperty": "cr:fileProperty",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0",
+    "https://w3id.org/lusmid/spec/0.1"
+  ],
+  "name": "Fictional tablet plant: QC, batch, historian and deviation records (LUSMID Level 2 test)",
+  "description": "FICTIONAL gmp_record package for the LUSMID Level 2 self-check tests. Every record is synthetic; it can never be GMP evidence.",
+  "url": "https://example.org/lusmid-tests/fictional-tablet-plant-l2",
+  "creator": {
+    "@type": "sc:Organization",
+    "name": "LUSMID test suite (fictional publisher)"
+  },
+  "datePublished": "2026-12-09T09:00:00+00:00",
+  "version": "1.0.0+data.2026-12-08",
+  "license": "https://example.org/lusmid-tests/terms/restricted",
+  "isLiveDataset": false,
+  "citeAs": "Fictional tablet plant: QC, batch, historian and deviation records (LUSMID Level 2 test), version 1.0.0+data.2026-12-08",
+  "lusmid:packageHash": "b86617b41d480f340c1fe53c4518a5d6b78a01652d9a6b21a1e3f8bd7687cd44",
+  "rai:dataLimitations": "any real GMP decision, such as batch release; training, tuning or testing a real model",
+  "rai:dataBiases": "A handful of hand-written rows; no real process variation is shown. Not for: any real GMP decision, such as batch release training, tuning or testing a real model",
+  "rai:personalSensitiveInformation": "lusmid personal_data = pseudonymised.",
+  "rai:dataUseCases": "Software tests of the self-check tool.",
+  "rai:dataSocialImpact": "Test input for the Level 2 checks of the LUSMID self-check tool. The fictional QA scope decision places the package in GMP scope so that every gmp-record item can be tested.",
+  "rai:hasSyntheticData": true,
+  "prov:wasDerivedFrom": "Extracted from the fictional systems of record through validated interfaces (provenance.json). One duplicated historian point was removed and is listed in exclusions.csv. A second person compared a sample with the source.",
+  "prov:wasGeneratedBy": "Derivation of withinlimits, pseudonymisation of actor IDs and of names in free text (evidence/preprocessing.json), and removal of one duplicate historian point.",
+  "lusmid:syntheticDataStatus": "includes_test",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-qc_results",
+      "name": "data/qc_results.csv",
+      "contentUrl": "data/qc_results.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "20ca69b29440f72681e7f10f311513724ce265f4d413c185cb7627791d39877e"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-batch_records",
+      "name": "data/batch_records.csv",
+      "contentUrl": "data/batch_records.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "d3c0438497658652ca5f48480ee34128bd94c7277dc642e01ed79f791101738b"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-process_timeseries",
+      "name": "data/process_timeseries.csv",
+      "contentUrl": "data/process_timeseries.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "a510e95a2276d6612302d2d1cb275efbd7618ed55e768b91412883a1a1939f28"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-deviations",
+      "name": "data/deviations.csv",
+      "contentUrl": "data/deviations.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "84deae8daf3fcb398903e55afb80439f0d89b42a6a30af3fae1445b2149ef2e6"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-review_status",
+      "name": "codelists/review_status.csv",
+      "contentUrl": "codelists/review_status.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "625318fc3173ab99f5665958ac96f3a0826fe45333b1a54e2a80f06ab9c3a631"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "qc_results",
+      "name": "qc_results",
+      "description": "Fictional release test results, one row per result",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/result_id",
+          "name": "result_id",
+          "description": "Result identifier",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "result_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/sample_id",
+          "name": "sample_id",
+          "description": "Sample identifier",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "sample_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/batch_id",
+          "name": "batch_id",
+          "description": "Batch tested",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "batch_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/test_method_id",
+          "name": "test_method_id",
+          "description": "Test method",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "test_method_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/test_method_version",
+          "name": "test_method_version",
+          "description": "Test method version",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "test_method_version"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/spec_id",
+          "name": "spec_id",
+          "description": "Specification identifier",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "spec_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/specification_version",
+          "name": "specification_version",
+          "description": "Specification version",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "specification_version"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/limit_min",
+          "name": "limit_min",
+          "description": "Lower limit; empty when one-sided",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "limit_min"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/limit_high",
+          "name": "limit_high",
+          "description": "Upper limit; empty when one-sided",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "limit_high"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/result_value",
+          "name": "result_value",
+          "description": "Reported result",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "result_value"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/unit",
+          "name": "unit",
+          "description": "Unit of the result (UCUM)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "unit"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/within_limits",
+          "name": "within_limits",
+          "description": "Result within its limits",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "within_limits"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/analyst",
+          "name": "analyst",
+          "description": "Pseudonymous ID of the person (fictional)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "analyst"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/analyst_role",
+          "name": "analyst_role",
+          "description": "Role of the analyst",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "analyst_role"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/instrument_id",
+          "name": "instrument_id",
+          "description": "Instrument used",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "instrument_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/processing_method_version",
+          "name": "processing_method_version",
+          "description": "Processing method version (R6-22)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "processing_method_version"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/raw_data_ref",
+          "name": "raw_data_ref",
+          "description": "Raw-data location in the chromatography data system",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "raw_data_ref"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/oos_flag",
+          "name": "oos_flag",
+          "description": "Out of specification",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "oos_flag"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/oot_flag",
+          "name": "oot_flag",
+          "description": "Out of trend",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "oot_flag"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/result_status",
+          "name": "result_status",
+          "description": "Result status (R6-20)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "result_status"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/investigation_ref",
+          "name": "investigation_ref",
+          "description": "Pointer (ref_id) to the investigation; empty when reportable",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "investigation_ref"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/recorded_at",
+          "name": "recorded_at",
+          "description": "When the result was entered",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "recorded_at"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/review_status",
+          "name": "review_status",
+          "description": "Review state (site code list)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "review_status"
+            }
+          },
+          "lusmid:vocabulary": "codelists/review_status.csv"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/reviewed_by",
+          "name": "reviewed_by",
+          "description": "Pseudonymous ID of the person (fictional)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "reviewed_by"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/reviewed_at",
+          "name": "reviewed_at",
+          "description": "When the result was reviewed",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "reviewed_at"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "qc_results/is_synthetic",
+          "name": "is_synthetic",
+          "description": "Always true: every record is fictional (R6-34)",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file-qc_results"
+            },
+            "extract": {
+              "column": "is_synthetic"
+            }
+          }
+        }
+      ],
+      "key": {
+        "@id": "qc_results/result_id"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "batch_records",
+      "name": "batch_records",
+      "description": "Fictional batch records, one row per phase parameter",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/record_id",
+          "name": "record_id",
+          "description": "Record identifier",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "record_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/batch_id",
+          "name": "batch_id",
+          "description": "Batch",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "batch_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/product_id",
+          "name": "product_id",
+          "description": "Product",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "product_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/material_id",
+          "name": "material_id",
+          "description": "Material",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "material_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/line_id",
+          "name": "line_id",
+          "description": "Line",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "line_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/equipment_id",
+          "name": "equipment_id",
+          "description": "Equipment",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "equipment_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/recipe_id",
+          "name": "recipe_id",
+          "description": "Master recipe",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "recipe_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/recipe_version",
+          "name": "recipe_version",
+          "description": "Master recipe version",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "recipe_version"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/unit_procedure_id",
+          "name": "unit_procedure_id",
+          "description": "Unit procedure",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "unit_procedure_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/operation_id",
+          "name": "operation_id",
+          "description": "Operation",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "operation_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/phase_id",
+          "name": "phase_id",
+          "description": "Phase",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "phase_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/phase_start",
+          "name": "phase_start",
+          "description": "Phase start",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "phase_start"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/phase_end",
+          "name": "phase_end",
+          "description": "Phase end",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "phase_end"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/parameter_tag",
+          "name": "parameter_tag",
+          "description": "Parameter tag",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "parameter_tag"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/setpoint",
+          "name": "setpoint",
+          "description": "Setpoint",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "setpoint"
+            }
+          },
+          "lusmid:unit": "Cel"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/actual_value",
+          "name": "actual_value",
+          "description": "Actual value",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "actual_value"
+            }
+          },
+          "lusmid:unit": "Cel"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/unit",
+          "name": "unit",
+          "description": "Unit (UCUM)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "unit"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/operator",
+          "name": "operator",
+          "description": "Pseudonymous ID of the person (fictional)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "operator"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/operator_role",
+          "name": "operator_role",
+          "description": "Role of the operator",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "operator_role"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/recorded_at",
+          "name": "recorded_at",
+          "description": "When the record was completed",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "recorded_at"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/review_status",
+          "name": "review_status",
+          "description": "Review state (site code list)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "review_status"
+            }
+          },
+          "lusmid:vocabulary": "codelists/review_status.csv"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/reviewed_by",
+          "name": "reviewed_by",
+          "description": "Pseudonymous ID of the person (fictional)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "reviewed_by"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/reviewed_at",
+          "name": "reviewed_at",
+          "description": "When the record was reviewed",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "reviewed_at"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/approved_by",
+          "name": "approved_by",
+          "description": "Pseudonymous signer ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "approved_by"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/approved_at",
+          "name": "approved_at",
+          "description": "When the record was e-signed",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "approved_at"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/signature_meaning",
+          "name": "signature_meaning",
+          "description": "Meaning of the e-signature",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "signature_meaning"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "batch_records/is_synthetic",
+          "name": "is_synthetic",
+          "description": "Always true: every record is fictional (R6-34)",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file-batch_records"
+            },
+            "extract": {
+              "column": "is_synthetic"
+            }
+          }
+        }
+      ],
+      "key": {
+        "@id": "batch_records/record_id"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "process_timeseries",
+      "name": "process_timeseries",
+      "description": "Fictional historian values in long form",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "process_timeseries/point_id",
+          "name": "point_id",
+          "description": "Historian point identifier",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-process_timeseries"
+            },
+            "extract": {
+              "column": "point_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process_timeseries/sequence",
+          "name": "sequence",
+          "description": "Historian sequence number",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file-process_timeseries"
+            },
+            "extract": {
+              "column": "sequence"
+            }
+          },
+          "lusmid:unit": "{count}"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process_timeseries/tag_id",
+          "name": "tag_id",
+          "description": "Tag",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-process_timeseries"
+            },
+            "extract": {
+              "column": "tag_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process_timeseries/ts",
+          "name": "ts",
+          "description": "Time of the value",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file-process_timeseries"
+            },
+            "extract": {
+              "column": "ts"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process_timeseries/value",
+          "name": "value",
+          "description": "Recorded value",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process_timeseries"
+            },
+            "extract": {
+              "column": "value"
+            }
+          },
+          "lusmid:unit": "Cel"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process_timeseries/unit",
+          "name": "unit",
+          "description": "Unit (UCUM)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-process_timeseries"
+            },
+            "extract": {
+              "column": "unit"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process_timeseries/hist_quality",
+          "name": "hist_quality",
+          "description": "Historian quality flag",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-process_timeseries"
+            },
+            "extract": {
+              "column": "hist_quality"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process_timeseries/batch_id",
+          "name": "batch_id",
+          "description": "Batch",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-process_timeseries"
+            },
+            "extract": {
+              "column": "batch_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process_timeseries/equipment_id",
+          "name": "equipment_id",
+          "description": "Equipment",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-process_timeseries"
+            },
+            "extract": {
+              "column": "equipment_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process_timeseries/is_synthetic",
+          "name": "is_synthetic",
+          "description": "Always true: every record is fictional (R6-34)",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file-process_timeseries"
+            },
+            "extract": {
+              "column": "is_synthetic"
+            }
+          }
+        }
+      ],
+      "key": {
+        "@id": "process_timeseries/point_id"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "deviations",
+      "name": "deviations",
+      "description": "Fictional deviations, one row per deviation",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "deviations/deviation_id",
+          "name": "deviation_id",
+          "description": "Deviation identifier",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-deviations"
+            },
+            "extract": {
+              "column": "deviation_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "deviations/batch_id",
+          "name": "batch_id",
+          "description": "Batch concerned",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-deviations"
+            },
+            "extract": {
+              "column": "batch_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "deviations/opened_at",
+          "name": "opened_at",
+          "description": "When the deviation was opened",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file-deviations"
+            },
+            "extract": {
+              "column": "opened_at"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "deviations/category",
+          "name": "category",
+          "description": "Deviation category",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-deviations"
+            },
+            "extract": {
+              "column": "category"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "deviations/description",
+          "name": "description",
+          "description": "Free-text description, pseudonymised (R13-06)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-deviations"
+            },
+            "extract": {
+              "column": "description"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "deviations/redaction_status",
+          "name": "redaction_status",
+          "description": "Per-record redaction status (R13-06)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-deviations"
+            },
+            "extract": {
+              "column": "redaction_status"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "deviations/raised_by",
+          "name": "raised_by",
+          "description": "Pseudonymous ID of the person (fictional)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-deviations"
+            },
+            "extract": {
+              "column": "raised_by"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "deviations/raised_by_role",
+          "name": "raised_by_role",
+          "description": "Role of the person who raised it",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-deviations"
+            },
+            "extract": {
+              "column": "raised_by_role"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "deviations/closed_at",
+          "name": "closed_at",
+          "description": "When closed; empty while open",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file-deviations"
+            },
+            "extract": {
+              "column": "closed_at"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "deviations/review_status",
+          "name": "review_status",
+          "description": "Review state (site code list)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-deviations"
+            },
+            "extract": {
+              "column": "review_status"
+            }
+          },
+          "lusmid:vocabulary": "codelists/review_status.csv"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "deviations/reviewed_by",
+          "name": "reviewed_by",
+          "description": "Pseudonymous ID of the person (fictional)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-deviations"
+            },
+            "extract": {
+              "column": "reviewed_by"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "deviations/reviewed_at",
+          "name": "reviewed_at",
+          "description": "When reviewed",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file-deviations"
+            },
+            "extract": {
+              "column": "reviewed_at"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "deviations/is_synthetic",
+          "name": "is_synthetic",
+          "description": "Always true: every record is fictional (R6-34)",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file-deviations"
+            },
+            "extract": {
+              "column": "is_synthetic"
+            }
+          }
+        }
+      ],
+      "key": {
+        "@id": "deviations/deviation_id"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "review_status",
+      "name": "review_status",
+      "description": "Code list of review states",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "review_status/code",
+          "name": "code",
+          "description": "Review status code",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-review_status"
+            },
+            "extract": {
+              "column": "code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "review_status/label",
+          "name": "label",
+          "description": "Label",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-review_status"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "review_status/final",
+          "name": "final",
+          "description": "Final review status",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file-review_status"
+            },
+            "extract": {
+              "column": "final"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "review_status/version",
+          "name": "version",
+          "description": "Code list version",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-review_status"
+            },
+            "extract": {
+              "column": "version"
+            }
+          }
+        }
+      ],
+      "key": {
+        "@id": "review_status/code"
+      }
+    }
+  ],
+  "lusmid:syntheticExample": true
+}

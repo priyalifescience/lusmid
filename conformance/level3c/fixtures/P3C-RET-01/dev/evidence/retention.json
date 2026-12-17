@@ -1,0 +1,15 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/retention.schema.json",
+  "entries": [
+    {
+      "retention_class": "ai_test_evidence",
+      "product_type": "other",
+      "basis": "LUSMID proposal, not a regulatory rule: until the latest retain_until of any batch released with the tested model version, then the site rule (fictional)",
+      "retain_until": "2036-12-31",
+      "read_only": true,
+      "location_class": "validated_custody_repository",
+      "last_restore_test": "2025-06-30",
+      "restore_test_interval_days": 365
+    }
+  ]
+}

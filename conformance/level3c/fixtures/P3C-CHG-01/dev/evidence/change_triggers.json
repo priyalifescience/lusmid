@@ -1,0 +1,56 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/change_triggers.schema.json",
+  "triggers": [
+    {
+      "id": "trg-01",
+      "category": "source_system",
+      "subject": "fictional batch simulator FX-SIM 3",
+      "procedure_ref": "ref-retest-sop-01"
+    },
+    {
+      "id": "trg-02",
+      "category": "input_source",
+      "subject": "table batch_features",
+      "procedure_ref": "ref-retest-sop-01"
+    },
+    {
+      "id": "trg-03",
+      "category": "equipment",
+      "subject": "fictional hardness tester HT-2",
+      "procedure_ref": "ref-retest-sop-01"
+    },
+    {
+      "id": "trg-04",
+      "category": "preprocessing_code",
+      "subject": "commit 7c1e2d3f4a5b",
+      "procedure_ref": "ref-retest-sop-01"
+    },
+    {
+      "id": "trg-05",
+      "category": "labelling_procedure",
+      "subject": "FX-SOP-LAB-01",
+      "procedure_ref": "ref-retest-sop-01"
+    },
+    {
+      "id": "trg-06",
+      "category": "dataset_version",
+      "subject": "1.0.0+data.2026-10-11",
+      "procedure_ref": "ref-retest-sop-01"
+    }
+  ],
+  "configuration_hashes": {
+    "model": {
+      "model_id": "FX-DISS-RISK",
+      "model_version": "1.0.0",
+      "sha256": "1f0753872cc62ec66a89dfe2a2fed02ba3b7f3ea6e29f4009a37431d64332881"
+    },
+    "preprocessing": {
+      "path": "evidence/preprocessing.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "dataset": {
+      "path": "evidence/split.json",
+      "sha256": "214347b47430fa1c17cdaaa3896695ed3411a6bcde87b0f71be9125b159726c1"
+    }
+  }
+}

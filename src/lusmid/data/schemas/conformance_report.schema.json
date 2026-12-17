@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/lusmid/schemas/0.1/conformance_report.schema.json",
+  "title": "LUSMID 0.1 conformance_report.json (DRAFT, IRI proposed only)",
+  "description": "The validator's self-check report (15.5, R15-08). Check P1-RPT-01 validates the report against this schema before it is written.",
+  "type": "object",
+  "required": ["report_type", "specification", "validator", "package", "regulatory_baseline", "options", "run_at_utc",
+               "level_claimed", "level_confirmed", "level_notes", "level3", "use_gate", "external_anchor", "summary", "checks",
+               "pointers", "attested_inspector_questions", "qms_index", "statements", "disclaimer", "report_sha256",
+               "report_content_sha256"],
+  "allOf": [
+    { "if": { "required": ["level_claimed"], "properties": { "level_claimed": { "const": "3+C" } } },
+      "then": { "required": ["set"] } },
+    { "if": { "required": ["options"], "properties": { "options": { "required": ["custody_env"] } } },
+      "then": { "required": ["set"] } }
+  ],
+  "properties": {
+    "report_type": { "const": "lusmid self-check report" },
+    "specification": {
+      "type": "object", "required": ["name", "version", "text_version"],
+      "properties": { "name": { "const": "LUSMID" }, "version": { "type": "string" }, "text_version": { "type": "string" } }
+    },
+    "validator": {
+      "type": "object", "required": ["name", "version", "sha256", "dependencies"],
+      "properties": {
+        "name": { "type": "string" }, "version": { "type": "string" },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "dependencies": { "type": "object", "minProperties": 1, "additionalProperties": { "type": "string" } }
+      }
+    },
+    "package": {
+      "type": "object",
+      "required": ["root_name", "name", "dataset_version", "record_class", "access", "profiles", "canonical_hash"],
+      "properties": {
+        "root_name": { "type": "string", "description": "Folder name (left out of report_content_sha256, R15-08a)" },
+        "record_class": { "type": ["string", "null"] },
+        "access": { "type": ["string", "null"] },
+        "canonical_hash": { "anyOf": [ { "type": "null" }, { "type": "string", "pattern": "^[0-9a-f]{64}$" } ] },
+        "profiles": { "type": "array", "items": { "type": "string" } },
+        "name": { "type": ["string", "null"], "description": "Descriptor name (P2-REL-01 compares it with the bound pre-release report)" },
+        "dataset_version": { "type": ["string", "null"], "description": "lusmid.dataset_version, when present (P2-REL-01)" }
+      }
+    },
+    "regulatory_baseline": { "type": ["string", "null"] },
+    "options": { "type": "object",
+                 "required": ["level_claimed", "level_source", "strict", "sampling", "allow_network", "verify_release",
+                              "previous", "previous_found"],
+                 "properties": { "level_claimed": { "enum": ["1", "2", "3", "3+C"] },
+                                 "level_source": { "enum": ["package", "command line", "default"] },
+                                 "strict": { "type": "boolean" },
+                                 "allow_network": { "const": false, "description": "R15-03: no --allow-network in the 0.1 build" },
+                                 "verify_release": { "type": "boolean" },
+                                 "previous": { "type": ["string", "null"] },
+                                 "previous_found": { "type": ["object", "null"] },
+                                 "package_level_claimed": { "type": ["string", "null"],
+                                                            "description": "CC-04: the package's own lusmid.level_claimed (as text, null when absent), present when --level was given on the command line (R4-01, 15.2)" },
+                                 "custody_env": { "type": "string", "minLength": 1,
+                                                  "description": "R4-19: folder name of the sealed test package given with --custody-env (present only in a custody run)" } } },
+    "run_at_utc": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+    "level_claimed": { "enum": ["1", "2", "3", "3+C"] },
+    "level_notes": { "type": "array", "items": { "type": "string" } },
+    "external_anchor": { "type": ["object", "string", "null"] },
+    "level_confirmed": { "type": "integer", "minimum": 0, "maximum": 2,
+                         "description": "at most 2 while Level 3 is provisional (R4-17); see level3" },
+    "use_gate": {
+      "description": "6.17 (R6-52 to R6-60): may the declared AI use the data? Fail-safe: closed unless nothing blocks it. An open gate is no approval",
+      "type": "object",
+      "required": ["status", "text", "reasons", "warnings"],
+      "properties": {
+        "status": { "enum": ["do_not_use", "no_ai_use_declared", "no_block_found"] },
+        "text": { "type": "string", "minLength": 1 },
+        "reasons": { "type": "array", "items": { "type": "object", "required": ["gate", "kind", "message"],
+          "properties": { "gate": { "type": "string", "pattern": "^UG-[0-9]$" },
+                          "kind": { "enum": ["violation", "not_shown"] }, "message": { "type": "string", "minLength": 1 } } } },
+        "warnings": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "level3": {
+      "description": "R4-17: the advisory Level 3 result, present when Level 3 or 3+C is claimed",
+      "type": ["object", "null"],
+      "required": ["provisional", "status", "statement", "checks_pass", "would_confirm", "reason"],
+      "properties": {
+        "provisional": { "const": true },
+        "status": { "const": "advisory" },
+        "statement": { "const": "Level 3 is provisional in LUSMID 0.1" },
+        "checks_pass": { "type": "boolean" },
+        "would_confirm": { "type": "boolean" },
+        "criticality": { "enum": ["critical", "non_critical", null] },
+        "dataset_role": { "type": ["string", "null"] },
+        "reason": { "type": "string" },
+        "module_c": {
+          "description": "Present only for a 3+C claim (build/spec_issues_P42.md): whether module C is present (R4-03), whether the run was a custody run with the sealed test package (R4-19), and whether the set's members passed (null without a custody run)",
+          "type": "object",
+          "required": ["present", "custody_env", "members_pass"],
+          "properties": {
+            "present": { "type": "boolean" },
+            "custody_env": { "type": "boolean" },
+            "members_pass": { "type": ["boolean", "null"] }
+          }
+        }
+      }
+    },
+    "set": {
+      "description": "R4-19 package set, present only for a 3+C claim or a custody run (build/spec_issues_P42.md): both members with their canonical hashes, the set.json binding and the sealed test package's own self-check result",
+      "type": ["object", "null"],
+      "required": ["custody_env", "development", "set_json", "sealed_test", "binding_problems", "members_pass"],
+      "properties": {
+        "custody_env": { "type": "boolean" },
+        "development": { "$ref": "#/$defs/member" },
+        "set_json": { "type": ["object", "null"] },
+        "sealed_test": { "anyOf": [ { "type": "null" }, { "$ref": "#/$defs/member" } ] },
+        "binding_problems": { "type": "array", "items": { "type": "string" } },
+        "members_pass": { "type": ["boolean", "null"] }
+      }
+    },
+    "summary": { "type": "object" },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["id", "status", "title", "level"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^P[0-9]C?-[A-Z]+-[0-9]{2}$" },
+          "status": { "enum": ["pass", "warn", "advisory", "fail", "n/a-justified", "not-run"] },
+          "reason": { "type": "string" },
+          "findings": {
+            "type": "array",
+            "items": {
+              "type": "object", "required": ["severity", "message"], "additionalProperties": false,
+              "properties": { "severity": { "enum": ["E", "W", "A"] }, "message": { "type": "string" },
+                              "where": { "type": "string" } }
+            }
+          }
+        },
+        "allOf": [
+          { "if": { "properties": { "status": { "enum": ["not-run", "n/a-justified"] } } }, "then": { "required": ["reason"] } }
+        ]
+      }
+    },
+    "pointers": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["ref_id", "status"],
+        "properties": { "ref_id": { "type": "string" },
+                        "status": { "enum": ["format-only", "resolved", "mismatch", "attested, not resolvable offline"] } }
+      }
+    },
+    "attested_inspector_questions": { "type": "array" },
+    "qms_index": { "type": ["object", "null"] },
+    "descriptor_error": { "type": "string", "description": "Only when datapackage.json is missing or cannot be parsed" },
+    "statements": { "type": "array", "items": { "type": "string" } },
+    "disclaimer": {
+      "const": "This report is a self-check produced by software. It is not a certification, an audit, a validation or a regulatory assessment. It confirms only the items marked 'pass', by the methods stated. Items marked 'format-only' or 'attested' were not verified against their source. The regulated user remains fully responsible for the data and for every decision based on them."
+    },
+    "report_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "report_content_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$",
+      "description": "Canonical content hash: sha256 of the canonical JSON of the report without run_at_utc, validator.sha256, validator.dependencies, report_sha256, itself and the folder and file names of the run (R15-08a). The QA release binds this hash (owner decision 3, 9 Dec 2026, correction M3)." }
+  },
+  "$defs": {
+    "member": {
+      "type": "object",
+      "required": ["root_name", "name", "canonical_hash"],
+      "properties": {
+        "root_name": { "type": "string" },
+        "name": { "type": ["string", "null"] },
+        "canonical_hash": { "anyOf": [ { "type": "null" }, { "type": "string", "pattern": "^[0-9a-f]{64}$" } ] },
+        "sealed_hash": { "anyOf": [ { "type": "null" }, { "type": "string", "pattern": "^[0-9a-f]{64}$" } ] }
+      }
+    }
+  }
+}

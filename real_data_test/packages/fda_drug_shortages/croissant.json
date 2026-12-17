@@ -1,0 +1,238 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileProperty": "cr:fileProperty",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0",
+    "https://w3id.org/lusmid/spec/0.1"
+  ],
+  "name": "US drug shortages on 16 December 2026 (openFDA)",
+  "description": "Every record of the FDA drug shortage list as openFDA held it on 16 December 2026. Source: openFDA, CC0 1.0. Company names and contact details are left out.",
+  "url": "https://priyalifescience.com/lusmid",
+  "creator": {
+    "@type": "sc:Organization",
+    "name": "Priya Life Science"
+  },
+  "datePublished": "2026-12-17T08:00:00+00:00",
+  "version": "0.1.0",
+  "license": "https://spdx.org/licenses/CC0-1.0.html",
+  "isLiveDataset": false,
+  "citeAs": "US drug shortages on 16 December 2026 (openFDA), version 0.1.0",
+  "lusmid:packageHash": "06bdd826e3373b71d33fe149a0dbf74033ae99b30e2babe134e63907d4821d74",
+  "rai:dataLimitations": "deciding on the treatment of a patient; judging or comparing companies; checking whether a medicine can be bought today",
+  "rai:dataBiases": "It lists only shortages known to FDA. One medicine can have many records, one for each package. Not for: deciding on the treatment of a patient judging or comparing companies checking whether a medicine can be bought today",
+  "rai:personalSensitiveInformation": "lusmid personal_data = none. There is no personal data.",
+  "rai:dataUseCases": "Counting shortages and reasons, teaching, and testing data tools.",
+  "rai:dataSocialImpact": "It shows which medicines are short in the US and the reasons given. It also tests LUSMID on real data.",
+  "rai:hasSyntheticData": false,
+  "prov:wasDerivedFrom": "Read from the openFDA interface on 17 December 2026. openFDA gave its last update as 2026-12-16.",
+  "prov:wasGeneratedBy": "Company names, contact details and company comments were left out. Dates were written as YYYY-MM-DD, and a row number was added because the source has no unique key.",
+  "lusmid:syntheticDataStatus": "none",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-fda_drug_shortages",
+      "name": "data/fda_drug_shortages.csv",
+      "contentUrl": "data/fda_drug_shortages.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "6df3f02e9c37bfec1fd97c907820ce5aee7afc6bb9c65706ff8227eb398c770f"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "fda_drug_shortages",
+      "name": "fda_drug_shortages",
+      "description": "One row per record of the shortage list",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "fda_drug_shortages/record_no",
+          "name": "record_no",
+          "description": "Number of the row in this package, because the source has no unique key",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_drug_shortages"
+            },
+            "extract": {
+              "column": "record_no"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_drug_shortages/package_ndc",
+          "name": "package_ndc",
+          "description": "US National Drug Code of the package. Some codes occur more than once",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_drug_shortages"
+            },
+            "extract": {
+              "column": "package_ndc"
+            }
+          },
+          "lusmid:vocabulary": "US National Drug Code"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_drug_shortages/generic_name",
+          "name": "generic_name",
+          "description": "Generic name of the medicine",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_drug_shortages"
+            },
+            "extract": {
+              "column": "generic_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_drug_shortages/dosage_form",
+          "name": "dosage_form",
+          "description": "Dosage form",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_drug_shortages"
+            },
+            "extract": {
+              "column": "dosage_form"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_drug_shortages/status",
+          "name": "status",
+          "description": "Status of the shortage",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_drug_shortages"
+            },
+            "extract": {
+              "column": "status"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_drug_shortages/shortage_reason",
+          "name": "shortage_reason",
+          "description": "Reason in the words of FDA",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_drug_shortages"
+            },
+            "extract": {
+              "column": "shortage_reason"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_drug_shortages/initial_posting_date",
+          "name": "initial_posting_date",
+          "description": "Date of the first posting",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_drug_shortages"
+            },
+            "extract": {
+              "column": "initial_posting_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_drug_shortages/update_date",
+          "name": "update_date",
+          "description": "Date of the last update",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_drug_shortages"
+            },
+            "extract": {
+              "column": "update_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_drug_shortages/discontinued_date",
+          "name": "discontinued_date",
+          "description": "Date of the discontinuation notice",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_drug_shortages"
+            },
+            "extract": {
+              "column": "discontinued_date"
+            }
+          }
+        }
+      ],
+      "key": {
+        "@id": "fda_drug_shortages/record_no"
+      }
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "suite_version": "0.1.0-draft",
+  "note": "FICTIONAL Level 3+C (module C) fixtures (R4-17, R4-19). Each run validates the development package (claim 3+C) with --custody-env naming its sealed test package and --qms-index (paths relative to this file). Level 3 and 3+C are provisional in LUSMID 0.1: level_confirmed stays 2 and the report's level3 block gives the advisory result. The good sets would confirm 3+C (exit 0); each broken copy fails exactly its check and no other check (exit 1). A self-check result, not a certification.",
+  "runs": [
+    {
+      "run": "good",
+      "fixture": "good",
+      "check": null,
+      "broken": null,
+      "model_supplier": "in-house (regulated user)",
+      "development": "fixtures/good/dev",
+      "options": {
+        "qms_index": "qms/good_qms_index.csv",
+        "custody_env": "fixtures/good/test"
+      },
+      "expect_fail": [],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": null,
+      "level_confirmed": 2,
+      "level3_would_confirm": true,
+      "members_pass": true,
+      "exit_code": 0,
+      "note": "in-house model (intended_use model_supplier.regulated_user true): P3C-SUP-01 not in scope"
+    },
+    {
+      "run": "good_no_custody",
+      "fixture": "good",
+      "check": null,
+      "broken": null,
+      "model_supplier": "in-house (regulated user)",
+      "development": "fixtures/good/dev",
+      "options": {
+        "qms_index": "qms/good_qms_index.csv"
+      },
+      "expect_fail": [],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01",
+        "P3-SPL-04",
+        "P3C-DEV-01",
+        "P3C-LOG-01",
+        "P3C-PRD-01",
+        "P3C-SEP-01",
+        "P3C-TPL-01"
+      ],
+      "expect_status": null,
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "members_pass": null,
+      "exit_code": 1,
+      "note": "no --custody-env: the checks that need the sealed test package are not-run (R4-19, R15-05), so 3+C does not would-confirm; P3C-RET-01 checks the development entry only and is not-run when the development package declares physical test-object sets (CODE01-B CC-27)"
+    },
+    {
+      "run": "good_supplier",
+      "fixture": "good_supplier",
+      "check": null,
+      "broken": null,
+      "model_supplier": "outside supplier",
+      "development": "fixtures/good_supplier/dev",
+      "options": {
+        "qms_index": "qms/good_supplier_qms_index.csv",
+        "custody_env": "fixtures/good_supplier/test"
+      },
+      "expect_fail": [],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": null,
+      "level_confirmed": 2,
+      "level3_would_confirm": true,
+      "members_pass": true,
+      "exit_code": 0,
+      "note": "fictional outside model supplier with evidence/supplier_evidence.json"
+    },
+    {
+      "run": "P3C-SEP-01",
+      "fixture": "P3C-SEP-01",
+      "check": "P3C-SEP-01",
+      "broken": "the development package's descriptor names a test batch ID of the sealed test package",
+      "model_supplier": "in-house (regulated user)",
+      "development": "fixtures/P3C-SEP-01/dev",
+      "options": {
+        "qms_index": "qms/P3C-SEP-01_qms_index.csv",
+        "custody_env": "fixtures/P3C-SEP-01/test"
+      },
+      "expect_fail": [
+        "P3C-SEP-01"
+      ],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "members_pass": true,
+      "exit_code": 1
+    },
+    {
+      "run": "P3C-CUS-01",
+      "fixture": "P3C-CUS-01",
+      "check": "P3C-CUS-01",
+      "broken": "the no-copies attestation is signed by a system account, not an individual",
+      "model_supplier": "in-house (regulated user)",
+      "development": "fixtures/P3C-CUS-01/dev",
+      "options": {
+        "qms_index": "qms/P3C-CUS-01_qms_index.csv",
+        "custody_env": "fixtures/P3C-CUS-01/test"
+      },
+      "expect_fail": [
+        "P3C-CUS-01"
+      ],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "members_pass": true,
+      "exit_code": 1
+    },
+    {
+      "run": "P3C-IND-01",
+      "fixture": "P3C-IND-01",
+      "check": "P3C-IND-01",
+      "broken": "the development ID list has an ID typed in: it is not the export the access_log pointer binds by sha256 (hand-entered)",
+      "model_supplier": "in-house (regulated user)",
+      "development": "fixtures/P3C-IND-01/dev",
+      "options": {
+        "qms_index": "qms/P3C-IND-01_qms_index.csv",
+        "custody_env": "fixtures/P3C-IND-01/test"
+      },
+      "expect_fail": [
+        "P3C-IND-01"
+      ],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "members_pass": true,
+      "exit_code": 1
+    },
+    {
+      "run": "P3C-LOG-01",
+      "fixture": "P3C-LOG-01",
+      "check": "P3C-LOG-01",
+      "broken": "the custody log records a use of the test split (performance_review) that the loader never recorded in test_events.csv (does not reconcile)",
+      "model_supplier": "in-house (regulated user)",
+      "development": "fixtures/P3C-LOG-01/dev",
+      "options": {
+        "qms_index": "qms/P3C-LOG-01_qms_index.csv",
+        "custody_env": "fixtures/P3C-LOG-01/test"
+      },
+      "expect_fail": [
+        "P3C-LOG-01"
+      ],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "members_pass": true,
+      "exit_code": 1
+    },
+    {
+      "run": "P3C-TPL-01",
+      "fixture": "P3C-TPL-01",
+      "check": "P3C-TPL-01",
+      "broken": "the test plan binds another sealed hash than the sealed test package's (dataset changed since approval, no change-control pointer)",
+      "model_supplier": "in-house (regulated user)",
+      "development": "fixtures/P3C-TPL-01/dev",
+      "options": {
+        "qms_index": "qms/P3C-TPL-01_qms_index.csv",
+        "custody_env": "fixtures/P3C-TPL-01/test"
+      },
+      "expect_fail": [
+        "P3C-TPL-01"
+      ],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "members_pass": true,
+      "exit_code": 1
+    },
+    {
+      "run": "P3C-TPL-02",
+      "fixture": "P3C-TPL-02",
+      "check": "P3C-TPL-02",
+      "broken": "the line subgroup has no acceptance-criterion pointer",
+      "model_supplier": "in-house (regulated user)",
+      "development": "fixtures/P3C-TPL-02/dev",
+      "options": {
+        "qms_index": "qms/P3C-TPL-02_qms_index.csv",
+        "custody_env": "fixtures/P3C-TPL-02/test"
+      },
+      "expect_fail": [
+        "P3C-TPL-02"
+      ],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "members_pass": true,
+      "exit_code": 1
+    },
+    {
+      "run": "P3C-PRD-01",
+      "fixture": "P3C-PRD-01",
+      "check": "P3C-PRD-01",
+      "broken": "one test record has no prediction row and no justified unused entry",
+      "model_supplier": "in-house (regulated user)",
+      "development": "fixtures/P3C-PRD-01/dev",
+      "options": {
+        "qms_index": "qms/P3C-PRD-01_qms_index.csv",
+        "custody_env": "fixtures/P3C-PRD-01/test"
+      },
+      "expect_fail": [
+        "P3C-PRD-01"
+      ],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "members_pass": true,
+      "exit_code": 1
+    },
+    {
+      "run": "P3C-DEV-01",
+      "fixture": "P3C-DEV-01",
+      "check": "P3C-DEV-01",
+      "broken": "the acceptance-test run failed and has no deviation pointer",
+      "model_supplier": "in-house (regulated user)",
+      "development": "fixtures/P3C-DEV-01/dev",
+      "options": {
+        "qms_index": "qms/P3C-DEV-01_qms_index.csv",
+        "custody_env": "fixtures/P3C-DEV-01/test"
+      },
+      "expect_fail": [
+        "P3C-DEV-01"
+      ],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "members_pass": true,
+      "exit_code": 1
+    },
+    {
+      "run": "P3C-CHG-01",
+      "fixture": "P3C-CHG-01",
+      "check": "P3C-CHG-01",
+      "broken": "the recorded pre-processing configuration hash does not match the current file",
+      "model_supplier": "in-house (regulated user)",
+      "development": "fixtures/P3C-CHG-01/dev",
+      "options": {
+        "qms_index": "qms/P3C-CHG-01_qms_index.csv",
+        "custody_env": "fixtures/P3C-CHG-01/test"
+      },
+      "expect_fail": [
+        "P3C-CHG-01"
+      ],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "members_pass": true,
+      "exit_code": 1
+    },
+    {
+      "run": "P3C-RET-01",
+      "fixture": "P3C-RET-01",
+      "check": "P3C-RET-01",
+      "broken": "the last restore test of the test evidence is overdue (2025-06-30 + 365 days, before the package date 2026-12-08)",
+      "model_supplier": "in-house (regulated user)",
+      "development": "fixtures/P3C-RET-01/dev",
+      "options": {
+        "qms_index": "qms/P3C-RET-01_qms_index.csv",
+        "custody_env": "fixtures/P3C-RET-01/test"
+      },
+      "expect_fail": [
+        "P3C-RET-01"
+      ],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "members_pass": true,
+      "exit_code": 1
+    },
+    {
+      "run": "P3C-SUP-01",
+      "fixture": "P3C-SUP-01",
+      "check": "P3C-SUP-01",
+      "broken": "outside supplier: supplier_evidence.json has no data exit strategy pointer (incomplete)",
+      "model_supplier": "outside supplier",
+      "development": "fixtures/P3C-SUP-01/dev",
+      "options": {
+        "qms_index": "qms/P3C-SUP-01_qms_index.csv",
+        "custody_env": "fixtures/P3C-SUP-01/test"
+      },
+      "expect_fail": [
+        "P3C-SUP-01"
+      ],
+      "expect_warn": [],
+      "expect_not_run": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "members_pass": true,
+      "exit_code": 1
+    }
+  ]
+}

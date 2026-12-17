@@ -1,0 +1,333 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/refs.schema.json",
+  "refs": [
+    {
+      "ref_id": "ref-gen-log-01",
+      "kind": "audit_trail_export",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-SIM-LOG-2026-10-06",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-iu-master-01",
+      "kind": "approval",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-IU-0007",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-10-05T10:00:00+00:00",
+      "sha256": "34c9ed685386e26351fa525c10cf23769b43211fffdfd6881f9c024bfd959278"
+    },
+    {
+      "ref_id": "ref-lab-master-01",
+      "kind": "approval",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-LAB-0003",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-10-08T16:00:00+00:00",
+      "sha256": "48765c52e5f07cacc526d6b8569d97bf6f28f7d5449d8260724efc00d53d4f64"
+    },
+    {
+      "ref_id": "ref-qa-scope-01",
+      "kind": "approval",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-QA-SCOPE-0011",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-10-02T09:00:00+00:00",
+      "sha256": "1057d7f2b03c58fbdd0d028d8b727d83cf310f675fa514a88c7cec59754cc720"
+    },
+    {
+      "ref_id": "ref-risk-01",
+      "kind": "approval",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-RA-0021",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-10-02T11:00:00+00:00",
+      "sha256": "6d6b76a751ae1f1acedd8e9e177cea9b6a632dffd20bd263cb187fb3be63d35c"
+    },
+    {
+      "ref_id": "ref-sme-memo-01",
+      "kind": "approval",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-SME-MEMO-0004",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-10-04T15:00:00+00:00",
+      "sha256": "e21d61e85f0822e0b04389020815df4886d035d86ac19e5914c9e32b6858e36e"
+    },
+    {
+      "ref_id": "ref-label-sop-01",
+      "kind": "sop",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-SOP-LAB-01",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-labeller-qual-01",
+      "kind": "verification_record",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-TRN-QC-2026",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-syn-just-01",
+      "kind": "approval",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-SYN-JUST-0001",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-10-01T09:00:00+00:00",
+      "sha256": "9b4fc53f4758bf872d236a4fd48aff2d0010b808912d35c5fecd3b5658cb3b11"
+    },
+    {
+      "ref_id": "ref-hitl-sop-01",
+      "kind": "sop",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-SOP-HITL-01",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-diss-method-01",
+      "kind": "validation_report",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-VAL-DISS-01",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-custody-acl-01",
+      "kind": "access_control_list",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-CUST-ACL-01",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-custody-access-log-01",
+      "kind": "access_log",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-CUST-ACCESS-LOG",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-custody-change-log-01",
+      "kind": "audit_trail_export",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-CUST-CHANGE-LOG",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-access-test-ids-01",
+      "kind": "access_log",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-CUST-ACCESS-EXPORT-TEST",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "sha256": "1f84308ec6783b4d4dda0e6d38ec6597a82214c788e9f2b85c6d3b4c07a506cf"
+    },
+    {
+      "ref_id": "ref-access-dev-ids-01",
+      "kind": "access_log",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-DEV-ACCESS-EXPORT",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "sha256": "8eea4d0999531527346f49d2d5bb36546aec5d82d9d43bf2235eb9a7b32fecb3"
+    },
+    {
+      "ref_id": "ref-custody-master-01",
+      "kind": "approval",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-CUST-ATTEST-0002",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-10-16T09:00:00+00:00",
+      "sha256": "3ffd1feb29b89870b1127ac77f70310694b8158478c8912bb018fbc2b09e7f19"
+    },
+    {
+      "ref_id": "ref-test-plan-01",
+      "kind": "test_plan",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-TP-DISS-0001",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-10-15T09:00:00+00:00",
+      "sha256": "1becc6be979f40bde4bc01aa1a1c5f50d424f209805e210834139d48cb122574"
+    },
+    {
+      "ref_id": "ref-accept-product-01",
+      "kind": "approval",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-AC-PRODUCT-01",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-10-14T15:00:00+00:00",
+      "sha256": "446c025d0266a92d16b7f886b14ed3335f0c7c1340e3cc82ef49ef23b00bfece"
+    },
+    {
+      "ref_id": "ref-accept-line-01",
+      "kind": "approval",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-AC-LINE-01",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-10-14T15:00:00+00:00",
+      "sha256": "76925f4652d7b803d63a8e3b3a6c5afd1ee23ab067e10ca002fdee80f6259286"
+    },
+    {
+      "ref_id": "ref-baseline-01",
+      "kind": "validation_report",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-BASELINE-MANUAL-01",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-attribution-01",
+      "kind": "verification_record",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-SHAP-REPORT-01",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-retest-sop-01",
+      "kind": "sop",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-SOP-RETEST-01",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-sup-train-doc-01",
+      "kind": "verification_record",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-SUP-TRAIN-DOC",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-sup-tune-doc-01",
+      "kind": "verification_record",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-SUP-TUNE-DOC",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-sup-test-doc-01",
+      "kind": "verification_record",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-SUP-TEST-DOC",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-sup-access-terms-01",
+      "kind": "approval",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-SUP-CONTRACT-ACCESS",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-09-01T09:00:00+00:00",
+      "sha256": "2f50c15db3755bee9f0275784b072cf18839f9e4133644664f32a979a56811ae"
+    },
+    {
+      "ref_id": "ref-sup-exit-01",
+      "kind": "approval",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-SUP-CONTRACT-EXIT",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-09-01T09:00:00+00:00",
+      "sha256": "61d45af7702747131ecfdb857df980ebfd35e3c573e8b725206f1be3cb862d96"
+    },
+    {
+      "ref_id": "ref-deviation-01",
+      "kind": "deviation",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-DEV-2026-0101",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    },
+    {
+      "ref_id": "ref-change-control-01",
+      "kind": "change_control",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-CC-2026-0042",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-11-02T09:00:00+00:00",
+      "sha256": "43ba0bd0698ea59b3f568c253724d83e03683eb216ce787812c90ecba08bfd2f"
+    },
+    {
+      "ref_id": "ref-unused-just-01",
+      "kind": "approval",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-JUST-UNUSED-01",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "approved_at": "2026-10-19T09:00:00+00:00",
+      "sha256": "43fb331eaa52d13e54f4730e4398e7ae3ba9526f64e11fa4498cb1396fbf010c"
+    },
+    {
+      "ref_id": "ref-model-artefact-01",
+      "kind": "verification_record",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-MODEL-ARTEFACT-DISS-RISK-1.0.0",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA",
+      "sha256": "1f0753872cc62ec66a89dfe2a2fed02ba3b7f3ea6e29f4009a37431d64332881"
+    },
+    {
+      "ref_id": "ref-phys-store-01",
+      "kind": "verification_record",
+      "system": "eqms:FX-QMS-01",
+      "document_id": "FX-RETAINED-SAMPLE-STORE-01",
+      "version": "1",
+      "retrieved_at": "2026-12-08T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    }
+  ]
+}

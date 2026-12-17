@@ -1,0 +1,1431 @@
+apiVersion: v3.2.0
+kind: DataContract
+id: lusmid-l2-test-fictional-tablet-plant
+name: 'Fictional tablet plant: QC, batch, historian and deviation records (LUSMID Level 2 test)'
+version: 1.0.0+data.2026-12-08
+description:
+  purpose: Test input for the Level 2 checks of the LUSMID self-check tool. The fictional QA scope decision places the package in GMP scope so that every gmp-record item can be tested.
+  usage: Software tests of the self-check tool.
+  limitations: 'Not for: any real GMP decision, such as batch release; training, tuning or testing a real model'
+  customProperties:
+  - property: lusmid:description
+    value: FICTIONAL gmp_record package for the LUSMID Level 2 self-check tests. Every record is synthetic; it can never be GMP evidence.
+    vendor: lusmid
+servers:
+- id: lims:LIMS-01
+  server: lims:LIMS-01
+  type: custom
+  description: System of record (LUSMID R5-22); no connection details are given
+  customProperties:
+  - property: lusmid:systemOfRecord
+    value: lims:LIMS-01
+    vendor: lusmid
+  - property: lusmid:tables
+    value:
+    - qc_results
+    vendor: lusmid
+  - property: lusmid:systemOfRecordRefs
+    value:
+    - ref-val-lims-01
+    vendor: lusmid
+- id: mes:MES-01
+  server: mes:MES-01
+  type: custom
+  description: System of record (LUSMID R5-22); no connection details are given
+  customProperties:
+  - property: lusmid:systemOfRecord
+    value: mes:MES-01
+    vendor: lusmid
+  - property: lusmid:tables
+    value:
+    - batch_records
+    vendor: lusmid
+  - property: lusmid:systemOfRecordRefs
+    value:
+    - ref-val-mes-01
+    vendor: lusmid
+- id: historian:HIST-01
+  server: historian:HIST-01
+  type: custom
+  description: System of record (LUSMID R5-22); no connection details are given
+  customProperties:
+  - property: lusmid:systemOfRecord
+    value: historian:HIST-01
+    vendor: lusmid
+  - property: lusmid:tables
+    value:
+    - process_timeseries
+    vendor: lusmid
+  - property: lusmid:systemOfRecordRefs
+    value:
+    - ref-val-hist-01
+    vendor: lusmid
+- id: eqms:QMS-01
+  server: eqms:QMS-01
+  type: custom
+  description: System of record (LUSMID R5-22); no connection details are given
+  customProperties:
+  - property: lusmid:systemOfRecord
+    value: eqms:QMS-01
+    vendor: lusmid
+  - property: lusmid:tables
+    value:
+    - deviations
+    vendor: lusmid
+  - property: lusmid:systemOfRecordRefs
+    value:
+    - ref-val-qms-01
+    vendor: lusmid
+context:
+  instructions: 'Software tests of the self-check tool. Data criticality: high (lusmid.governance.data_criticality).'
+  constraints:
+  - id: lusmid-not-for-1
+    constraint: 'Not for: any real GMP decision, such as batch release'
+    customProperties:
+    - property: lusmid:source
+      value: README.md, Uses, Not for
+      vendor: lusmid
+  - id: lusmid-not-for-2
+    constraint: 'Not for: training, tuning or testing a real model'
+    customProperties:
+    - property: lusmid:source
+      value: README.md, Uses, Not for
+      vendor: lusmid
+  - id: lusmid-residency
+    constraint: 'Process and store only in: IE (lusmid.residency)'
+    customProperties:
+    - property: lusmid:residency
+      value:
+      - IE
+      vendor: lusmid
+  - id: lusmid-external-llm
+    constraint: 'No external LLM processing: do not send these data to an AI service outside the company''s control (lusmid.external_llm_allowed = false)'
+    customProperties:
+    - property: lusmid:externalLlmAllowed
+      value: false
+      vendor: lusmid
+schema:
+- name: qc_results
+  physicalName: data/qc_results.csv
+  physicalType: file
+  logicalType: object
+  description: Fictional release test results, one row per result
+  properties:
+  - name: result_id
+    logicalType: string
+    physicalType: string
+    description: Result identifier
+    primaryKey: true
+    primaryKeyPosition: 1
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+    quality:
+    - id: q-qc-02
+      type: library
+      name: uniqueness
+      description: 'uniqueness: target 1.0, declared result 1.0 (quality.json claim q-qc-02, lusmid-validate:uniqueness)'
+      dimension: uniqueness
+      customProperties:
+      - property: lusmid:claimId
+        value: q-qc-02
+        vendor: lusmid
+      - property: lusmid:emaDqfDimension
+        value: coherence
+        vendor: lusmid
+      - property: lusmid:emaDqfSubDimension
+        value: uniqueness
+        vendor: lusmid
+      - property: lusmid:methodRef
+        value: lusmid-validate:uniqueness
+        vendor: lusmid
+      - property: lusmid:target
+        value: 1.0
+        vendor: lusmid
+      - property: lusmid:result
+        value: 1.0
+        vendor: lusmid
+      - property: lusmid:tolerance
+        value: 0.0005
+        vendor: lusmid
+      - property: lusmid:checkedAt
+        value: '2026-12-08T16:00:00+00:00'
+        vendor: lusmid
+      - property: lusmid:checkedByRole
+        value: data_engineer
+        vendor: lusmid
+      - property: lusmid:evidence
+        value: conformance_report.json#P1-QUA-02
+        vendor: lusmid
+      - property: lusmid:scope
+        value:
+          table: qc_results
+          field: result_id
+        vendor: lusmid
+      metric: duplicateValues
+      unit: percent
+      mustBeLessOrEqualTo: 0.0
+  - name: sample_id
+    logicalType: string
+    physicalType: string
+    description: Sample identifier
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: batch_id
+    logicalType: string
+    physicalType: string
+    description: Batch tested
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: test_method_id
+    logicalType: string
+    physicalType: string
+    description: Test method
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: test_method_version
+    logicalType: string
+    physicalType: string
+    description: Test method version
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: spec_id
+    logicalType: string
+    physicalType: string
+    description: Specification identifier
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: specification_version
+    logicalType: string
+    physicalType: string
+    description: Specification version
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: limit_min
+    logicalType: number
+    physicalType: number
+    description: Lower limit; empty when one-sided
+    customProperties:
+    - property: lusmid:unit
+      value: '%'
+      vendor: lusmid
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: limit_high
+    logicalType: number
+    physicalType: number
+    description: Upper limit; empty when one-sided
+    customProperties:
+    - property: lusmid:unit
+      value: '%'
+      vendor: lusmid
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: result_value
+    logicalType: number
+    physicalType: number
+    description: Reported result
+    criticalDataElement: true
+    customProperties:
+    - property: lusmid:unit
+      value: '%'
+      vendor: lusmid
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+    - property: lusmid:criticality
+      value: critical
+      vendor: lusmid
+    quality:
+    - id: q-qc-01
+      type: library
+      name: completeness
+      description: 'completeness: target 1.0, declared result 1.0 (quality.json claim q-qc-01, lusmid-validate:completeness)'
+      dimension: completeness
+      customProperties:
+      - property: lusmid:claimId
+        value: q-qc-01
+        vendor: lusmid
+      - property: lusmid:emaDqfDimension
+        value: extensiveness
+        vendor: lusmid
+      - property: lusmid:emaDqfSubDimension
+        value: completeness
+        vendor: lusmid
+      - property: lusmid:methodRef
+        value: lusmid-validate:completeness
+        vendor: lusmid
+      - property: lusmid:target
+        value: 1.0
+        vendor: lusmid
+      - property: lusmid:result
+        value: 1.0
+        vendor: lusmid
+      - property: lusmid:tolerance
+        value: 0.0005
+        vendor: lusmid
+      - property: lusmid:checkedAt
+        value: '2026-12-08T16:00:00+00:00'
+        vendor: lusmid
+      - property: lusmid:checkedByRole
+        value: data_engineer
+        vendor: lusmid
+      - property: lusmid:evidence
+        value: conformance_report.json#P1-QUA-02
+        vendor: lusmid
+      - property: lusmid:scope
+        value:
+          table: qc_results
+          field: result_value
+        vendor: lusmid
+      metric: missingValues
+      arguments:
+        missingValues:
+        - ''
+      unit: percent
+      mustBeLessOrEqualTo: 0.0
+  - name: unit
+    logicalType: string
+    physicalType: string
+    description: Unit of the result (UCUM)
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: within_limits
+    logicalType: boolean
+    physicalType: boolean
+    description: Result within its limits
+    customProperties:
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-derive-01
+      vendor: lusmid
+  - name: analyst
+    logicalType: string
+    physicalType: string
+    description: Pseudonymous ID of the person (fictional)
+    customProperties:
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-pseudonymise-01
+      vendor: lusmid
+  - name: analyst_role
+    logicalType: string
+    physicalType: string
+    description: Role of the analyst
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: instrument_id
+    logicalType: string
+    physicalType: string
+    description: Instrument used
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: processing_method_version
+    logicalType: string
+    physicalType: string
+    description: Processing method version (R6-22)
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: raw_data_ref
+    logicalType: string
+    physicalType: string
+    description: Raw-data location in the chromatography data system
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: oos_flag
+    logicalType: boolean
+    physicalType: boolean
+    description: Out of specification
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: oot_flag
+    logicalType: boolean
+    physicalType: boolean
+    description: Out of trend
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: result_status
+    logicalType: string
+    physicalType: string
+    description: Result status (R6-20)
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+    - property: lusmid:categories
+      value:
+      - reportable
+      - invalidated
+      - under_investigation
+      vendor: lusmid
+  - name: investigation_ref
+    logicalType: string
+    physicalType: string
+    description: Pointer (ref_id) to the investigation; empty when reportable
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: recorded_at
+    logicalType: timestamp
+    physicalType: datetime
+    description: When the result was entered
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: review_status
+    logicalType: string
+    physicalType: string
+    description: Review state (site code list)
+    customProperties:
+    - property: lusmid:vocabulary
+      value: codelists/review_status.csv
+      vendor: lusmid
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+    quality:
+    - id: q-qc-04
+      type: library
+      name: code_validity
+      description: 'code_validity: target 1.0, declared result 1.0 (quality.json claim q-qc-04, lusmid-validate:code_validity)'
+      dimension: conformity
+      customProperties:
+      - property: lusmid:claimId
+        value: q-qc-04
+        vendor: lusmid
+      - property: lusmid:emaDqfDimension
+        value: coherence
+        vendor: lusmid
+      - property: lusmid:emaDqfSubDimension
+        value: conformance
+        vendor: lusmid
+      - property: lusmid:methodRef
+        value: lusmid-validate:code_validity
+        vendor: lusmid
+      - property: lusmid:target
+        value: 1.0
+        vendor: lusmid
+      - property: lusmid:result
+        value: 1.0
+        vendor: lusmid
+      - property: lusmid:tolerance
+        value: 0.0005
+        vendor: lusmid
+      - property: lusmid:checkedAt
+        value: '2026-12-08T16:00:00+00:00'
+        vendor: lusmid
+      - property: lusmid:checkedByRole
+        value: data_engineer
+        vendor: lusmid
+      - property: lusmid:evidence
+        value: conformance_report.json#P1-QUA-02
+        vendor: lusmid
+      - property: lusmid:scope
+        value:
+          table: qc_results
+          field: review_status
+        vendor: lusmid
+      metric: invalidValues
+      arguments:
+        validValues:
+        - entered
+        - reviewed
+        - approved
+      unit: percent
+      mustBeLessOrEqualTo: 0.0
+  - name: reviewed_by
+    logicalType: string
+    physicalType: string
+    description: Pseudonymous ID of the person (fictional)
+    customProperties:
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-pseudonymise-01
+      vendor: lusmid
+  - name: reviewed_at
+    logicalType: timestamp
+    physicalType: datetime
+    description: When the result was reviewed
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: is_synthetic
+    logicalType: boolean
+    physicalType: boolean
+    description: 'Always true: every record is fictional (R6-34)'
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  quality:
+  - id: q-qc-03
+    type: text
+    name: type_conformance
+    description: 'type_conformance: target 1.0, declared result 1.0 (quality.json claim q-qc-03, lusmid-validate:type_conformance)'
+    dimension: conformity
+    customProperties:
+    - property: lusmid:claimId
+      value: q-qc-03
+      vendor: lusmid
+    - property: lusmid:emaDqfDimension
+      value: coherence
+      vendor: lusmid
+    - property: lusmid:emaDqfSubDimension
+      value: conformance
+      vendor: lusmid
+    - property: lusmid:methodRef
+      value: lusmid-validate:type_conformance
+      vendor: lusmid
+    - property: lusmid:target
+      value: 1.0
+      vendor: lusmid
+    - property: lusmid:result
+      value: 1.0
+      vendor: lusmid
+    - property: lusmid:tolerance
+      value: 0.0005
+      vendor: lusmid
+    - property: lusmid:checkedAt
+      value: '2026-12-08T16:00:00+00:00'
+      vendor: lusmid
+    - property: lusmid:checkedByRole
+      value: data_engineer
+      vendor: lusmid
+    - property: lusmid:evidence
+      value: conformance_report.json#P1-QUA-02
+      vendor: lusmid
+    - property: lusmid:scope
+      value:
+        table: qc_results
+        field: result_value
+      vendor: lusmid
+  - id: q-qc-05
+    type: text
+    name: completeness
+    description: 'completeness: target sparse by design: only non-reportable results carry an investigation, declared result 0.1429 (quality.json claim q-qc-05, lusmid-validate:completeness)'
+    dimension: completeness
+    customProperties:
+    - property: lusmid:claimId
+      value: q-qc-05
+      vendor: lusmid
+    - property: lusmid:emaDqfDimension
+      value: extensiveness
+      vendor: lusmid
+    - property: lusmid:emaDqfSubDimension
+      value: completeness
+      vendor: lusmid
+    - property: lusmid:methodRef
+      value: lusmid-validate:completeness
+      vendor: lusmid
+    - property: lusmid:target
+      value: 'sparse by design: only non-reportable results carry an investigation'
+      vendor: lusmid
+    - property: lusmid:result
+      value: 0.1429
+      vendor: lusmid
+    - property: lusmid:tolerance
+      value: 0.0005
+      vendor: lusmid
+    - property: lusmid:checkedAt
+      value: '2026-12-08T16:00:00+00:00'
+      vendor: lusmid
+    - property: lusmid:checkedByRole
+      value: data_engineer
+      vendor: lusmid
+    - property: lusmid:evidence
+      value: conformance_report.json#P1-QUA-02
+      vendor: lusmid
+    - property: lusmid:scope
+      value:
+        table: qc_results
+        field: investigation_ref
+      vendor: lusmid
+  customProperties:
+  - property: lusmid:role
+    value: data
+    vendor: lusmid
+  - property: lusmid:recordStatus
+    value: derived_extract
+    vendor: lusmid
+  - property: lusmid:systemOfRecord
+    value:
+      ref_id: ref-val-lims-01
+    vendor: lusmid
+  - property: lusmid:originalMedium
+    value: electronic
+    vendor: lusmid
+  - property: lusmid:alcoaMap
+    value:
+      record_id: result_id
+      actor: analyst
+      actor_role: analyst_role
+      recorded_at: recorded_at
+      source_system_id:
+        constant: lims:LIMS-01
+      instrument_or_equipment_id: instrument_id
+      batch_or_material_id: batch_id
+      review_status: review_status
+      reviewed_by: reviewed_by
+      reviewed_at: reviewed_at
+    vendor: lusmid
+  - property: lusmid:reviewState
+    value: all_final
+    vendor: lusmid
+  - property: lusmid:profileTable
+    value: qc_results
+    vendor: lusmid
+  - property: lusmid:profileMap
+    value:
+      specification_id: spec_id
+      limit_low: limit_min
+      result: result_value
+    vendor: lusmid
+  - property: lusmid:manualEntry
+    value: true
+    vendor: lusmid
+  - property: lusmid:foreignKeys
+    value:
+    - fields:
+      - review_status
+      reference:
+        resource: review_status
+        fields:
+        - code
+    vendor: lusmid
+- name: batch_records
+  physicalName: data/batch_records.csv
+  physicalType: file
+  logicalType: object
+  description: Fictional batch records, one row per phase parameter
+  properties:
+  - name: record_id
+    logicalType: string
+    physicalType: string
+    description: Record identifier
+    primaryKey: true
+    primaryKeyPosition: 1
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: batch_id
+    logicalType: string
+    physicalType: string
+    description: Batch
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: product_id
+    logicalType: string
+    physicalType: string
+    description: Product
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: material_id
+    logicalType: string
+    physicalType: string
+    description: Material
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: line_id
+    logicalType: string
+    physicalType: string
+    description: Line
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: equipment_id
+    logicalType: string
+    physicalType: string
+    description: Equipment
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: recipe_id
+    logicalType: string
+    physicalType: string
+    description: Master recipe
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: recipe_version
+    logicalType: string
+    physicalType: string
+    description: Master recipe version
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: unit_procedure_id
+    logicalType: string
+    physicalType: string
+    description: Unit procedure
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: operation_id
+    logicalType: string
+    physicalType: string
+    description: Operation
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: phase_id
+    logicalType: string
+    physicalType: string
+    description: Phase
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: phase_start
+    logicalType: timestamp
+    physicalType: datetime
+    description: Phase start
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: phase_end
+    logicalType: timestamp
+    physicalType: datetime
+    description: Phase end
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: parameter_tag
+    logicalType: string
+    physicalType: string
+    description: Parameter tag
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: setpoint
+    logicalType: number
+    physicalType: number
+    description: Setpoint
+    customProperties:
+    - property: lusmid:unit
+      value: Cel
+      vendor: lusmid
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: actual_value
+    logicalType: number
+    physicalType: number
+    description: Actual value
+    criticalDataElement: true
+    customProperties:
+    - property: lusmid:unit
+      value: Cel
+      vendor: lusmid
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+    - property: lusmid:criticality
+      value: critical
+      vendor: lusmid
+  - name: unit
+    logicalType: string
+    physicalType: string
+    description: Unit (UCUM)
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: operator
+    logicalType: string
+    physicalType: string
+    description: Pseudonymous ID of the person (fictional)
+    customProperties:
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-pseudonymise-01
+      vendor: lusmid
+  - name: operator_role
+    logicalType: string
+    physicalType: string
+    description: Role of the operator
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: recorded_at
+    logicalType: timestamp
+    physicalType: datetime
+    description: When the record was completed
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: review_status
+    logicalType: string
+    physicalType: string
+    description: Review state (site code list)
+    customProperties:
+    - property: lusmid:vocabulary
+      value: codelists/review_status.csv
+      vendor: lusmid
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: reviewed_by
+    logicalType: string
+    physicalType: string
+    description: Pseudonymous ID of the person (fictional)
+    customProperties:
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-pseudonymise-01
+      vendor: lusmid
+  - name: reviewed_at
+    logicalType: timestamp
+    physicalType: datetime
+    description: When the record was reviewed
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: approved_by
+    logicalType: string
+    physicalType: string
+    description: Pseudonymous signer ID
+    customProperties:
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-pseudonymise-01
+      vendor: lusmid
+  - name: approved_at
+    logicalType: timestamp
+    physicalType: datetime
+    description: When the record was e-signed
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: signature_meaning
+    logicalType: string
+    physicalType: string
+    description: Meaning of the e-signature
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: is_synthetic
+    logicalType: boolean
+    physicalType: boolean
+    description: 'Always true: every record is fictional (R6-34)'
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  customProperties:
+  - property: lusmid:role
+    value: data
+    vendor: lusmid
+  - property: lusmid:recordStatus
+    value: derived_extract
+    vendor: lusmid
+  - property: lusmid:systemOfRecord
+    value:
+      ref_id: ref-val-mes-01
+    vendor: lusmid
+  - property: lusmid:originalMedium
+    value: electronic
+    vendor: lusmid
+  - property: lusmid:alcoaMap
+    value:
+      record_id: record_id
+      actor: operator
+      actor_role: operator_role
+      recorded_at: recorded_at
+      source_system_id:
+        constant: mes:MES-01
+      instrument_or_equipment_id: equipment_id
+      batch_or_material_id: batch_id
+      review_status: review_status
+      reviewed_by: reviewed_by
+      reviewed_at: reviewed_at
+      approved_by: approved_by
+      approved_at: approved_at
+      signature_meaning: signature_meaning
+    vendor: lusmid
+  - property: lusmid:reviewState
+    value: all_final
+    vendor: lusmid
+  - property: lusmid:profileTable
+    value: batch
+    vendor: lusmid
+  - property: lusmid:profileMap
+    value:
+      site_id:
+        constant: SITE-FX-01
+      area_id:
+        constant: AREA-OSD-2
+      line_or_unit_id: line_id
+      procedure_id: recipe_id
+      procedure_version: recipe_version
+    vendor: lusmid
+  - property: lusmid:manualEntry
+    value: true
+    vendor: lusmid
+  - property: lusmid:foreignKeys
+    value:
+    - fields:
+      - review_status
+      reference:
+        resource: review_status
+        fields:
+        - code
+    vendor: lusmid
+- name: process_timeseries
+  physicalName: data/process_timeseries.csv
+  physicalType: file
+  logicalType: object
+  description: Fictional historian values in long form
+  properties:
+  - name: point_id
+    logicalType: string
+    physicalType: string
+    description: Historian point identifier
+    primaryKey: true
+    primaryKeyPosition: 1
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: sequence
+    logicalType: integer
+    physicalType: integer
+    description: Historian sequence number
+    customProperties:
+    - property: lusmid:unit
+      value: '{count}'
+      vendor: lusmid
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: tag_id
+    logicalType: string
+    physicalType: string
+    description: Tag
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: ts
+    logicalType: timestamp
+    physicalType: datetime
+    description: Time of the value
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: value
+    logicalType: number
+    physicalType: number
+    description: Recorded value
+    customProperties:
+    - property: lusmid:unit
+      value: Cel
+      vendor: lusmid
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: unit
+    logicalType: string
+    physicalType: string
+    description: Unit (UCUM)
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: hist_quality
+    logicalType: string
+    physicalType: string
+    description: Historian quality flag
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+    - property: lusmid:categories
+      value:
+      - good
+      - uncertain
+      - bad
+      vendor: lusmid
+  - name: batch_id
+    logicalType: string
+    physicalType: string
+    description: Batch
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: equipment_id
+    logicalType: string
+    physicalType: string
+    description: Equipment
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: is_synthetic
+    logicalType: boolean
+    physicalType: boolean
+    description: 'Always true: every record is fictional (R6-34)'
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  customProperties:
+  - property: lusmid:role
+    value: data
+    vendor: lusmid
+  - property: lusmid:recordStatus
+    value: derived_extract
+    vendor: lusmid
+  - property: lusmid:systemOfRecord
+    value:
+      ref_id: ref-val-hist-01
+    vendor: lusmid
+  - property: lusmid:originalMedium
+    value: electronic
+    vendor: lusmid
+  - property: lusmid:alcoaMap
+    value:
+      record_id: point_id
+      actor:
+        constant: S-HIST01
+        actor_kind: system
+        evidence:
+          ref_id: ref-val-hist-auto-01
+      actor_role:
+        constant: historian_service_account
+      recorded_at: ts
+      source_system_id:
+        constant: historian:HIST-01
+      instrument_or_equipment_id: equipment_id
+      batch_or_material_id: batch_id
+    vendor: lusmid
+  - property: lusmid:retrievalMode
+    value: recorded
+    vendor: lusmid
+  - property: lusmid:profileTable
+    value: time_series
+    vendor: lusmid
+  - property: lusmid:profileMap
+    value:
+      timestamp: ts
+      quality_flag: hist_quality
+    vendor: lusmid
+  - property: lusmid:timeSeries
+    value:
+      sampling_interval: PT1M
+      compression: none
+      deadband: 0.1 Cel
+      interpolation: none
+      time_zone: UTC
+      historian_id: historian:HIST-01
+    vendor: lusmid
+  - property: lusmid:sequenceFields
+    value:
+    - sequence
+    vendor: lusmid
+  - property: lusmid:manualEntry
+    value: false
+    vendor: lusmid
+- name: deviations
+  physicalName: data/deviations.csv
+  physicalType: file
+  logicalType: object
+  description: Fictional deviations, one row per deviation
+  properties:
+  - name: deviation_id
+    logicalType: string
+    physicalType: string
+    description: Deviation identifier
+    primaryKey: true
+    primaryKeyPosition: 1
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: batch_id
+    logicalType: string
+    physicalType: string
+    description: Batch concerned
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: opened_at
+    logicalType: timestamp
+    physicalType: datetime
+    description: When the deviation was opened
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: category
+    logicalType: string
+    physicalType: string
+    description: Deviation category
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+    - property: lusmid:categories
+      value:
+      - equipment
+      - process
+      - documentation
+      vendor: lusmid
+  - name: description
+    logicalType: string
+    physicalType: string
+    description: Free-text description, pseudonymised (R13-06)
+    customProperties:
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-pseudonymise-01
+      vendor: lusmid
+  - name: redaction_status
+    logicalType: string
+    physicalType: string
+    description: Per-record redaction status (R13-06)
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+    - property: lusmid:categories
+      value:
+      - pseudonymised
+      - redacted
+      - not_needed
+      vendor: lusmid
+  - name: raised_by
+    logicalType: string
+    physicalType: string
+    description: Pseudonymous ID of the person (fictional)
+    customProperties:
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-pseudonymise-01
+      vendor: lusmid
+  - name: raised_by_role
+    logicalType: string
+    physicalType: string
+    description: Role of the person who raised it
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: closed_at
+    logicalType: timestamp
+    physicalType: datetime
+    description: When closed; empty while open
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: review_status
+    logicalType: string
+    physicalType: string
+    description: Review state (site code list)
+    customProperties:
+    - property: lusmid:vocabulary
+      value: codelists/review_status.csv
+      vendor: lusmid
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: reviewed_by
+    logicalType: string
+    physicalType: string
+    description: Pseudonymous ID of the person (fictional)
+    customProperties:
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-pseudonymise-01
+      vendor: lusmid
+  - name: reviewed_at
+    logicalType: timestamp
+    physicalType: datetime
+    description: When reviewed
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: is_synthetic
+    logicalType: boolean
+    physicalType: boolean
+    description: 'Always true: every record is fictional (R6-34)'
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  quality:
+  - id: q-dev-redact-01
+    type: text
+    name: false_redaction_rate
+    description: 'false_redaction_rate: target no equipment or material name lost (false-redaction rate 0 on the verified sample), declared result 0.0 (quality.json claim q-dev-redact-01, second-person review of every redacted description against the source record (fictional))'
+    dimension: accuracy
+    customProperties:
+    - property: lusmid:claimId
+      value: q-dev-redact-01
+      vendor: lusmid
+    - property: lusmid:emaDqfDimension
+      value: reliability
+      vendor: lusmid
+    - property: lusmid:emaDqfSubDimension
+      value: accuracy
+      vendor: lusmid
+    - property: lusmid:methodRef
+      value: second-person review of every redacted description against the source record (fictional)
+      vendor: lusmid
+    - property: lusmid:target
+      value: no equipment or material name lost (false-redaction rate 0 on the verified sample)
+      vendor: lusmid
+    - property: lusmid:result
+      value: 0.0
+      vendor: lusmid
+    - property: lusmid:checkedAt
+      value: '2026-12-08T15:30:00+00:00'
+      vendor: lusmid
+    - property: lusmid:checkedByRole
+      value: qa_reviewer
+      vendor: lusmid
+    - property: lusmid:evidence
+      value: ref-sdv-01
+      vendor: lusmid
+    - property: lusmid:scope
+      value:
+        table: deviations
+        field: description
+      vendor: lusmid
+  customProperties:
+  - property: lusmid:role
+    value: data
+    vendor: lusmid
+  - property: lusmid:recordStatus
+    value: derived_extract
+    vendor: lusmid
+  - property: lusmid:systemOfRecord
+    value:
+      ref_id: ref-val-qms-01
+    vendor: lusmid
+  - property: lusmid:originalMedium
+    value: electronic
+    vendor: lusmid
+  - property: lusmid:alcoaMap
+    value:
+      record_id: deviation_id
+      actor: raised_by
+      actor_role: raised_by_role
+      recorded_at: opened_at
+      source_system_id:
+        constant: eqms:QMS-01
+      batch_or_material_id: batch_id
+      review_status: review_status
+      reviewed_by: reviewed_by
+      reviewed_at: reviewed_at
+    vendor: lusmid
+  - property: lusmid:reviewState
+    value: all_final
+    vendor: lusmid
+  - property: lusmid:manualEntry
+    value: true
+    vendor: lusmid
+  - property: lusmid:foreignKeys
+    value:
+    - fields:
+      - review_status
+      reference:
+        resource: review_status
+        fields:
+        - code
+    vendor: lusmid
+- name: review_status
+  physicalName: codelists/review_status.csv
+  physicalType: file
+  logicalType: object
+  description: Code list of review states
+  properties:
+  - name: code
+    logicalType: string
+    physicalType: string
+    description: Review status code
+    primaryKey: true
+    primaryKeyPosition: 1
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: label
+    logicalType: string
+    physicalType: string
+    description: Label
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: final
+    logicalType: boolean
+    physicalType: boolean
+    description: Final review status
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: version
+    logicalType: string
+    physicalType: string
+    description: Code list version
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  customProperties:
+  - property: lusmid:role
+    value: codelist
+    vendor: lusmid
+team:
+  name: lusmid-l2-test-fictional-tablet-plant governance roles
+  members:
+  - username: U-6WB3NF
+    role: qc_data_owner
+    description: lusmid governance.data_owner
+  - username: U-2PL6QE
+    role: process_sme
+    description: lusmid governance.process_sme
+  - username: U-5KD20M
+    role: qa_approver
+    description: lusmid governance.qa_approver
+roles:
+- role: qc_data_owner
+  description: LUSMID governance role (data_owner); access is granted in the site's own systems
+- role: process_sme
+  description: LUSMID governance role (process_sme); access is granted in the site's own systems
+- role: qa_approver
+  description: LUSMID governance role (qa_approver); access is granted in the site's own systems
+authoritativeDefinitions:
+- url: https://w3id.org/lusmid/spec/0.1
+  type: specification
+  description: LUSMID specification; odcs.yaml follows clause 5.8.2
+customProperties:
+- property: lusmid:packageHash
+  value: dae35cfdb5b8a498714d80cb08cce681c4a4e7112e5f940be2dd646fd1f1127e
+  vendor: lusmid
+  description: canonical hash of datapackage.json (R5-08, R5-14)
+- property: lusmid:spec
+  value: https://w3id.org/lusmid/spec/0.1
+  vendor: lusmid
+- property: lusmid:levelClaimed
+  value: '2'
+  vendor: lusmid
+- property: lusmid:profiles
+  value:
+  - lusmid:gmp-record/0.1
+  - lusmid:qc-results/0.1
+  - lusmid:batch-process/0.1
+  vendor: lusmid
+- property: lusmid:recordClass
+  value: gmp_record
+  vendor: lusmid
+- property: lusmid:access
+  value: restricted
+  vendor: lusmid
+- property: lusmid:personalData
+  value: pseudonymised
+  vendor: lusmid
+- property: lusmid:datasetVersion
+  value: 1.0.0+data.2026-12-08
+  vendor: lusmid
+- property: lusmid:frozen
+  value: true
+  vendor: lusmid
+- property: lusmid:createdAt
+  value: '2026-12-09T09:00:00+00:00'
+  vendor: lusmid
+- property: lusmid:regulatoryBaseline
+  value: xw-2026.12-a22draft2025-07
+  vendor: lusmid
+- property: lusmid:licences
+  value:
+  - name: LicenseRef-lusmidtests-restricted
+    path: https://example.org/lusmid-tests/terms/restricted
+  vendor: lusmid
+- property: lusmid:residency
+  value:
+  - IE
+  vendor: lusmid
+- property: lusmid:externalLlmAllowed
+  value: false
+  vendor: lusmid
+- property: lusmid:gmpScopeDecision
+  value: in_gmp
+  vendor: lusmid

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/split.schema.json",
+  "method": "split_before_training",
+  "split_unit": "batch",
+  "split_at": "2026-10-10T09:00:00+00:00",
+  "seed": 20261010,
+  "code_hash": "7c1e2d3f4a5b",
+  "selection_rationale": "Stratified by product and line so every combination is in each split; one record is one batch, so no batch is in two splits",
+  "dataset_hash": "8e88d275a1cf2d90c98df4cba059d8a9421e216c23f25773167936dfceaaa245",
+  "tables": [
+    "batch_features"
+  ]
+}

@@ -1,0 +1,10 @@
+table,field,position,title,description,type,format,unit,currency,constraints,categories,missing_meaning,vocabulary,origin,alcoa_role,subgroup,personal
+fda_drug_shortages,record_no,1,,"Number of the row in this package, because the source has no unique key",string,,,,,,,,derived,,,
+fda_drug_shortages,package_ndc,2,,US National Drug Code of the package. Some codes occur more than once,string,,,,,,,US National Drug Code,raw,,,
+fda_drug_shortages,generic_name,3,,Generic name of the medicine,string,,,,,,,,raw,,,
+fda_drug_shortages,dosage_form,4,,Dosage form,string,,,,,,Not given by FDA,,raw,,,
+fda_drug_shortages,status,5,,Status of the shortage,string,,,,"{""enum"":[""Current"",""Resolved"",""To Be Discontinued""]}",,,,raw,,,
+fda_drug_shortages,shortage_reason,6,,Reason in the words of FDA,string,,,,,,Not given by FDA,,raw,,,
+fda_drug_shortages,initial_posting_date,7,,Date of the first posting,date,,,,,,,,raw,,,
+fda_drug_shortages,update_date,8,,Date of the last update,date,,,,,,,,raw,,,
+fda_drug_shortages,discontinued_date,9,,Date of the discontinuation notice,date,,,,,,The medicine is not marked as discontinued,,raw,,,

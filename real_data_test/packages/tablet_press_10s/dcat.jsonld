@@ -1,0 +1,262 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "dcatap": "http://data.europa.eu/r5r/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "adms": "http://www.w3.org/ns/adms#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/"
+  },
+  "@id": "https://priyalifescience.com/lusmid/",
+  "@type": "dcat:Dataset",
+  "dct:title": "Tablet press data every 10 seconds for 22 real batches",
+  "dct:description": "Compression force, speed, fill depth and other press values, recorded every 10 seconds for 22 real batches of one film-coated tablet. Published by Janja Žagar and Jurij Mihelič, anonymised, CC BY 4.0. No value was changed.",
+  "dct:identifier": "lusmid-real-tablet-press-10s",
+  "dcat:version": "0.1.0",
+  "dct:issued": {
+    "@value": "2026-12-17T08:00:00+00:00",
+    "@type": "xsd:dateTime"
+  },
+  "dct:conformsTo": [
+    {
+      "@id": "https://w3id.org/lusmid/spec/0.1",
+      "@type": "dct:Standard"
+    }
+  ],
+  "dct:accessRights": {
+    "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC",
+    "@type": "dct:RightsStatement"
+  },
+  "dcat:landingPage": {
+    "@id": "https://priyalifescience.com/lusmid",
+    "@type": "foaf:Document"
+  },
+  "dcat:keyword": [
+    "tablet press",
+    "time series",
+    "compression",
+    "open data"
+  ],
+  "dct:publisher": {
+    "@type": "foaf:Agent",
+    "foaf:name": "Priya Life Science",
+    "dct:type": {
+      "@id": "http://purl.org/adms/publishertype/PrivateIndividual(s)",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "Private individual(s)"
+    },
+    "dct:description": "Independent data and news website on the pharma and life-science industry in Ireland, run by its founder"
+  },
+  "dcat:contactPoint": {
+    "@type": "vcard:Kind",
+    "vcard:fn": "Priya Life Science",
+    "vcard:hasEmail": {
+      "@id": "mailto:info@priyalifescience.com"
+    },
+    "vcard:hasURL": {
+      "@id": "https://priyalifescience.com/lusmid"
+    }
+  },
+  "dcat:theme": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/HEAL",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "Health"
+    }
+  ],
+  "dct:temporal": {
+    "@type": "dct:PeriodOfTime",
+    "dcat:startDate": {
+      "@value": "2019-01-17",
+      "@type": "xsd:date"
+    },
+    "dcat:endDate": {
+      "@value": "2019-08-26",
+      "@type": "xsd:date"
+    }
+  },
+  "dcat:distribution": [
+    {
+      "@id": "https://priyalifescience.com/lusmid/#distribution-tablet_press",
+      "@type": "dcat:Distribution",
+      "dct:title": "tablet_press",
+      "dcat:accessURL": {
+        "@id": "https://priyalifescience.com/lusmid/"
+      },
+      "lusmid:path": "data/tablet_press.csv",
+      "dct:description": "One row per batch and 10-second reading",
+      "dct:license": {
+        "@id": "http://publications.europa.eu/resource/authority/licence/CC_BY_4_0",
+        "@type": "dct:LicenseDocument",
+        "dct:identifier": "CC-BY-4.0",
+        "dct:type": {
+          "@id": "http://purl.org/adms/licencetype/Attribution",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "Attribution"
+        }
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://priyalifescience.com/lusmid/datapackage.json#/resources/0/schema",
+          "@type": "dct:Standard"
+        }
+      ],
+      "dcat:byteSize": {
+        "@value": "2973044",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "fe3b9a960ec8aa0aeee284e4539fed2769073114f02904088dfb1eae3fb7871c",
+          "@type": "xsd:hexBinary"
+        }
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/csv",
+        "@type": "dct:MediaType"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV",
+        "@type": "dct:MediaTypeOrExtent"
+      },
+      "dcatap:availability": {
+        "@id": "http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL",
+        "@type": "skos:Concept",
+        "skos:prefLabel": "EXPERIMENTAL"
+      }
+    }
+  ],
+  "dqv:hasQualityMeasurement": [
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-source_time",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-source_time",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-tablet_press"
+      },
+      "lusmid:field": "source_time",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-batch",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-batch",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-tablet_press"
+      },
+      "lusmid:field": "batch",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-main_comp",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-main_comp",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-tablet_press"
+      },
+      "lusmid:field": "main_comp",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    }
+  ],
+  "lusmid:packageHash": "db864061a50319c2461771267a6d006646271950acf978e093e1191aabcc6cba"
+}

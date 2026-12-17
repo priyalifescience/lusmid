@@ -1,0 +1,45 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/labels.schema.json",
+  "procedure_ref": "ref-label-sop-01",
+  "labeller_qualification_ref": "ref-labeller-qual-01",
+  "labels": [
+    {
+      "field": "batch_features.diss_at_risk",
+      "batch_field": "batch_features.label_batch_id",
+      "verification_method": "lab_test",
+      "batches": [
+        {
+          "id": "LB-DEV-01",
+          "labellers": [
+            "U-8DK47V"
+          ],
+          "verifiers": [
+            "U-5MN62C"
+          ],
+          "verified_at": "2026-10-08T12:00:00+00:00",
+          "equipment_ref": "ref-diss-method-01"
+        },
+        {
+          "id": "LB-TEST-01",
+          "labellers": [
+            "U-8DK47V",
+            "U-2WF95H"
+          ],
+          "verifiers": [
+            "U-5MN62C"
+          ],
+          "verified_at": "2026-10-08T15:00:00+00:00",
+          "equipment_ref": "ref-diss-method-01",
+          "agreement": {
+            "statistic": "cohen_kappa",
+            "value": 0.92,
+            "raters": 2
+          }
+        }
+      ]
+    }
+  ],
+  "master": {
+    "ref_id": "ref-lab-master-01"
+  }
+}

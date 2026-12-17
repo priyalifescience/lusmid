@@ -1,0 +1,5 @@
+{
+  "$comment": "LUSMID 0.1 starter list of cell values that mean 'missing' (R7-01, check P1-VAL-01). Matched case-insensitively after trimming spaces. The entries that start with # are spreadsheet error values. A cell that holds only spaces counts as a placeholder too. A field may still use one of them when it declares it in 'categories' (R7-02) or in a field-level 'missingValues' with a dated retirement plan (R7-01). DRAFT.",
+  "version": "0.1.0-draft",
+  "values": ["N/A", "NA", "-", "Unknown", "null", "None", "#N/A", "#VALUE!", "#REF!", "#DIV/0!", "#NAME?", "#NUM!", "#NULL!"]
+}

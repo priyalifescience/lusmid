@@ -1,0 +1,2 @@
+record_id,exclusion_scope,reason_code,justification,decided_by,decided_at,retained_in,table
+TS-000008,package,DUPLICATE_POINT,Historian returned TS-000007 twice; rule DUP-01 of the approved exclusion rule set,U-3HX8TA,2026-12-08T09:20:00+00:00,sha256:0fdf7209d7f289c7ebe0943167242ec51edd49a8fa527875a891431c4ca53df5,process_timeseries

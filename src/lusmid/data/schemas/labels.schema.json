@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/lusmid/schemas/0.1/labels.schema.json",
+  "title": "LUSMID 0.1 evidence/labels.json (DRAFT, IRI proposed only)",
+  "description": "Spec text 0.9, R6-33 (6.13.6), R6-13 (a GMP-decision file); checks P3-LAB-01, P3-DEC-01, P3-SYN-01. Build decisions (build/spec_issues_P31.md): one entry per label column. `field` and `batch_field` are '<table>.<column>' names of the per-record label column and of the column holding the verification batch ID. `batches` are the verification batches (label batches) with labeller, verifiers, verification time and, where several experts labelled, an agreement statistic. `synthetic_field`, if given, is a boolean column saying whether the label itself is synthetic (R6-34); without it a label is as synthetic as its record. `master` cites the QMS master (R6-13 b) like intended_use.json.",
+  "type": "object",
+  "required": ["$schema", "procedure_ref", "labeller_qualification_ref", "labels", "master"],
+  "properties": {
+    "$schema": { "const": "https://w3id.org/lusmid/schemas/0.1/labels.schema.json" },
+    "procedure_ref": { "type": "string", "minLength": 1 },
+    "labeller_qualification_ref": { "type": "string", "minLength": 1 },
+    "labels": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["field", "batch_field", "verification_method", "batches"],
+        "properties": {
+          "field": { "type": "string", "pattern": "^[^.]+\\.[^.]+$" },
+          "batch_field": { "type": "string", "pattern": "^[^.]+\\.[^.]+$" },
+          "synthetic_field": { "type": "string", "pattern": "^[^.]+\\.[^.]+$" },
+          "verification_method": { "enum": ["independent_multi_expert", "validated_equipment", "lab_test", "other_justified"] },
+          "justification_ref": { "type": "string", "minLength": 1, "description": "required for other_justified (build decision)" },
+          "batches": {
+            "type": "array", "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["id", "labellers", "verifiers", "verified_at"],
+              "properties": {
+                "id": { "type": "string", "minLength": 1 },
+                "labellers": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+                "verifiers": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+                "verified_at": { "$ref": "#/$defs/dateTime" },
+                "equipment_ref": { "type": "string", "minLength": 1 },
+                "agreement": {
+                  "type": "object",
+                  "required": ["statistic", "value", "raters"],
+                  "properties": {
+                    "statistic": { "type": "string", "minLength": 1 },
+                    "value": { "type": "number" },
+                    "raters": { "type": "integer", "minimum": 2 }
+                  }
+                },
+                "adjudication_refs": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+              }
+            }
+          }
+        }
+      }
+    },
+    "master": {
+      "type": "object",
+      "anyOf": [ { "required": ["ref_id"] }, { "required": ["uri", "document_id", "version", "sha256"] } ],
+      "properties": {
+        "ref_id": { "type": "string", "minLength": 1 },
+        "uri": { "type": "string", "minLength": 1 },
+        "doi": { "type": "string" },
+        "document_id": { "type": "string", "minLength": 1 },
+        "version": { "type": "string", "minLength": 1 },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    }
+  },
+  "$defs": {
+    "dateTime": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$" }
+  }
+}

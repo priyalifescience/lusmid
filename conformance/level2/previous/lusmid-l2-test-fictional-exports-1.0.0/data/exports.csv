@@ -1,0 +1,7 @@
+row_id,period,destination_code,value_eur_thousand,value_eur_million,is_synthetic,flow
+EXP-0001,2026-01,XA,1250.5,1.2505,true,export
+EXP-0002,2026-01,XB,830.0,0.8300,true,export
+EXP-0003,2026-02,XA,1311.2,1.3112,true,export
+EXP-0004,2026-02,XB,790.4,0.7904,true,export
+EXP-0005,2026-03,XA,1402.9,1.4029,true,export
+EXP-0006,2026-03,XB,812.6,0.8126,true,export

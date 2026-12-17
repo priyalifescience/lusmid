@@ -1,0 +1,134 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/monitoring_baseline.schema.json",
+  "method": "4-bin histogram per feature on train; population stability index",
+  "computed_at": "2026-12-08T11:20:00+00:00",
+  "computed_from_splits": [
+    "train"
+  ],
+  "features": [
+    {
+      "feature": "gran_temp_actual",
+      "field": "dissolution_model_features.gran_temp_actual",
+      "kind": "numeric",
+      "distribution": {
+        "n": 36,
+        "bins": [
+          24.2,
+          24.6,
+          25.0,
+          25.4,
+          25.8
+        ],
+        "counts": [
+          6,
+          12,
+          10,
+          8
+        ],
+        "mean": 24.9861,
+        "sd": 0.4198,
+        "min": 24.2,
+        "max": 25.8
+      },
+      "drift_metrics": [
+        {
+          "metric": "psi",
+          "threshold": 0.2
+        }
+      ]
+    },
+    {
+      "feature": "dry_temp_actual",
+      "field": "dissolution_model_features.dry_temp_actual",
+      "kind": "numeric",
+      "distribution": {
+        "n": 36,
+        "bins": [
+          59.2,
+          59.575,
+          59.95,
+          60.325,
+          60.7
+        ],
+        "counts": [
+          7,
+          10,
+          9,
+          10
+        ],
+        "mean": 60.0278,
+        "sd": 0.4538,
+        "min": 59.2,
+        "max": 60.7
+      },
+      "drift_metrics": [
+        {
+          "metric": "psi",
+          "threshold": 0.2
+        }
+      ]
+    },
+    {
+      "feature": "water_pct",
+      "field": "dissolution_model_features.water_pct",
+      "kind": "numeric",
+      "distribution": {
+        "n": 36,
+        "bins": [
+          0.9,
+          1.275,
+          1.65,
+          2.025,
+          2.4
+        ],
+        "counts": [
+          7,
+          13,
+          9,
+          7
+        ],
+        "mean": 1.6472,
+        "sd": 0.4106,
+        "min": 0.9,
+        "max": 2.4
+      },
+      "drift_metrics": [
+        {
+          "metric": "psi",
+          "threshold": 0.2
+        }
+      ]
+    },
+    {
+      "feature": "yield_pct",
+      "field": "dissolution_model_features.yield_pct",
+      "kind": "numeric",
+      "distribution": {
+        "n": 36,
+        "bins": [
+          94.2,
+          95.45,
+          96.7,
+          97.95,
+          99.2
+        ],
+        "counts": [
+          7,
+          10,
+          10,
+          9
+        ],
+        "mean": 96.8556,
+        "sd": 1.4044,
+        "min": 94.2,
+        "max": 99.2
+      },
+      "drift_metrics": [
+        {
+          "metric": "psi",
+          "threshold": 0.2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+ "base": [
+  "P1-CARD-01"
+ ],
+ "cases": [
+  {
+   "caught_by_fingerprint": false,
+   "n": 1,
+   "title": "One quality result changed",
+   "what": "lowest dissolution of batch 1: 86 to 96",
+   "rebuilt": false,
+   "caught": true,
+   "by": {
+    "P1-HASH-01": [
+     "data/laboratory.csv: sha256 on disk differs from the descriptor"
+    ]
+   }
+  },
+  {
+   "caught_by_fingerprint": false,
+   "n": 2,
+   "title": "One batch deleted",
+   "what": "batch 500 removed",
+   "rebuilt": false,
+   "caught": true,
+   "by": {
+    "P1-DP-02": [
+     "data/process.csv foreignKey ['batch']: row 501: ['500'] not found in laboratory ['batch']"
+    ],
+    "P1-HASH-01": [
+     "data/laboratory.csv: bytes 268882 in the descriptor, 268612 on disk",
+     "data/laboratory.csv: sha256 on disk differs from the descriptor"
+    ],
+    "P1-XFR-01": [
+     "provenance.json#transfer.package_count: package_count 2010 differs from the 2009 data rows in the package (R9-04)",
+     "provenance.json#transfer.control_totals: control_totals.after 2010 differs from the 2009 rows in the package (R9-04)"
+    ]
+   }
+  },
+  {
+   "caught_by_fingerprint": false,
+   "n": 3,
+   "title": "Unknown file added",
+   "what": "a file nobody declared",
+   "rebuilt": false,
+   "caught": true,
+   "by": {
+    "P1-HASH-01": [
+     "extra_results.csv: file is not listed in datapackage.json (R5-05); validator outputs are the only exception. Add a resource with its path and lusmid:role (evidence for provenance.json, quality.json and evidence/ files), then run `lusmid build`"
+    ]
+   }
+  },
+  {
+   "caught_by_fingerprint": true,
+   "n": 4,
+   "title": "Placeholder instead of a result",
+   "what": "N/A typed in a number column",
+   "rebuilt": true,
+   "caught": true,
+   "by": {
+    "P1-DP-02": [
+     "data/laboratory.csv#impurities_total: row 11: 'N/A' not a plain decimal number with '.' (R7-05)"
+    ],
+    "P1-LIN-01": [
+     "provenance.json#act-clean-01: activity 'act-clean-01' output data/laboratory.csv has sha256 7e65d089a0b9..., the descriptor has a057aa919b07...: the chain does not reach the descriptor (R9-03)"
+    ],
+    "P1-VAL-01": [
+     "data/laboratory.csv#impurities_total: row 11: placeholder 'N/A' used for missing; leave the cell empty, or declare a real code in categories with a label (R7-01, R7-02)"
+    ]
+   }
+  },
+  {
+   "caught_by_fingerprint": true,
+   "n": 5,
+   "title": "Same batch entered twice",
+   "what": "batch 3 entered twice",
+   "rebuilt": true,
+   "caught": true,
+   "by": {
+    "P1-DP-02": [
+     "data/laboratory.csv: rows 4 and 1007: primary key ['batch'] repeats ['3']"
+    ],
+    "P1-LIN-01": [
+     "provenance.json#act-clean-01: activity 'act-clean-01' output data/laboratory.csv has sha256 7e65d089a0b9..., the descriptor has 5fb2ab313728...: the chain does not reach the descriptor (R9-03)"
+    ],
+    "P1-XFR-01": [
+     "provenance.json#transfer.package_count: package_count 2010 differs from the 2011 data rows in the package (R9-04)",
+     "provenance.json#transfer.control_totals: control_totals.after 2010 differs from the 2011 rows in the package (R9-04)"
+    ]
+   }
+  },
+  {
+   "caught_by_fingerprint": true,
+   "n": 6,
+   "title": "Unit removed",
+   "what": "unit of hardness removed",
+   "rebuilt": true,
+   "caught": true,
+   "by": {
+    "P1-UNIT-01": [
+     "data/laboratory.csv#tbl_av_hardness: number or integer field without lusmid:unit (UCUM; '1' if dimensionless) or lusmid:currency"
+    ]
+   }
+  },
+  {
+   "caught_by_fingerprint": true,
+   "n": 7,
+   "title": "False completeness claim",
+   "what": "claims 100% complete impurity results",
+   "rebuilt": true,
+   "caught": true,
+   "by": {
+    "P1-QUA-02": [
+     "quality.json#q-api_l_impurity-c: claim 'q-api_l_impurity-c': declared completeness 1.0 of laboratory.api_l_impurity differs from the recomputed 0.6318 by more than the tolerance 0.0005 (R10-02)"
+    ]
+   }
+  },
+  {
+   "caught_by_fingerprint": true,
+   "n": 8,
+   "title": "False compliance claim",
+   "what": "card says \"GMP compliant and certified\"",
+   "rebuilt": true,
+   "caught": true,
+   "by": {
+    "P1-LNT-01": [
+     "README.md (card body): claim wording 'certified' (en term 'certified'): a self-check never claims compliance, certification or approval (R15-11)",
+     "README.md (card body): claim wording 'compliant' (en term 'compliant'): a self-check never claims compliance, certification or approval (R15-11)"
+    ]
+   }
+  },
+  {
+   "caught_by_fingerprint": true,
+   "n": 9,
+   "title": "Licence removed",
+   "what": "licence removed",
+   "rebuilt": true,
+   "caught": true,
+   "by": {
+    "P1-CAT-01": [
+     "dcat.jsonld: Distribution <https://priyalifescience.com/lusmid/#distribution-laboratory> has no dct:license (R5-27)",
+     "dcat.jsonld: Distribution <https://priyalifescience.com/lusmid/#distribution-process> has no dct:license (R5-27)"
+    ],
+    "P1-DP-01": [
+     "$.lusmid: 'licences' is a required property"
+    ],
+    "P1-LIC-01": [
+     "lusmid.licences: no licence declared in lusmid.licences"
+    ]
+   }
+  },
+  {
+   "caught_by_fingerprint": true,
+   "n": 10,
+   "title": "Origin of the data deleted",
+   "what": "where the laboratory file came from is deleted",
+   "rebuilt": true,
+   "caught": true,
+   "by": {
+    "P1-LIN-01": [
+     "provenance.json#act-clean-01: activity 'act-clean-01' input 'src/Laboratory.csv': its sha256 matches no output of any activity in provenance.json (R9-03)"
+    ]
+   }
+  },
+  {
+   "caught_by_fingerprint": true,
+   "n": 11,
+   "title": "Data linked to a batch that does not exist",
+   "what": "process data points to a batch that does not exist",
+   "rebuilt": true,
+   "caught": true,
+   "by": {
+    "P1-DP-02": [
+     "data/process.csv foreignKey ['batch']: row 6: ['9999'] not found in laboratory ['batch']"
+    ],
+    "P1-LIN-01": [
+     "provenance.json#act-clean-01: activity 'act-clean-01' output data/process.csv has sha256 789f65f57399..., the descriptor has d5de9597ce16...: the chain does not reach the descriptor (R9-03)"
+    ]
+   }
+  },
+  {
+   "caught_by_fingerprint": true,
+   "n": 12,
+   "title": "Result changed, then the package rebuilt to hide it",
+   "what": "lowest dissolution of batch 1: 86 to 96",
+   "rebuilt": true,
+   "caught": true,
+   "by": {
+    "P1-LIN-01": [
+     "provenance.json#act-clean-01: activity 'act-clean-01' output data/laboratory.csv has sha256 7e65d089a0b9..., the descriptor has e68c6d65b290...: the chain does not reach the descriptor (R9-03)"
+    ]
+   }
+  },
+  {
+   "caught_by_fingerprint": true,
+   "n": 13,
+   "title": "Result changed and the whole history rewritten",
+   "what": "lowest dissolution of batch 1: 86 to 96, and the history file rewritten to match",
+   "rebuilt": true,
+   "caught": false,
+   "by": {}
+  }
+ ]
+}

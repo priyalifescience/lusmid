@@ -1,0 +1,673 @@
+{
+ "note": "Self-check of all 95 public Airmid Eireann datasets, release 1.9.0, on 17 December 2026. P1-CARD-01 (review by a person) failed for every dataset on purpose and is left out. The number is the count of listed findings; each check lists only the first few.",
+ "datasets": [
+  {
+   "dataset": "ch_specialities_list",
+   "rows": 10324,
+   "cells": 247776,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "cordis_health",
+   "rows": 14190,
+   "cells": 326370,
+   "failed_checks": {
+    "P1-SEC-01": 1
+   }
+  },
+  {
+   "dataset": "cso_gms_medicine_use",
+   "rows": 100457,
+   "cells": 2109597,
+   "failed_checks": {
+    "P1-VAL-01": 10
+   }
+  },
+  {
+   "dataset": "cso_health_accounts",
+   "rows": 13706,
+   "cells": 260414,
+   "failed_checks": {
+    "P1-VAL-01": 10
+   }
+  },
+  {
+   "dataset": "cso_hospital_discharges",
+   "rows": 111352,
+   "cells": 2338392,
+   "failed_checks": {
+    "P1-VAL-01": 10
+   }
+  },
+  {
+   "dataset": "cso_pharma_exports",
+   "rows": 6909,
+   "cells": 27636,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "cso_pharma_industry_stats",
+   "rows": 1995,
+   "cells": 21945,
+   "failed_checks": {
+    "P1-VAL-01": 6
+   }
+  },
+  {
+   "dataset": "ctgov_china",
+   "rows": 55781,
+   "cells": 502029,
+   "failed_checks": {
+    "P1-SEC-01": 2,
+    "P1-VAL-01": 10,
+    "P1-VAL-02": 1
+   }
+  },
+  {
+   "dataset": "ctgov_europe",
+   "rows": 115345,
+   "cells": 1038105,
+   "failed_checks": {
+    "P1-SEC-01": 3,
+    "P1-VAL-01": 10,
+    "P1-VAL-02": 1
+   }
+  },
+  {
+   "dataset": "ctgov_india",
+   "rows": 6732,
+   "cells": 60588,
+   "failed_checks": {
+    "P1-SEC-01": 1,
+    "P1-VAL-01": 10,
+    "P1-VAL-02": 1
+   }
+  },
+  {
+   "dataset": "ctgov_ireland",
+   "rows": 2726,
+   "cells": 21808,
+   "failed_checks": {
+    "P1-VAL-01": 10,
+    "P1-VAL-02": 1
+   }
+  },
+  {
+   "dataset": "cz_sukl_medicines",
+   "rows": 69904,
+   "cells": 1258272,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "cz_sukl_supply_notices",
+   "rows": 84586,
+   "cells": 1184204,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "dailymed_spl_index",
+   "rows": 52526,
+   "cells": 472734,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "doh_health_key_trends",
+   "rows": 1350,
+   "cells": 14850,
+   "failed_checks": {
+    "P1-VAL-01": 6
+   }
+  },
+  {
+   "dataset": "ec_merger_cases_pharma",
+   "rows": 289,
+   "cells": 4913,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "ecdc_antimicrobial_consumption",
+   "rows": 6192,
+   "cells": 74304,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "eea_industrial_emissions_ireland",
+   "rows": 19871,
+   "cells": 496775,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "ema_dhpc",
+   "rows": 173,
+   "cells": 2249,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "ema_herbal_medicines",
+   "rows": 204,
+   "cells": 2652,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "ema_medicines",
+   "rows": 2376,
+   "cells": 47520,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "ema_orphans",
+   "rows": 3348,
+   "cells": 30132,
+   "failed_checks": {
+    "P1-VAL-01": 6
+   }
+  },
+  {
+   "dataset": "ema_outside_eu_opinions",
+   "rows": 19,
+   "cells": 304,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "ema_paediatric_plans",
+   "rows": 3442,
+   "cells": 61956,
+   "failed_checks": {
+    "P1-VAL-01": 2
+   }
+  },
+  {
+   "dataset": "ema_post_authorisation",
+   "rows": 152,
+   "cells": 3800,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "ema_prime",
+   "rows": 180,
+   "cells": 1980,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "ema_psusa",
+   "rows": 2778,
+   "cells": 22224,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "ema_referrals",
+   "rows": 462,
+   "cells": 8316,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "ema_shortages",
+   "rows": 87,
+   "cells": 1044,
+   "failed_checks": {
+    "P1-VAL-01": 3
+   }
+  },
+  {
+   "dataset": "ema_union_critical_medicines",
+   "rows": 299,
+   "cells": 3289,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "epa_pharma_licences",
+   "rows": 52,
+   "cells": 1040,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "etenders_health_awards",
+   "rows": 6914,
+   "cells": 235076,
+   "failed_checks": {
+    "P1-VAL-01": 10
+   }
+  },
+  {
+   "dataset": "eu_orphan_exclusivity",
+   "rows": 371,
+   "cells": 6307,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "eu_union_register_medicines",
+   "rows": 6528,
+   "cells": 143616,
+   "failed_checks": {
+    "P1-SEC-01": 2,
+    "P1-VAL-04": 8
+   }
+  },
+  {
+   "dataset": "eurostat_causes_of_death",
+   "rows": 114093,
+   "cells": 1597302,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "eurostat_health_expenditure",
+   "rows": 156526,
+   "cells": 1565260,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "eurostat_health_personnel",
+   "rows": 53350,
+   "cells": 693550,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "eurostat_hospital_beds",
+   "rows": 28923,
+   "cells": 433845,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "eurostat_medicine_use_ehis",
+   "rows": 20850,
+   "cells": 312750,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "eurostat_pharma_berd",
+   "rows": 11417,
+   "cells": 114170,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "eurostat_pharma_industry",
+   "rows": 32436,
+   "cells": 291924,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "eurostat_pharma_products_cn8",
+   "rows": 551332,
+   "cells": 7167316,
+   "failed_checks": {
+    "P1-VAL-01": 6
+   }
+  },
+  {
+   "dataset": "eurostat_pharma_trade",
+   "rows": 207443,
+   "cells": 1659544,
+   "failed_checks": {
+    "P1-VAL-01": 6,
+    "P1-VAL-02": 1
+   }
+  },
+  {
+   "dataset": "faers_counts",
+   "rows": 1212,
+   "cells": 16968,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "fda_approvals",
+   "rows": 25546,
+   "cells": 255460,
+   "failed_checks": {
+    "P1-VAL-01": 10
+   }
+  },
+  {
+   "dataset": "fda_device_recalls",
+   "rows": 24359,
+   "cells": 365385,
+   "failed_checks": {
+    "P1-VAL-01": 7,
+    "P1-VAL-04": 8
+   }
+  },
+  {
+   "dataset": "fda_drug_establishments",
+   "rows": 10468,
+   "cells": 125616,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "fda_drug_recalls",
+   "rows": 18204,
+   "cells": 327672,
+   "failed_checks": {
+    "P1-VAL-01": 10,
+    "P1-VAL-04": 9
+   }
+  },
+  {
+   "dataset": "fda_ndc_directory",
+   "rows": 79244,
+   "cells": 1584880,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "fda_orange_book",
+   "rows": 25239,
+   "cells": 605736,
+   "failed_checks": {
+    "P1-VAL-01": 10
+   }
+  },
+  {
+   "dataset": "fda_purple_book",
+   "rows": 2256,
+   "cells": 56400,
+   "failed_checks": {
+    "P1-VAL-01": 6
+   }
+  },
+  {
+   "dataset": "fda_shortages",
+   "rows": 1595,
+   "cells": 20735,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "fda_warning_letters",
+   "rows": 1801,
+   "cells": 21612,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "fi_fimea_medicines",
+   "rows": 28839,
+   "cells": 980526,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "fr_bdpm_availability",
+   "rows": 703,
+   "cells": 8436,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "fr_bdpm_compositions",
+   "rows": 32379,
+   "cells": 356169,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "fr_bdpm_has_opinions",
+   "rows": 25784,
+   "cells": 283624,
+   "failed_checks": {
+    "P1-VAL-04": 1
+   }
+  },
+  {
+   "dataset": "fr_bdpm_medicines",
+   "rows": 22165,
+   "cells": 664950,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "fr_open_medic",
+   "rows": 68898,
+   "cells": 620082,
+   "failed_checks": {
+    "P1-VAL-04": 5
+   }
+  },
+  {
+   "dataset": "hc_approvals",
+   "rows": 1074,
+   "cells": 10740,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "hc_drug_product_database",
+   "rows": 51316,
+   "cells": 1077636,
+   "failed_checks": {
+    "P1-VAL-04": 7
+   }
+  },
+  {
+   "dataset": "hc_notice_of_compliance",
+   "rows": 23919,
+   "cells": 406623,
+   "failed_checks": {
+    "P1-VAL-01": 8,
+    "P1-VAL-04": 10
+   }
+  },
+  {
+   "dataset": "hc_recalls",
+   "rows": 13402,
+   "cells": 134020,
+   "failed_checks": {
+    "P1-VAL-04": 2
+   }
+  },
+  {
+   "dataset": "hmrc_regional_pharma_trade",
+   "rows": 105566,
+   "cells": 1477924,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "hpra_medicines",
+   "rows": 10299,
+   "cells": 144186,
+   "failed_checks": {
+    "P1-VAL-01": 8,
+    "P1-VAL-04": 1
+   }
+  },
+  {
+   "dataset": "it_aifa_clinical_trials",
+   "rows": 3330,
+   "cells": 119880,
+   "failed_checks": {
+    "P1-VAL-01": 10
+   }
+  },
+  {
+   "dataset": "it_aifa_manufacturing_sites",
+   "rows": 686,
+   "cells": 5488,
+   "failed_checks": {
+    "P1-VAL-01": 6
+   }
+  },
+  {
+   "dataset": "it_aifa_medicines_spending",
+   "rows": 10751,
+   "cells": 118261,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "it_aifa_reimbursed_medicines",
+   "rows": 13264,
+   "cells": 212224,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "it_aifa_shortages",
+   "rows": 2558,
+   "cells": 35812,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "medicaid_drug_spending",
+   "rows": 76132,
+   "cells": 1065848,
+   "failed_checks": {
+    "P1-VAL-01": 1
+   }
+  },
+  {
+   "dataset": "mhra_safety_alerts",
+   "rows": 2352,
+   "cells": 21168,
+   "failed_checks": {
+    "P1-SEC-01": 1,
+    "P1-VAL-04": 7
+   }
+  },
+  {
+   "dataset": "nadac_prices",
+   "rows": 30136,
+   "cells": 361632,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "nhs_prescription_costs",
+   "rows": 121091,
+   "cells": 1210910,
+   "failed_checks": {
+    "P1-VAL-01": 6
+   }
+  },
+  {
+   "dataset": "ni_bso_gp_prescribing",
+   "rows": 86575,
+   "cells": 1298625,
+   "failed_checks": {
+    "P1-VAL-01": 10
+   }
+  },
+  {
+   "dataset": "nih_ireland",
+   "rows": 21,
+   "cells": 210,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "nl_gip_medicine_use",
+   "rows": 17795,
+   "cells": 302515,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "no_fest_medicines",
+   "rows": 10877,
+   "cells": 326310,
+   "failed_checks": {
+    "P1-LNT-01": 1,
+    "P1-VAL-04": 6
+   }
+  },
+  {
+   "dataset": "ntpf_waiting_lists",
+   "rows": 9941,
+   "cells": 129233,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "nz_pharmac_schedule",
+   "rows": 2517,
+   "cells": 67959,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "oecd_pharma_consumption",
+   "rows": 22367,
+   "cells": 201303,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "oecd_pharma_market_indicators",
+   "rows": 1899,
+   "cells": 20889,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "oecd_pharma_sales",
+   "rows": 138288,
+   "cells": 1382880,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "oecd_pharma_spending",
+   "rows": 71250,
+   "cells": 997500,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "oireachtas_medicine_questions",
+   "rows": 10657,
+   "cells": 138541,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "openalex_europe_pharma",
+   "rows": 88171,
+   "cells": 1410736,
+   "failed_checks": {
+    "P1-SEC-01": 6,
+    "P1-VAL-04": 6
+   }
+  },
+  {
+   "dataset": "openalex_ireland_pharma",
+   "rows": 3635,
+   "cells": 58160,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "pcrs_reimbursable_items",
+   "rows": 8083,
+   "cells": 72747,
+   "failed_checks": {
+    "P1-VAL-04": 9
+   }
+  },
+  {
+   "dataset": "pharma_company_ids",
+   "rows": 100,
+   "cells": 3300,
+   "failed_checks": {
+    "P1-VAL-01": 1
+   }
+  },
+  {
+   "dataset": "research_ireland_grants",
+   "rows": 8475,
+   "cells": 135600,
+   "failed_checks": {
+    "P1-VAL-01": 10
+   }
+  },
+  {
+   "dataset": "scot_phs_prescribing",
+   "rows": 65571,
+   "cells": 786852,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "sec_8k_deals",
+   "rows": 403,
+   "cells": 5239,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "sec_product_revenue",
+   "rows": 23494,
+   "cells": 516868,
+   "failed_checks": {}
+  },
+  {
+   "dataset": "sg_hsa_registered_products",
+   "rows": 5511,
+   "cells": 71643,
+   "failed_checks": {
+    "P1-SEC-01": 1,
+    "P1-VAL-01": 6,
+    "P1-VAL-04": 1
+   }
+  },
+  {
+   "dataset": "worldbank_health_indicators",
+   "rows": 41870,
+   "cells": 460570,
+   "failed_checks": {}
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/audit_trail_refs.schema.json",
+  "systems": [
+    {
+      "source_system_id": "lims:LIMS-01",
+      "review_procedure_ref": "ref-sop-atr-lims",
+      "routine_review": {
+        "refs": [
+          "ref-atr-routine-lims"
+        ],
+        "scope": "per batch",
+        "statement": "records reviewed under the routine audit-trail review before final status (fictional)"
+      },
+      "extraction_review": {
+        "ref": "ref-atr-xfer-01",
+        "reviewer": "U-9MW4RC",
+        "reviewed_at": "2026-12-08T15:00:00+00:00",
+        "window_start": "2026-12-08T08:00:00+00:00",
+        "window_end": "2026-12-08T09:41:00+00:00"
+      },
+      "electronic_copy": {
+        "obtainable": true,
+        "ref": "ref-at-copy-lims"
+      }
+    },
+    {
+      "source_system_id": "mes:MES-01",
+      "review_procedure_ref": "ref-sop-atr-mes",
+      "routine_review": {
+        "refs": [
+          "ref-atr-routine-mes"
+        ],
+        "scope": "per batch",
+        "statement": "records reviewed under the routine audit-trail review before final status (fictional)"
+      },
+      "extraction_review": {
+        "ref": "ref-atr-xfer-01",
+        "reviewer": "U-9MW4RC",
+        "reviewed_at": "2026-12-08T15:00:00+00:00",
+        "window_start": "2026-12-08T08:00:00+00:00",
+        "window_end": "2026-12-08T09:41:00+00:00"
+      },
+      "electronic_copy": {
+        "obtainable": true,
+        "ref": "ref-at-copy-mes"
+      }
+    },
+    {
+      "source_system_id": "eqms:QMS-01",
+      "review_procedure_ref": "ref-sop-atr-qms",
+      "routine_review": {
+        "refs": [
+          "ref-atr-routine-qms"
+        ],
+        "scope": "per batch",
+        "statement": "records reviewed under the routine audit-trail review before final status (fictional)"
+      },
+      "extraction_review": {
+        "ref": "ref-atr-xfer-01",
+        "reviewer": "U-9MW4RC",
+        "reviewed_at": "2026-12-08T15:00:00+00:00",
+        "window_start": "2026-12-08T08:00:00+00:00",
+        "window_end": "2026-12-08T09:41:00+00:00"
+      },
+      "electronic_copy": {
+        "obtainable": true,
+        "ref": "ref-at-copy-qms"
+      }
+    },
+    {
+      "source_system_id": "historian:HIST-01",
+      "review_procedure_ref": "ref-sop-atr-hist",
+      "routine_review": {
+        "refs": [
+          "ref-atr-routine-hist"
+        ],
+        "scope": "per batch",
+        "statement": "records reviewed under the routine audit-trail review before final status (fictional)"
+      },
+      "extraction_review": {
+        "ref": "ref-atr-xfer-01",
+        "reviewer": "U-9MW4RC",
+        "reviewed_at": "2026-12-08T15:00:00+00:00",
+        "window_start": "2026-12-08T08:00:00+00:00",
+        "window_end": "2026-12-08T09:41:00+00:00"
+      },
+      "electronic_copy": {
+        "obtainable": true,
+        "ref": "ref-at-copy-hist"
+      }
+    }
+  ]
+}

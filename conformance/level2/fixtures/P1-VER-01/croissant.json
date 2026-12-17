@@ -1,0 +1,196 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileProperty": "cr:fileProperty",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0",
+    "https://w3id.org/lusmid/spec/0.1"
+  ],
+  "name": "Fictional monthly exports (LUSMID Level 2 test package)",
+  "description": "Fictional public_reference package for the LUSMID Level 2 self-check tests. Synthetic.",
+  "url": "https://example.org/lusmid-tests/fictional-exports",
+  "creator": {
+    "@type": "sc:Organization",
+    "name": "LUSMID test suite (fictional publisher)"
+  },
+  "datePublished": "2026-12-09T09:00:00+00:00",
+  "version": "1.1.0+data.2026-12-08",
+  "license": "https://spdx.org/licenses/CC-BY-4.0.html",
+  "isLiveDataset": false,
+  "citeAs": "Fictional monthly exports (LUSMID Level 2 test package), version 1.1.0+data.2026-12-08",
+  "lusmid:packageHash": "cbcd2ede1e3a8c01d2d9a3bb3a1e14a808ec67b682383869812c63851f36722a",
+  "rai:dataLimitations": "any real trade or economic statement; training or testing a model",
+  "rai:dataBiases": "Six hand-written rows; no real trade pattern is shown. Not for: any real trade or economic statement training or testing a model",
+  "rai:personalSensitiveInformation": "lusmid personal_data = none. No personal data.",
+  "rai:dataUseCases": "Software tests of the self-check tool.",
+  "rai:dataSocialImpact": "Test input for the Level 2 checks of the LUSMID self-check tool on a public reference package.",
+  "rai:hasSyntheticData": true,
+  "prov:wasDerivedFrom": "Retrieved by a fictional collector service from a fictional open-data table (provenance.json). One duplicated row in the retrieved file was removed and is listed in exclusions.csv.",
+  "prov:wasGeneratedBy": "One duplicate row removed; one derived column (value in millions of euro). Both are provenance activities.",
+  "lusmid:syntheticDataStatus": "includes_test",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-exports",
+      "name": "data/exports.csv",
+      "contentUrl": "data/exports.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "5633a8840a5b5ad6fd922d5f1dd16b44bb8e2518db2a29dc42e55adf2e72c2f3"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "exports",
+      "name": "exports",
+      "description": "Fictional monthly exports, one row per month and destination",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "exports/row_id",
+          "name": "row_id",
+          "description": "Row identifier",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-exports"
+            },
+            "extract": {
+              "column": "row_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "exports/period",
+          "name": "period",
+          "description": "Reference month",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file-exports"
+            },
+            "extract": {
+              "column": "period"
+            },
+            "format": "%Y-%m"
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "exports/destination_code",
+          "name": "destination_code",
+          "description": "Fictional destination code",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-exports"
+            },
+            "extract": {
+              "column": "destination_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "exports/value_eur_thousand",
+          "name": "value_eur_thousand",
+          "description": "Export value, thousand euro",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-exports"
+            },
+            "extract": {
+              "column": "value_eur_thousand"
+            }
+          },
+          "lusmid:unit": "{thousand_EUR}"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "exports/value_eur_million",
+          "name": "value_eur_million",
+          "description": "Export value, million euro",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-exports"
+            },
+            "extract": {
+              "column": "value_eur_million"
+            }
+          },
+          "lusmid:unit": "{million_EUR}"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "exports/is_synthetic",
+          "name": "is_synthetic",
+          "description": "Always true: every record is fictional (R6-34)",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file-exports"
+            },
+            "extract": {
+              "column": "is_synthetic"
+            }
+          }
+        }
+      ],
+      "key": {
+        "@id": "exports/row_id"
+      }
+    }
+  ],
+  "lusmid:syntheticExample": true
+}

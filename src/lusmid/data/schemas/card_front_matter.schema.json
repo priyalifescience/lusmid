@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/lusmid/schemas/0.1/card_front_matter.schema.json",
+  "title": "LUSMID 0.1 dataset card front matter (DRAFT, IRI proposed only)",
+  "description": "YAML front matter of README.md (11.1, 11.3). Compatible with Hugging Face dataset card fields; extra keys allowed. Used by P1-CARD-01.",
+  "type": "object",
+  "properties": {
+    "lusmid_review_status": { "const": "pending",
+                              "description": "R11-03a: a tool-drafted card awaiting review; the three review fields stay empty and P1-CARD-01 gives one error, 'card review pending'" },
+    "pretty_name": { "type": "string" },
+    "license": { "anyOf": [ { "type": "string" }, { "type": "array", "items": { "type": "string" } } ] },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "configs": { "type": "array" },
+    "lusmid_spec": { "type": "string", "pattern": "^https://w3id\\.org/lusmid/spec/0\\.1$" },
+    "lusmid_level_claimed": { "enum": ["1", "2", "3", "3+C"] },
+    "lusmid_author_role": {},
+    "lusmid_reviewer_role": {},
+    "lusmid_review_date": {}
+  },
+  "if": { "required": ["lusmid_review_status"] },
+  "then": {
+    "properties": {
+      "lusmid_author_role": { "type": ["string", "null"] },
+      "lusmid_reviewer_role": { "type": ["string", "null"] },
+      "lusmid_review_date": { "anyOf": [ { "type": "null" }, { "const": "" }, { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" } ] }
+    }
+  },
+  "else": {
+    "required": ["lusmid_author_role", "lusmid_reviewer_role", "lusmid_review_date"],
+    "properties": {
+      "lusmid_author_role": { "type": "string", "minLength": 1 },
+      "lusmid_reviewer_role": { "type": "string", "minLength": 1 },
+      "lusmid_review_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+    }
+  }
+}

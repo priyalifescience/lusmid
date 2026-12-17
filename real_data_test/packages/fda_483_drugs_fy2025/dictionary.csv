@@ -1,0 +1,6 @@
+table,field,position,title,description,type,format,unit,currency,constraints,categories,missing_meaning,vocabulary,origin,alcoa_role,subgroup,personal
+fda_483_drugs,cite_id,1,,FDA number of the citation text,string,,,,,,,FDA cite IDs,raw,,,
+fda_483_drugs,cfr_reference,2,,"Rule in the US Code of Federal Regulations, as written by FDA",string,,,,,,,,raw,,,
+fda_483_drugs,short_description,3,,Short text of the citation,string,,,,,,,,raw,,,
+fda_483_drugs,long_description,4,,Long text of the citation. Words in square brackets are options of the FDA form; *** marks the part that each investigator fills in,string,,,,,,,,raw,,,
+fda_483_drugs,frequency,5,,Number of times cited in the fiscal year,integer,,1,,,,,,raw,,,

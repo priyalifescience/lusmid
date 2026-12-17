@@ -1,0 +1,385 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileProperty": "cr:fileProperty",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0",
+    "https://w3id.org/lusmid/spec/0.1"
+  ],
+  "name": "Tablet press data every 10 seconds for 22 real batches",
+  "description": "Compression force, speed, fill depth and other press values, recorded every 10 seconds for 22 real batches of one film-coated tablet. Published by Janja Žagar and Jurij Mihelič, anonymised, CC BY 4.0. No value was changed.",
+  "url": "https://priyalifescience.com/lusmid",
+  "creator": [
+    {
+      "@type": "sc:Organization",
+      "name": "Janja Žagar"
+    },
+    {
+      "@type": "sc:Organization",
+      "name": "Jurij Mihelič"
+    },
+    {
+      "@type": "sc:Organization",
+      "name": "Priya Life Science"
+    }
+  ],
+  "datePublished": "2026-12-17T08:00:00+00:00",
+  "version": "0.1.0",
+  "license": "https://spdx.org/licenses/CC-BY-4.0.html",
+  "isLiveDataset": false,
+  "citeAs": "Tablet press data every 10 seconds for 22 real batches, version 0.1.0",
+  "lusmid:packageHash": "db864061a50319c2461771267a6d006646271950acf978e093e1191aabcc6cba",
+  "rai:dataLimitations": "release of, or decisions about, any batch; judging any named company or medicine; exact comparison with events outside the machine, because the time zone is not known",
+  "rai:dataBiases": "One product and one manufacturer. The authors state that all batches were within specification, so the data holds no failed batches. The time zone is our assumption. Not for: release of, or decisions about, any batch judging any named company or medicine exact comparison with events outside the machine, because the time zone is not known",
+  "rai:personalSensitiveInformation": "lusmid personal_data = none. There is no personal data.",
+  "rai:dataUseCases": "Teaching, research on tablet compression, and testing data tools.",
+  "rai:dataSocialImpact": "It lets others study how a tablet press behaves during a batch. It also tests LUSMID on real data.",
+  "rai:hasSyntheticData": false,
+  "prov:wasDerivedFrom": "Downloaded from figshare on 17 December 2026. The archive matched the publisher's checksum. Three of its 25 files were used.",
+  "prov:wasGeneratedBy": "The semicolon separator became a comma and the time column was renamed. A second time column with an offset was calculated from it. No value was changed. Four other files of the archive (13, 15, 17 and 23) hold 3,003,033 of its 4,720,208 rows with times such as 07052019 20:14, without seconds, so readings within one minute cannot be told apart by time. They are not part of this package.",
+  "lusmid:syntheticDataStatus": "none",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-tablet_press",
+      "name": "data/tablet_press.csv",
+      "contentUrl": "data/tablet_press.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "fe3b9a960ec8aa0aeee284e4539fed2769073114f02904088dfb1eae3fb7871c"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "tablet_press",
+      "name": "tablet_press",
+      "description": "One row per batch and 10-second reading",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/source_time",
+          "name": "source_time",
+          "description": "Time of the reading as written in the source, without a time zone. The authors do not state the zone. Europe/Ljubljana is our assumption, from the address of the authors",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "source_time"
+            }
+          },
+          "lusmid:timezoneAssumed": "Europe/Ljubljana"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/read_at",
+          "name": "read_at",
+          "description": "The same time with an offset, calculated with the assumed time zone Europe/Ljubljana",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "read_at"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/campaign",
+          "name": "campaign",
+          "description": "Campaign: a group of batches made one after the other",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "campaign"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/batch",
+          "name": "batch",
+          "description": "Batch number (anonymised by the authors)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "batch"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/code",
+          "name": "code",
+          "description": "Product code",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/tbl_speed",
+          "name": "tbl_speed",
+          "description": "Tablet press speed. The paper says tablets per hour, but the values do not fit that unit, so no unit is stated",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "tbl_speed"
+            }
+          },
+          "lusmid:unit": "1"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/fom",
+          "name": "fom",
+          "description": "Filling device speed, rotations per minute",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "fom"
+            }
+          },
+          "lusmid:unit": "/min"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/main_comp",
+          "name": "main_comp",
+          "description": "Main compression force, mean value",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "main_comp"
+            }
+          },
+          "lusmid:unit": "kN"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/tbl_fill",
+          "name": "tbl_fill",
+          "description": "Tablet fill depth",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "tbl_fill"
+            }
+          },
+          "lusmid:unit": "mm"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/SREL",
+          "name": "SREL",
+          "description": "Relative deviation of the main compression force, calculated by the press",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "SREL"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/pre_comp",
+          "name": "pre_comp",
+          "description": "Pre-compression force, mean value",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "pre_comp"
+            }
+          },
+          "lusmid:unit": "kN"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/produced",
+          "name": "produced",
+          "description": "Good tablets up to this moment",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "produced"
+            }
+          },
+          "lusmid:unit": "{tablet}"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/waste",
+          "name": "waste",
+          "description": "Rejected tablets up to this moment",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "waste"
+            }
+          },
+          "lusmid:unit": "{tablet}"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/cyl_main",
+          "name": "cyl_main",
+          "description": "Cylindrical height at main compression",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "cyl_main"
+            }
+          },
+          "lusmid:unit": "mm"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/cyl_pre",
+          "name": "cyl_pre",
+          "description": "Cylindrical height at pre-compression",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "cyl_pre"
+            }
+          },
+          "lusmid:unit": "mm"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/stiffness",
+          "name": "stiffness",
+          "description": "Bottom punch stiffness",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "stiffness"
+            }
+          },
+          "lusmid:unit": "N"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "tablet_press/ejection",
+          "name": "ejection",
+          "description": "Largest tablet ejection force",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-tablet_press"
+            },
+            "extract": {
+              "column": "ejection"
+            }
+          },
+          "lusmid:unit": "N"
+        }
+      ],
+      "key": [
+        {
+          "@id": "tablet_press/batch"
+        },
+        {
+          "@id": "tablet_press/source_time"
+        }
+      ]
+    }
+  ]
+}

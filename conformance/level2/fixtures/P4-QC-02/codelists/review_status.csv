@@ -1,0 +1,4 @@
+code,label,final,version
+entered,"Entered, not reviewed",false,2026.1.0
+reviewed,Second-person reviewed,true,2026.1.0
+approved,Approved with e-signature,true,2026.1.0

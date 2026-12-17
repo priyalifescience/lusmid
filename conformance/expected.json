@@ -1,0 +1,269 @@
+{
+  "suite_version": "0.1.0-draft",
+  "qms_index": "qms_index.csv",
+  "note": "FICTIONAL fixtures. 'good' passes every check; each other fixture fails exactly its check.",
+  "fixtures": [
+    {
+      "fixture": "good",
+      "expect_fail": [],
+      "broken": null
+    },
+    {
+      "fixture": "P1-LAY-01",
+      "check": "P1-LAY-01",
+      "expect_fail": [
+        "P1-LAY-01"
+      ],
+      "broken": "a code list stored under data/ instead of codelists/"
+    },
+    {
+      "fixture": "P1-DP-01",
+      "check": "P1-DP-01",
+      "expect_fail": [
+        "P1-DP-01"
+      ],
+      "broken": "lusmid.access is 'everyone', not public, restricted or internal"
+    },
+    {
+      "fixture": "P1-DP-02",
+      "check": "P1-DP-02",
+      "expect_fail": [
+        "P1-DP-02"
+      ],
+      "broken": "two QC results share the primary key QC-000001"
+    },
+    {
+      "fixture": "P1-DP-03",
+      "check": "P1-DP-03",
+      "expect_fail": [
+        "P1-DP-03"
+      ],
+      "broken": "a field has no description"
+    },
+    {
+      "fixture": "P1-FMT-01",
+      "check": "P1-FMT-01",
+      "expect_fail": [
+        "P1-FMT-01"
+      ],
+      "broken": "a .docx file, not on the allowed media-type list"
+    },
+    {
+      "fixture": "P1-LIC-01",
+      "check": "P1-LIC-01",
+      "expect_fail": [
+        "P1-LIC-01"
+      ],
+      "broken": "a LicenseRef licence whose terms file does not exist"
+    },
+    {
+      "fixture": "P1-ROLE-01",
+      "check": "P1-ROLE-01",
+      "expect_fail": [
+        "P1-ROLE-01"
+      ],
+      "broken": "README.md listed with lusmid:role 'evidence', not 'card'"
+    },
+    {
+      "fixture": "good",
+      "check": "P1-RPT-01",
+      "expect_fail": [
+        "P1-RPT-01"
+      ],
+      "broken": "the draft report loses its fixed disclaimer (report hook)",
+      "report_mutation": "drop_disclaimer"
+    },
+    {
+      "fixture": "P1-UNIT-01",
+      "check": "P1-UNIT-01",
+      "expect_fail": [
+        "P1-UNIT-01"
+      ],
+      "broken": "yield_pct has no lusmid:unit"
+    },
+    {
+      "fixture": "P1-TIME-01",
+      "check": "P1-TIME-01",
+      "expect_fail": [
+        "P1-TIME-01"
+      ],
+      "broken": "one started_at value has no UTC offset"
+    },
+    {
+      "fixture": "P1-CODE-01",
+      "check": "P1-CODE-01",
+      "expect_fail": [
+        "P1-CODE-01"
+      ],
+      "broken": "a code list without a version"
+    },
+    {
+      "fixture": "P1-VAL-01",
+      "check": "P1-VAL-01",
+      "expect_fail": [
+        "P1-VAL-01"
+      ],
+      "broken": "a summary cell holds the placeholder 'N/A'"
+    },
+    {
+      "fixture": "P1-VAL-02",
+      "check": "P1-VAL-02",
+      "expect_fail": [
+        "P1-VAL-02"
+      ],
+      "broken": "a string column of YYYY-MM months without a _precision column"
+    },
+    {
+      "fixture": "P1-VAL-03",
+      "check": "P1-VAL-03",
+      "expect_fail": [
+        "P1-VAL-03"
+      ],
+      "broken": "a list cell with an empty item ('press;;line')"
+    },
+    {
+      "fixture": "P1-VAL-04",
+      "check": "P1-VAL-04",
+      "expect_fail": [
+        "P1-VAL-04"
+      ],
+      "broken": "a summary cell holds a tab character"
+    },
+    {
+      "fixture": "P1-HASH-01",
+      "check": "P1-HASH-01",
+      "expect_fail": [
+        "P1-HASH-01"
+      ],
+      "broken": "a data file changed after sealing (same size, different sha256)"
+    },
+    {
+      "fixture": "P1-VIEW-01",
+      "check": "P1-VIEW-01",
+      "expect_fail": [
+        "P1-VIEW-01"
+      ],
+      "broken": "croissant.json carries a wrong package hash"
+    },
+    {
+      "fixture": "P1-CRS-01",
+      "check": "P1-CRS-01",
+      "expect_fail": [
+        "P1-CRS-01"
+      ],
+      "broken": "a Croissant field reads a column that does not exist"
+    },
+    {
+      "fixture": "P1-CRS-02",
+      "check": "P1-CRS-02",
+      "expect_fail": [
+        "P1-CRS-02"
+      ],
+      "broken": "croissant.json lacks rai:dataBiases"
+    },
+    {
+      "fixture": "P1-CRS-03",
+      "check": "P1-CRS-03",
+      "expect_fail": [
+        "P1-CRS-03"
+      ],
+      "broken": "two licences, one table with no resource-level licence"
+    },
+    {
+      "fixture": "P1-CARD-01",
+      "check": "P1-CARD-01",
+      "expect_fail": [
+        "P1-CARD-01"
+      ],
+      "broken": "the Maintenance heading renamed"
+    },
+    {
+      "fixture": "P1-LNT-01",
+      "check": "P1-LNT-01",
+      "expect_fail": [
+        "P1-LNT-01"
+      ],
+      "broken": "the card says 'The package is certified.'"
+    },
+    {
+      "fixture": "P1-SEC-01",
+      "check": "P1-SEC-01",
+      "expect_fail": [
+        "P1-SEC-01"
+      ],
+      "broken": "a summary cell tells an AI to ignore its instructions"
+    },
+    {
+      "fixture": "P1-SEC-02",
+      "check": "P1-SEC-02",
+      "expect_fail": [
+        "P1-SEC-02"
+      ],
+      "broken": "a summary cell holds a spreadsheet formula with a web address"
+    },
+    {
+      "fixture": "P1-SEC-03",
+      "check": "P1-SEC-03",
+      "expect_fail": [
+        "P1-SEC-03"
+      ],
+      "broken": "an e-mail address in a package that declares personal_data none"
+    },
+    {
+      "fixture": "P2-REC-01",
+      "check": "P2-REC-01",
+      "expect_fail": [
+        "P2-REC-01"
+      ],
+      "broken": "a GMP table without lusmid:originalMedium"
+    },
+    {
+      "fixture": "P2-PII-01",
+      "check": "P2-PII-01",
+      "expect_fail": [
+        "P2-PII-01"
+      ],
+      "broken": "an operator value 'QA' (a role, not an individual ID)"
+    },
+    {
+      "fixture": "P2-PII-02",
+      "check": "P2-PII-02",
+      "expect_fail": [
+        "P2-PII-02"
+      ],
+      "broken": "a pseudonymised table declared 'original'"
+    },
+    {
+      "fixture": "good",
+      "run": "no_qms_index",
+      "options": {
+        "qms_index": null,
+        "strict": false
+      },
+      "expect_fail": [],
+      "expect_warn": [
+        "P2-REC-01"
+      ],
+      "level_confirmed": 1,
+      "exit_code": 0,
+      "broken": null,
+      "note": "gmp_record package checked without --qms-index"
+    },
+    {
+      "fixture": "good",
+      "run": "no_qms_index_strict",
+      "options": {
+        "qms_index": null,
+        "strict": true
+      },
+      "expect_fail": [],
+      "expect_warn": [
+        "P2-REC-01"
+      ],
+      "level_confirmed": 0,
+      "exit_code": 2,
+      "broken": null,
+      "note": "gmp_record package checked without --qms-index under --strict"
+    }
+  ]
+}

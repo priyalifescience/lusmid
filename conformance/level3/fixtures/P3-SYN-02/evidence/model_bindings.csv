@@ -1,0 +1,2 @@
+model_id,model_version,dataset_version,package_hash,splits_used,training_started_at,training_ended_at,bound_at
+FX-DISS-RISK,1.0.0,0.3.0+data.2026-12-08,self,train;tune,2026-12-08T12:00:00+00:00,2026-12-08T14:00:00+00:00,2026-12-08T14:10:00+00:00

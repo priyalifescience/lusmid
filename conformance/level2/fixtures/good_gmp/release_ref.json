@@ -1,0 +1,16 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/release_ref.schema.json",
+  "pointer": {
+    "ref_id": "ref-release-01",
+    "kind": "package_release",
+    "system": "eqms:QMS-01",
+    "document_id": "REL-PKG-2026-0007",
+    "version": "1",
+    "approved_at": "2026-12-09T10:00:00+00:00",
+    "sha256": "6349ceb05872641a7329053c67d833f5a96e138af4f4589267eb83041a8ea3d7",
+    "bound_sha256": "5a3c7be130b3736605a2171ac2c01bb1206468b38428a76745f04bd2599a9262",
+    "retrieved_at": "2026-12-09T10:05:00+00:00",
+    "attested_by": "U-5KD20M"
+  },
+  "report_content_sha256": "3ed0b4ce39135f819c316883ceafdf851fe85f0db454e0e60b268239c9639597"
+}

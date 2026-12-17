@@ -1,0 +1,76 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/quality.schema.json",
+  "claims": [
+    {
+      "id": "q-feat-01",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "dissolution_model_features",
+        "field": "water_pct"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    }
+  ],
+  "coverage": {
+    "by_split": {
+      "test": 16
+    },
+    "by_subgroup": [
+      {
+        "subgroup": "product",
+        "value": "PRD-A",
+        "split": "test",
+        "n": 10
+      },
+      {
+        "subgroup": "product",
+        "value": "PRD-B",
+        "split": "test",
+        "n": 6
+      },
+      {
+        "subgroup": "line",
+        "value": "LINE-1",
+        "split": "test",
+        "n": 8
+      },
+      {
+        "subgroup": "line",
+        "value": "LINE-2",
+        "split": "test",
+        "n": 8
+      }
+    ],
+    "rare_variations": [
+      {
+        "variation": "water content above 3.0 %",
+        "n_by_split": {
+          "test": 0
+        },
+        "note": "one batch (FX-B0042) in the whole set; too rare to train or test on"
+      }
+    ],
+    "class_balance": [
+      {
+        "field": "dissolution_model_features.diss_at_risk",
+        "split": "test",
+        "counts": {
+          "true": 5,
+          "false": 11
+        }
+      }
+    ],
+    "sample_size_rationale": "Each product and each line has at least 6 test batches, the SME target in SME-MEMO-0004; the fictional set is small by design",
+    "rationale_ref": "ref-sme-memo-01"
+  }
+}

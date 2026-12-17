@@ -1,0 +1,208 @@
+{
+  "$schema": "https://w3id.org/lusmid/profiles/0.1/datapackage.json",
+  "name": "lusmid-example-airmid-cso-pharma-exports",
+  "title": "Irish exports of medicinal and pharmaceutical products by country (CSO TSM10, Airmid Éireann)",
+  "description": "Monthly Irish exports of SITC 54 medicinal and pharmaceutical products by destination, euro thousand. Source: Central Statistics Office, Ireland (table TSM10), CC BY 4.0. Collected by Airmid Éireann.",
+  "homepage": "https://priyalifescience.com/airmed",
+  "keywords": [
+    "Ireland",
+    "pharmaceutical exports",
+    "SITC 54",
+    "CSO",
+    "Airmid Éireann",
+    "open data"
+  ],
+  "contributors": [
+    {
+      "title": "Priya Life Science (Airmid Éireann); Sreepriya, Founder & Editor",
+      "roles": [
+        "creator",
+        "publisher"
+      ]
+    },
+    {
+      "title": "Central Statistics Office, Ireland",
+      "roles": [
+        "source"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Central Statistics Office, Ireland, table TSM10",
+      "path": "https://ws.cso.ie/public/api.jsonrpc"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "lusmid:dcat": {
+    "theme": [
+      {
+        "code": "ECON",
+        "label": "Economy and finance"
+      }
+    ],
+    "spatial": [
+      {
+        "iri": "http://publications.europa.eu/resource/authority/country/IRL",
+        "bbox": "POLYGON((-10.48 51.42, -5.99 51.42, -5.99 55.39, -10.48 55.39, -10.48 51.42))",
+        "centroid": "POINT(-7.94 53.42)"
+      }
+    ],
+    "temporal": {
+      "start": "2015-01-01",
+      "end": "2026-07-31"
+    },
+    "contact_point": {
+      "name": "Priya Life Science (Airmid Éireann)",
+      "email": "info@priyalifescience.com",
+      "url": "https://priyalifescience.com/airmed"
+    },
+    "licence_types": {
+      "CC-BY-4.0": "Attribution"
+    },
+    "publisher_type": {
+      "code": "PrivateIndividual(s)",
+      "label": "Private individual(s)"
+    },
+    "publisher_description": "Independent data and news website on the pharma and life-science industry in Ireland, run by its founder",
+    "availability": "STABLE"
+  },
+  "lusmid": {
+    "spec": "https://w3id.org/lusmid/spec/0.1",
+    "level_claimed": "2",
+    "profiles": [
+      "lusmid:public-reference/0.1"
+    ],
+    "record_class": "public_reference",
+    "access": "public",
+    "personal_data": "none",
+    "licences": [
+      {
+        "name": "CC-BY-4.0"
+      }
+    ],
+    "dataset_version": "0.2.0+data.2026-10-13",
+    "frozen": true,
+    "regulatory_baseline": "xw-2026.12-a22draft2025-07",
+    "created_at": "2026-12-09T09:00:00+00:00",
+    "package_hash": "5cefeb2086ac908a7f47b85aae5cb2b8b7313fad1cb04df9116e405cbdd8dbd6"
+  },
+  "resources": [
+    {
+      "name": "cso_pharma_exports",
+      "path": "data/cso_pharma_exports.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "One row per month and destination",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "yearmonth",
+            "description": "Month (YYYY-MM)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "CSO country or territory code",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "CSO TSM10 destination codes"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Destination country or territory, as named by CSO",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "exports_eur_thousand",
+            "type": "number",
+            "description": "Value of exports of SITC 54 medicinal and pharmaceutical products, euro thousand; empty = not published",
+            "lusmid:origin": "raw",
+            "lusmid:currency": "EUR",
+            "lusmid:missingMeaning": "not published by CSO"
+          }
+        ],
+        "primaryKey": [
+          "month",
+          "country_code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "bytes": 200593,
+      "hash": "sha256:2a0a0bf2126378fffabac149fe7b283e19f4a701ffa1166cb599bfa3b491f320"
+    },
+    {
+      "name": "refs",
+      "path": "evidence/refs.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Pointer to the Airmid v1 release catalogue",
+      "bytes": 522,
+      "hash": "sha256:f7c0cd95e042a16edbad043031aea57515245d2601f90d17611f6bf37b11ba13"
+    },
+    {
+      "name": "provenance",
+      "path": "provenance.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Provenance of the data file (clause 9)",
+      "bytes": 3199,
+      "hash": "sha256:68d74b781e178da49424297dfdd76b8e2b76dca4db80d52028b33f3c9714f758"
+    },
+    {
+      "name": "quality",
+      "path": "quality.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Quality claims, recomputed by the self-check (clause 10)",
+      "bytes": 3716,
+      "hash": "sha256:1802f31ea2aecfca2619227df3a7c5956db7f977a2d502d10c86dd60a4bdecd2"
+    },
+    {
+      "name": "dcat",
+      "path": "dcat.jsonld",
+      "lusmid:role": "view",
+      "mediatype": "application/ld+json",
+      "description": "DCAT-AP 3.0.1 view generated by lusmid build (5.8.3)",
+      "bytes": 13930,
+      "hash": "sha256:0da74085776d7bf11bc5512a91117feb24bfda29d6652b320cffaf32d7a862a5"
+    },
+    {
+      "name": "readme",
+      "path": "README.md",
+      "lusmid:role": "card",
+      "mediatype": "text/markdown",
+      "bytes": 3755,
+      "hash": "sha256:741591cbc8aa4ea1f1320f86451a44a096a6cc148a20c478be541ee4eebd8471"
+    },
+    {
+      "name": "dictionary",
+      "path": "dictionary.csv",
+      "lusmid:role": "view",
+      "mediatype": "text/csv",
+      "description": "Data dictionary generated from the Table Schemas (R5-31)",
+      "bytes": 633,
+      "hash": "sha256:d10b70861bcb8d05ae497277441cc41719b67c4121dbcc054186e6ee9e3aec1f"
+    },
+    {
+      "name": "croissant-json",
+      "path": "croissant.json",
+      "lusmid:role": "view",
+      "mediatype": "application/json",
+      "bytes": 7329,
+      "hash": "sha256:0ed416dcb93be125e2ab9ee1844af745fe6417af5a599d1cbcf99643b9db12ca"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "vector": "canonical_basic",
+  "kind": "canonical_hash",
+  "note": "R5-08: lusmid.package_hash and the bytes and hash of view resources are removed before RFC 8785",
+  "input": "canonical_basic.input.json",
+  "canonical": "canonical_basic.canonical.json",
+  "sha256": "8c9fcadc37d285bfb7de9565663cdc6240e60af57ce2b6b9ac6e265815234503"
+}

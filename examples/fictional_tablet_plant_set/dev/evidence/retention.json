@@ -1,0 +1,24 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/retention.schema.json",
+  "entries": [
+    {
+      "retention_class": "batch_record_commercial",
+      "product_type": "commercial",
+      "basis": "Chapter 4 consultation draft s.4.77 (draft value): longer of expiry + 1 year and QP certification + 5 years",
+      "retain_until": "2031-04-13",
+      "read_only": true,
+      "location_class": "eqms_read_only_archive",
+      "last_restore_test": "2026-11-02"
+    },
+    {
+      "retention_class": "ai_test_evidence",
+      "product_type": "commercial",
+      "basis": "LUSMID draft proposal, not a regulatory rule: until the latest retain_until of any batch released with the tested model version, then the site rule (fictional)",
+      "retain_until": "2036-12-31",
+      "read_only": true,
+      "location_class": "validated_custody_repository",
+      "last_restore_test": "2026-11-30",
+      "restore_test_interval_days": 365
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/refs.schema.json",
+  "refs": [
+    {
+      "ref_id": "ref-scope-01",
+      "kind": "approval",
+      "system": "eqms:QMS-01",
+      "document_id": "QA-SCOPE-0001",
+      "version": "1",
+      "approved_at": "2026-01-02T10:00:00+00:00",
+      "sha256": "be9145cc478dd6db8205b563e5aa502860e1b2df4458896e8ec1048da2736e88",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-mes-01",
+      "kind": "validation_report",
+      "system": "eqms:QMS-01",
+      "document_id": "VAL-MES-0001",
+      "version": "3",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-lims-01",
+      "kind": "validation_report",
+      "system": "eqms:QMS-01",
+      "document_id": "VAL-LIMS-0002",
+      "version": "2",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-qms-01",
+      "kind": "validation_report",
+      "system": "eqms:QMS-01",
+      "document_id": "VAL-QMS-0001",
+      "version": "4",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    }
+  ]
+}

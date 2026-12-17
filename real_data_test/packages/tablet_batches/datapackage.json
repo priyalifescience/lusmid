@@ -1,0 +1,809 @@
+{
+  "$schema": "https://w3id.org/lusmid/profiles/0.1/datapackage.json",
+  "name": "lusmid-real-tablet-batches",
+  "title": "Laboratory and process data of 1,005 real tablet batches",
+  "description": "Raw material, in-process, compression and final quality results of 1,005 production batches of one cholesterol-lowering film-coated tablet, 2018 to 2021. Published by Janja Žagar and Jurij Mihelič, anonymised, CC BY 4.0. Repackaged without changing any result.",
+  "homepage": "https://priyalifescience.com/lusmid",
+  "keywords": [
+    "tablet manufacturing",
+    "batch data",
+    "dissolution",
+    "open data"
+  ],
+  "contributors": [
+    {
+      "title": "Janja Žagar",
+      "roles": [
+        "creator"
+      ]
+    },
+    {
+      "title": "Jurij Mihelič",
+      "roles": [
+        "creator"
+      ]
+    },
+    {
+      "title": "Priya Life Science",
+      "roles": [
+        "publisher"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Žagar J, Mihelič J. Big data collection in pharmaceutical manufacturing. figshare, 2021",
+      "path": "https://doi.org/10.6084/m9.figshare.c.5645578.v3"
+    },
+    {
+      "title": "Žagar J, Mihelič J. Scientific Data 9, 99 (2022)",
+      "path": "https://doi.org/10.1038/s41597-022-01203-x"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "lusmid:dcat": {
+    "theme": [
+      {
+        "code": "HEAL",
+        "label": "Health"
+      }
+    ],
+    "contact_point": {
+      "name": "Priya Life Science",
+      "email": "info@priyalifescience.com",
+      "url": "https://priyalifescience.com/lusmid"
+    },
+    "licence_types": {
+      "CC-BY-4.0": "Attribution"
+    },
+    "publisher_type": {
+      "code": "PrivateIndividual(s)",
+      "label": "Private individual(s)"
+    },
+    "publisher_description": "Independent data and news website on the pharma and life-science industry in Ireland, run by its founder",
+    "temporal": {
+      "start": "2018-11-01",
+      "end": "2021-04-30"
+    },
+    "availability": "EXPERIMENTAL"
+  },
+  "lusmid": {
+    "spec": "https://w3id.org/lusmid/spec/0.1",
+    "level_claimed": "2",
+    "profiles": [
+      "lusmid:public-reference/0.1"
+    ],
+    "record_class": "public_reference",
+    "access": "public",
+    "personal_data": "none",
+    "licences": [
+      {
+        "name": "CC-BY-4.0"
+      }
+    ],
+    "dataset_version": "0.1.0",
+    "frozen": true,
+    "regulatory_baseline": "xw-2026.12-a22draft2025-07",
+    "created_at": "2026-12-17T08:00:00+00:00",
+    "package_hash": "bce39b7d4fd5cb979d2a3d91827b7c2a13fd8d80d70607fd4608527f937a61bd"
+  },
+  "resources": [
+    {
+      "name": "laboratory",
+      "path": "data/laboratory.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "One row per production batch: materials, in-process and final results",
+      "schema": {
+        "fields": [
+          {
+            "name": "batch",
+            "type": "string",
+            "description": "Batch number (anonymised by the authors)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product code: groups batches of the same strength and size",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "strength_mg",
+            "type": "number",
+            "description": "Active ingredient per tablet, written as 5MG, 10M, 20M or 40M in the source",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-clean-01",
+            "lusmid:unit": "mg"
+          },
+          {
+            "name": "size_tablets",
+            "type": "integer",
+            "description": "Target number of tablets in the batch",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "{tablet}"
+          },
+          {
+            "name": "start_month",
+            "type": "yearmonth",
+            "description": "Month in which production started, from Slovenian short month names such as avg.20",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-clean-01"
+          },
+          {
+            "name": "api_code",
+            "type": "string",
+            "description": "Material code of the active ingredient (anonymised by the authors)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "api_batch",
+            "type": "string",
+            "description": "Batch number of the active ingredient (anonymised)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "smcc_batch",
+            "type": "string",
+            "description": "Batch number of the silicified microcrystalline cellulose (anonymised)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "lactose_batch",
+            "type": "string",
+            "description": "Batch number of the lactose (anonymised)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "starch_batch",
+            "type": "string",
+            "description": "Batch number of the starch (anonymised)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "api_water",
+            "type": "number",
+            "description": "Water in the active ingredient, loss on drying",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%",
+            "lusmid:missingMeaning": "Not given by the authors. The paper says the missing results belong to one source of the active ingredient"
+          },
+          {
+            "name": "api_total_impurities",
+            "type": "number",
+            "description": "Total impurities of the active ingredient, HPLC",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%",
+            "lusmid:missingMeaning": "Not given by the authors. The paper says the missing results belong to one source of the active ingredient"
+          },
+          {
+            "name": "api_l_impurity",
+            "type": "number",
+            "description": "Impurity L of the active ingredient, HPLC",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%",
+            "lusmid:missingMeaning": "Not given by the authors. The paper says the missing results belong to one source of the active ingredient"
+          },
+          {
+            "name": "api_content",
+            "type": "number",
+            "description": "Active ingredient content in the raw material",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%",
+            "lusmid:missingMeaning": "Not given by the authors. The paper says the missing results belong to one source of the active ingredient"
+          },
+          {
+            "name": "api_ps01",
+            "type": "number",
+            "description": "Active ingredient particle diameter at 10% cumulative volume",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "um",
+            "lusmid:missingMeaning": "Not given by the authors. The paper says the missing results belong to one source of the active ingredient"
+          },
+          {
+            "name": "api_ps05",
+            "type": "number",
+            "description": "Active ingredient particle diameter at 50% cumulative volume",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "um",
+            "lusmid:missingMeaning": "Not given by the authors. The paper says the missing results belong to one source of the active ingredient"
+          },
+          {
+            "name": "api_ps09",
+            "type": "number",
+            "description": "Active ingredient particle diameter at 90% cumulative volume",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "um",
+            "lusmid:missingMeaning": "Not given by the authors. The paper says the missing results belong to one source of the active ingredient"
+          },
+          {
+            "name": "lactose_water",
+            "type": "number",
+            "description": "Water in the lactose, loss on drying",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "lactose_sieve0045",
+            "type": "number",
+            "description": "Lactose, weighted residual on the 0.045 mm sieve",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "lactose_sieve015",
+            "type": "number",
+            "description": "Lactose, weighted residual on the 0.15 mm sieve",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "lactose_sieve025",
+            "type": "number",
+            "description": "Lactose, weighted residual on the 0.25 mm sieve",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "smcc_water",
+            "type": "number",
+            "description": "Water in the silicified microcrystalline cellulose",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "smcc_td",
+            "type": "number",
+            "description": "Tap density of the silicified microcrystalline cellulose",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "g/mL"
+          },
+          {
+            "name": "smcc_bd",
+            "type": "number",
+            "description": "Bulk density of the silicified microcrystalline cellulose",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "g/mL"
+          },
+          {
+            "name": "smcc_ps01",
+            "type": "number",
+            "description": "Silicified microcrystalline cellulose particle diameter at 10% cumulative volume",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "um"
+          },
+          {
+            "name": "smcc_ps05",
+            "type": "number",
+            "description": "Silicified microcrystalline cellulose particle diameter at 50% cumulative volume",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "um"
+          },
+          {
+            "name": "smcc_ps09",
+            "type": "number",
+            "description": "Silicified microcrystalline cellulose particle diameter at 90% cumulative volume",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "um"
+          },
+          {
+            "name": "starch_ph",
+            "type": "number",
+            "description": "pH of the starch",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "[pH]"
+          },
+          {
+            "name": "starch_water",
+            "type": "number",
+            "description": "Water in the starch, loss on drying",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "tbl_min_thickness",
+            "type": "number",
+            "description": "Smallest tablet core thickness during compression",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          },
+          {
+            "name": "tbl_max_thickness",
+            "type": "number",
+            "description": "Largest tablet core thickness during compression",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          },
+          {
+            "name": "fct_min_thickness",
+            "type": "number",
+            "description": "Smallest film-coated tablet thickness",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          },
+          {
+            "name": "fct_max_thickness",
+            "type": "number",
+            "description": "Largest film-coated tablet thickness",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          },
+          {
+            "name": "tbl_min_weight",
+            "type": "number",
+            "description": "Smallest tablet core weight during compression",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mg",
+            "lusmid:missingMeaning": "Not given by the authors, reason not stated"
+          },
+          {
+            "name": "tbl_max_weight",
+            "type": "number",
+            "description": "Largest tablet core weight during compression",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mg",
+            "lusmid:missingMeaning": "Not given by the authors, reason not stated"
+          },
+          {
+            "name": "tbl_rsd_weight",
+            "type": "number",
+            "description": "Relative standard deviation of the tablet core weight",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "fct_rsd_weight",
+            "type": "number",
+            "description": "Relative standard deviation of the film-coated tablet weight",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "tbl_min_hardness",
+            "type": "number",
+            "description": "Smallest tablet core hardness",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "tbl_max_hardness",
+            "type": "number",
+            "description": "Largest tablet core hardness",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "tbl_av_hardness",
+            "type": "number",
+            "description": "Average tablet core hardness",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "fct_min_hardness",
+            "type": "number",
+            "description": "Smallest film-coated tablet hardness",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "fct_max_hardness",
+            "type": "number",
+            "description": "Largest film-coated tablet hardness",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "fct_av_hardness",
+            "type": "number",
+            "description": "Average film-coated tablet hardness",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "tbl_max_diameter",
+            "type": "number",
+            "description": "Largest tablet core diameter. The paper does not describe this column; meaning and unit are read from its name and the other size columns",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          },
+          {
+            "name": "fct_max_diameter",
+            "type": "number",
+            "description": "Largest film-coated tablet diameter. The paper does not describe this column; meaning and unit are read from its name and the other size columns",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          },
+          {
+            "name": "tbl_tensile",
+            "type": "number",
+            "description": "Tablet core tensile strength, a hardness value adjusted for size. The paper gives no unit",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "1"
+          },
+          {
+            "name": "fct_tensile",
+            "type": "number",
+            "description": "Film-coated tablet tensile strength, a hardness value adjusted for size. The paper gives no unit",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "1"
+          },
+          {
+            "name": "tbl_yield",
+            "type": "number",
+            "description": "Yield of compression against the target quantity",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "batch_yield",
+            "type": "number",
+            "description": "Yield of the whole batch against the target quantity",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "dissolution_av",
+            "type": "number",
+            "description": "Active ingredient released from the final tablet in 30 minutes, average",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "dissolution_min",
+            "type": "number",
+            "description": "Active ingredient released from the final tablet in 30 minutes, lowest tablet",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "residual_solvent",
+            "type": "number",
+            "description": "Residual solvent in the final product, gas chromatography",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "impurities_total",
+            "type": "number",
+            "description": "Total impurities in the final product, HPLC",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "impurity_o",
+            "type": "number",
+            "description": "Impurity O in the final product, HPLC",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "impurity_l",
+            "type": "number",
+            "description": "Impurity L in the final product, HPLC",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          }
+        ],
+        "primaryKey": [
+          "batch"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "bytes": 268882,
+      "hash": "sha256:7e65d089a0b990f0abdfc77b9687a46ec47af5ec9e73ecd79c255097e59236f0"
+    },
+    {
+      "name": "process",
+      "path": "data/process.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "One row per production batch: values calculated by the authors from the tablet press time series",
+      "schema": {
+        "fields": [
+          {
+            "name": "batch",
+            "type": "string",
+            "description": "Batch number, the same as in the laboratory table",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product code",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "tbl_speed_mean",
+            "type": "number",
+            "description": "Mean tablet press speed without stops. The paper says tablets per hour, but the values (60 to 272) do not fit that unit, so no unit is stated",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "1"
+          },
+          {
+            "name": "tbl_speed_change",
+            "type": "number",
+            "description": "Number of press speed changes, adjusted for batch size",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "1"
+          },
+          {
+            "name": "tbl_speed_0_duration",
+            "type": "number",
+            "description": "Time at speed 0, adjusted for batch size, weekends excluded. The paper gives no unit",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "1"
+          },
+          {
+            "name": "total_waste",
+            "type": "number",
+            "description": "Rejected tablets per batch, adjusted for batch size",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "{tablet}"
+          },
+          {
+            "name": "startup_waste",
+            "type": "number",
+            "description": "Rejected tablets during start-up",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "{tablet}"
+          },
+          {
+            "name": "weekend",
+            "type": "boolean",
+            "description": "Batch ran over a weekend",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          },
+          {
+            "name": "fom_mean",
+            "type": "number",
+            "description": "Mean filling device speed, rotations per minute",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "/min"
+          },
+          {
+            "name": "fom_change",
+            "type": "number",
+            "description": "Number of filling device speed changes",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "1"
+          },
+          {
+            "name": "SREL_startup_mean",
+            "type": "number",
+            "description": "Mean relative deviation of the main compression force during start-up",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "SREL_production_mean",
+            "type": "number",
+            "description": "Mean relative deviation of the main compression force during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "SREL_production_max",
+            "type": "number",
+            "description": "Largest relative deviation of the main compression force during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "main_CompForce_mean",
+            "type": "number",
+            "description": "Mean main compression force during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "kN"
+          },
+          {
+            "name": "main_CompForce_sd",
+            "type": "number",
+            "description": "Standard deviation of the main compression force during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "kN"
+          },
+          {
+            "name": "main_CompForce_median",
+            "type": "number",
+            "description": "Median main compression force during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "kN"
+          },
+          {
+            "name": "pre_CompForce_mean",
+            "type": "number",
+            "description": "Mean pre-compression force during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "kN"
+          },
+          {
+            "name": "tbl_fill_mean",
+            "type": "number",
+            "description": "Mean tablet fill depth during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          },
+          {
+            "name": "tbl_fill_sd",
+            "type": "number",
+            "description": "Standard deviation of the fill depth during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          },
+          {
+            "name": "cyl_height_mean",
+            "type": "number",
+            "description": "Mean cylindrical height during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          },
+          {
+            "name": "stiffness_mean",
+            "type": "number",
+            "description": "Mean bottom punch stiffness during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "stiffness_max",
+            "type": "number",
+            "description": "Largest bottom punch stiffness during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "stiffness_min",
+            "type": "number",
+            "description": "Smallest bottom punch stiffness during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "ejection_mean",
+            "type": "number",
+            "description": "Mean ejection force during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "ejection_max",
+            "type": "number",
+            "description": "Largest ejection force during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "ejection_min",
+            "type": "number",
+            "description": "Smallest ejection force during the production phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "Startup_tbl_fill_maxDifference",
+            "type": "number",
+            "description": "Largest difference in fill depth during start-up",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          },
+          {
+            "name": "Startup_main_CompForce_mean",
+            "type": "number",
+            "description": "Mean main compression force during start-up",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "kN"
+          },
+          {
+            "name": "Startup_tbl_fill_mean",
+            "type": "number",
+            "description": "Mean fill depth during start-up",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          }
+        ],
+        "primaryKey": [
+          "batch"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "batch"
+            ],
+            "reference": {
+              "resource": "laboratory",
+              "fields": [
+                "batch"
+              ]
+            }
+          }
+        ]
+      },
+      "bytes": 232009,
+      "hash": "sha256:789f65f57399b190b7d15b7d1c70111d5fc62149307b0ee5a0a43aef35f08809"
+    },
+    {
+      "name": "refs",
+      "path": "evidence/refs.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Pointer to the download record",
+      "bytes": 476,
+      "hash": "sha256:f2b8e2d5b7dc2ec90a6ede866387ec1e2249d68fbcd639e4010167a182d08145"
+    },
+    {
+      "name": "provenance",
+      "path": "provenance.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Where the data came from and what was changed",
+      "bytes": 4838,
+      "hash": "sha256:084c859dd576ad1d03d5a6229fbb170703e5a5c0e93dc6ca31042e67ee72ff8e"
+    },
+    {
+      "name": "quality",
+      "path": "quality.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Quality claims, recomputed by the self-check",
+      "bytes": 4798,
+      "hash": "sha256:b031def24c1c5f1e8d2271b21fb2749a58eece4d39d38818dbafc2d2a81c0f61"
+    },
+    {
+      "name": "dcat",
+      "path": "dcat.jsonld",
+      "lusmid:role": "view",
+      "mediatype": "application/ld+json",
+      "description": "DCAT-AP 3.0.1 view generated by lusmid build",
+      "bytes": 18060,
+      "hash": "sha256:97b0ca72a68fac93edfd30a8e70a8d816b3d611ac9187d582d5d407a3b0f4b44"
+    },
+    {
+      "name": "readme",
+      "path": "README.md",
+      "lusmid:role": "card",
+      "mediatype": "text/markdown",
+      "bytes": 3377,
+      "hash": "sha256:1fb42cfb216a89bfe54abb98175dd7f51f991ae62a17be2cdb3c23271c428c31"
+    },
+    {
+      "name": "dictionary",
+      "path": "dictionary.csv",
+      "lusmid:role": "view",
+      "mediatype": "text/csv",
+      "description": "Data dictionary generated from the Table Schemas (R5-31)",
+      "bytes": 10076,
+      "hash": "sha256:20a5b8f5fed10787a21ea0078fa93a8ed17c6ca171dfddd2b7fdf1cc9747539d"
+    },
+    {
+      "name": "croissant-json",
+      "path": "croissant.json",
+      "lusmid:role": "view",
+      "mediatype": "application/json",
+      "bytes": 45170,
+      "hash": "sha256:7d4e2703791e97374d15851f52ebe53ea167938049c67144a18105028243d63b"
+    }
+  ]
+}

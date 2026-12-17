@@ -1,0 +1,515 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "dcatap": "http://data.europa.eu/r5r/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "adms": "http://www.w3.org/ns/adms#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/"
+  },
+  "@id": "https://priyalifescience.com/lusmid/",
+  "@type": "dcat:Dataset",
+  "dct:title": "Laboratory and process data of 1,005 real tablet batches",
+  "dct:description": "Raw material, in-process, compression and final quality results of 1,005 production batches of one cholesterol-lowering film-coated tablet, 2018 to 2021. Published by Janja Žagar and Jurij Mihelič, anonymised, CC BY 4.0. Repackaged without changing any result.",
+  "dct:identifier": "lusmid-real-tablet-batches",
+  "dcat:version": "0.1.0",
+  "dct:issued": {
+    "@value": "2026-12-17T08:00:00+00:00",
+    "@type": "xsd:dateTime"
+  },
+  "dct:conformsTo": [
+    {
+      "@id": "https://w3id.org/lusmid/spec/0.1",
+      "@type": "dct:Standard"
+    }
+  ],
+  "dct:accessRights": {
+    "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC",
+    "@type": "dct:RightsStatement"
+  },
+  "dcat:landingPage": {
+    "@id": "https://priyalifescience.com/lusmid",
+    "@type": "foaf:Document"
+  },
+  "dcat:keyword": [
+    "tablet manufacturing",
+    "batch data",
+    "dissolution",
+    "open data"
+  ],
+  "dct:publisher": {
+    "@type": "foaf:Agent",
+    "foaf:name": "Priya Life Science",
+    "dct:type": {
+      "@id": "http://purl.org/adms/publishertype/PrivateIndividual(s)",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "Private individual(s)"
+    },
+    "dct:description": "Independent data and news website on the pharma and life-science industry in Ireland, run by its founder"
+  },
+  "dcat:contactPoint": {
+    "@type": "vcard:Kind",
+    "vcard:fn": "Priya Life Science",
+    "vcard:hasEmail": {
+      "@id": "mailto:info@priyalifescience.com"
+    },
+    "vcard:hasURL": {
+      "@id": "https://priyalifescience.com/lusmid"
+    }
+  },
+  "dcat:theme": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/HEAL",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "Health"
+    }
+  ],
+  "dct:temporal": {
+    "@type": "dct:PeriodOfTime",
+    "dcat:startDate": {
+      "@value": "2018-11-01",
+      "@type": "xsd:date"
+    },
+    "dcat:endDate": {
+      "@value": "2021-04-30",
+      "@type": "xsd:date"
+    }
+  },
+  "dcat:distribution": [
+    {
+      "@id": "https://priyalifescience.com/lusmid/#distribution-laboratory",
+      "@type": "dcat:Distribution",
+      "dct:title": "laboratory",
+      "dcat:accessURL": {
+        "@id": "https://priyalifescience.com/lusmid/"
+      },
+      "lusmid:path": "data/laboratory.csv",
+      "dct:description": "One row per production batch: materials, in-process and final results",
+      "dct:license": {
+        "@id": "http://publications.europa.eu/resource/authority/licence/CC_BY_4_0",
+        "@type": "dct:LicenseDocument",
+        "dct:identifier": "CC-BY-4.0",
+        "dct:type": {
+          "@id": "http://purl.org/adms/licencetype/Attribution",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "Attribution"
+        }
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://priyalifescience.com/lusmid/datapackage.json#/resources/0/schema",
+          "@type": "dct:Standard"
+        }
+      ],
+      "dcat:byteSize": {
+        "@value": "268882",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "7e65d089a0b990f0abdfc77b9687a46ec47af5ec9e73ecd79c255097e59236f0",
+          "@type": "xsd:hexBinary"
+        }
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/csv",
+        "@type": "dct:MediaType"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV",
+        "@type": "dct:MediaTypeOrExtent"
+      },
+      "dcatap:availability": {
+        "@id": "http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL",
+        "@type": "skos:Concept",
+        "skos:prefLabel": "EXPERIMENTAL"
+      }
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#distribution-process",
+      "@type": "dcat:Distribution",
+      "dct:title": "process",
+      "dcat:accessURL": {
+        "@id": "https://priyalifescience.com/lusmid/"
+      },
+      "lusmid:path": "data/process.csv",
+      "dct:description": "One row per production batch: values calculated by the authors from the tablet press time series",
+      "dct:license": {
+        "@id": "http://publications.europa.eu/resource/authority/licence/CC_BY_4_0",
+        "@type": "dct:LicenseDocument",
+        "dct:identifier": "CC-BY-4.0",
+        "dct:type": {
+          "@id": "http://purl.org/adms/licencetype/Attribution",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "Attribution"
+        }
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://priyalifescience.com/lusmid/datapackage.json#/resources/1/schema",
+          "@type": "dct:Standard"
+        }
+      ],
+      "dcat:byteSize": {
+        "@value": "232009",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "789f65f57399b190b7d15b7d1c70111d5fc62149307b0ee5a0a43aef35f08809",
+          "@type": "xsd:hexBinary"
+        }
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/csv",
+        "@type": "dct:MediaType"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV",
+        "@type": "dct:MediaTypeOrExtent"
+      },
+      "dcatap:availability": {
+        "@id": "http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL",
+        "@type": "skos:Concept",
+        "skos:prefLabel": "EXPERIMENTAL"
+      }
+    }
+  ],
+  "dqv:hasQualityMeasurement": [
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-batch-c",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-batch-c",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-laboratory"
+      },
+      "lusmid:field": "batch",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-dissolution_min-c",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-dissolution_min-c",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-laboratory"
+      },
+      "lusmid:field": "dissolution_min",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-impurities_total-c",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-impurities_total-c",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-laboratory"
+      },
+      "lusmid:field": "impurities_total",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-tbl_av_hardness-c",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-tbl_av_hardness-c",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-laboratory"
+      },
+      "lusmid:field": "tbl_av_hardness",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-api_water-c",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "0.9741",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-api_water-c",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "as published; results of one source of the active ingredient are missing",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-laboratory"
+      },
+      "lusmid:field": "api_water",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-api_l_impurity-c",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "0.6318",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-api_l_impurity-c",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "as published; results of one source of the active ingredient are missing",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-laboratory"
+      },
+      "lusmid:field": "api_l_impurity",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-diss-t",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-type_conformance",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence/conformance",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "conformance",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "coherence"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-diss-t",
+      "lusmid:dimension": "coherence",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:type_conformance",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-laboratory"
+      },
+      "lusmid:field": "dissolution_min",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-month-t",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-type_conformance",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence/conformance",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "conformance",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "coherence"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-month-t",
+      "lusmid:dimension": "coherence",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:type_conformance",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-laboratory"
+      },
+      "lusmid:field": "start_month",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    }
+  ],
+  "lusmid:packageHash": "bce39b7d4fd5cb979d2a3d91827b7c2a13fd8d80d70607fd4608527f937a61bd"
+}

@@ -1,0 +1,227 @@
+{
+  "$schema": "https://w3id.org/lusmid/profiles/0.1/datapackage.json",
+  "name": "lusmid-l2-test-fictional-exports",
+  "title": "Fictional monthly exports (LUSMID Level 2 test package)",
+  "description": "Fictional public_reference package for the LUSMID Level 2 self-check tests. Synthetic.",
+  "homepage": "https://example.org/lusmid-tests/fictional-exports",
+  "contributors": [
+    {
+      "title": "LUSMID test suite (fictional publisher)",
+      "roles": [
+        "creator"
+      ]
+    }
+  ],
+  "lusmid": {
+    "spec": "https://w3id.org/lusmid/spec/0.1",
+    "level_claimed": "2",
+    "profiles": [
+      "lusmid:public-reference/0.1"
+    ],
+    "record_class": "public_reference",
+    "access": "public",
+    "personal_data": "none",
+    "licences": [
+      {
+        "name": "CC-BY-4.0"
+      }
+    ],
+    "dataset_version": "1.1.0+data.2026-12-08",
+    "frozen": true,
+    "regulatory_baseline": "xw-2026.12-a22draft2025-07",
+    "created_at": "2026-12-09T09:00:00+00:00",
+    "synthetic_example": true,
+    "external_anchor": {
+      "kind": "doi_record",
+      "doi": "10.0000/lusmid-test.fictional-exports.v1",
+      "uri": "https://example.org/lusmid-tests/doi/fictional-exports-v1"
+    },
+    "package_hash": "cbcd2ede1e3a8c01d2d9a3bb3a1e14a808ec67b682383869812c63851f36722a"
+  },
+  "resources": [
+    {
+      "name": "exports",
+      "path": "data/exports.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "Fictional monthly exports, one row per month and destination",
+      "schema": {
+        "fields": [
+          {
+            "name": "row_id",
+            "type": "string",
+            "description": "Row identifier",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "period",
+            "type": "yearmonth",
+            "description": "Reference month",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "destination_code",
+            "type": "string",
+            "description": "Fictional destination code",
+            "lusmid:origin": "raw",
+            "categories": [
+              "XA",
+              "XB"
+            ]
+          },
+          {
+            "name": "value_eur_thousand",
+            "type": "number",
+            "description": "Export value, thousand euro",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "{thousand_EUR}"
+          },
+          {
+            "name": "value_eur_million",
+            "type": "number",
+            "description": "Export value, million euro",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-derive-01",
+            "lusmid:unit": "{million_EUR}"
+          },
+          {
+            "name": "is_synthetic",
+            "type": "boolean",
+            "description": "Always true: every record is fictional (R6-34)",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          }
+        ],
+        "primaryKey": [
+          "row_id"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 319,
+      "hash": "sha256:5633a8840a5b5ad6fd922d5f1dd16b44bb8e2518db2a29dc42e55adf2e72c2f3"
+    },
+    {
+      "name": "refs",
+      "path": "evidence/refs.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Pointers used in this package (fictional)",
+      "bytes": 359,
+      "hash": "sha256:bbfc52532baa30ccd9ceb6cd5096733e1e11a40ce4a3e4ba78f957697f07c342"
+    },
+    {
+      "name": "provenance",
+      "path": "provenance.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Provenance of every resource (clause 9)",
+      "bytes": 2512,
+      "hash": "sha256:b2e3a2eb883764cd1f62f20d34b9a16cbaf988dfbda929df8ca3efc9ca84cfc8"
+    },
+    {
+      "name": "quality",
+      "path": "quality.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Quality claims (clause 10)",
+      "bytes": 2357,
+      "hash": "sha256:9f11312dde20f4f6404360ff8313f2f18dd60719bb4a068b676f08e92c090484"
+    },
+    {
+      "name": "exclusions",
+      "path": "exclusions.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Excluded records (R9-05)",
+      "bytes": 290,
+      "hash": "sha256:c00a5d928757ce9b265a4213d954b625d90bbf0006204b8cd349bbdf3fa2ce53"
+    },
+    {
+      "name": "retained_records",
+      "path": "evidence/retained_records.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Hash list of the retained raw set (R9-05)",
+      "bytes": 1066,
+      "hash": "sha256:636e91eab795f18e2530f77577098f01701ebca40da100f5ae2a342a8e40955f"
+    },
+    {
+      "name": "readme",
+      "path": "README.md",
+      "lusmid:role": "card",
+      "mediatype": "text/markdown",
+      "bytes": 1635,
+      "hash": "sha256:6341e24f64c97b261787df094f0bc78527b2e4a2602bca78eb0958ee3f9934c1"
+    },
+    {
+      "name": "dcat",
+      "path": "dcat.jsonld",
+      "lusmid:role": "view",
+      "mediatype": "application/ld+json",
+      "description": "DCAT-AP 3.0.1 view generated by lusmid build (5.8.3)",
+      "bytes": 10753,
+      "hash": "sha256:e255f66aba1a656c86f17d5c0830acc8ed18906a46cfdef24072459ac08592e2"
+    },
+    {
+      "name": "dictionary",
+      "path": "dictionary.csv",
+      "lusmid:role": "view",
+      "mediatype": "text/csv",
+      "description": "Data dictionary generated from the Table Schemas (R5-31)",
+      "bytes": 647,
+      "hash": "sha256:2fea7d22c8ee376a0259568755f15b7cae63c199a79d24247735ceeecc33ebdf"
+    },
+    {
+      "name": "croissant-json",
+      "path": "croissant.json",
+      "lusmid:role": "view",
+      "mediatype": "application/json",
+      "bytes": 6411,
+      "hash": "sha256:8f29952843eae66695962938a52e79bfb75458d07ccc98e3d44572026bcd5577"
+    }
+  ],
+  "keywords": [
+    "fictional",
+    "exports",
+    "lusmid test"
+  ],
+  "lusmid:dcat": {
+    "theme": [
+      {
+        "code": "ECON",
+        "label": "Economy and finance"
+      }
+    ],
+    "spatial": [
+      {
+        "iri": "https://example.org/lusmid-tests/place/fictional-region-x",
+        "bbox": "POLYGON((0 0, 1 0, 1 1, 0 1, 0 0))",
+        "centroid": "POINT(0.5 0.5)"
+      }
+    ],
+    "temporal": {
+      "start": "2026-01-01",
+      "end": "2026-03-31"
+    },
+    "publisher_type": "NonProfitOrganisation",
+    "contact_point": {
+      "name": "LUSMID test suite contact (fictional)",
+      "url": "https://example.org/lusmid-tests/contact"
+    },
+    "availability": "STABLE",
+    "licence_types": {
+      "CC-BY-4.0": "Attribution"
+    }
+  }
+}

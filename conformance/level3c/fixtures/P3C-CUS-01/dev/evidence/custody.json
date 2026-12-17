@@ -1,0 +1,39 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/custody.schema.json",
+  "repository_location_class": "validated_custody_repository",
+  "acl": {
+    "ref_id": "ref-custody-acl-01",
+    "retain_until": "2036-12-31"
+  },
+  "access_log": {
+    "ref_id": "ref-custody-access-log-01",
+    "retain_until": "2036-12-31"
+  },
+  "change_log": {
+    "ref_id": "ref-custody-change-log-01",
+    "retain_until": "2036-12-31"
+  },
+  "no_copies_attestation": {
+    "attested_by": "svc-split-01",
+    "attested_at": "2026-10-16T09:00:00+00:00",
+    "statement": "No copy of the fictional test data exists outside the repository"
+  },
+  "test_access_ids": {
+    "ids": [
+      "U-7TC41K",
+      "U-9QA52R"
+    ],
+    "export_ref": "ref-access-test-ids-01"
+  },
+  "development_ids": {
+    "ids": [
+      "U-3HX8TA",
+      "U-2DS63M"
+    ],
+    "export_ref": "ref-access-dev-ids-01"
+  },
+  "overlaps": [],
+  "master": {
+    "ref_id": "ref-custody-master-01"
+  }
+}

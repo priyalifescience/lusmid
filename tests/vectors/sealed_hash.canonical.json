@@ -1,0 +1,1 @@
+{"lusmid":{"dataset_role":"test","frozen":true},"name":"vector-sealed","resources":[{"bytes":10,"hash":"sha256:abababababababababababababababababababababababababababababababab","lusmid:role":"data","name":"test","path":"data/test.csv"},{"lusmid:role":"view","name":"sums","path":"SHA256SUMS"}]}

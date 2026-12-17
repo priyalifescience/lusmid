@@ -1,0 +1,13 @@
+{
+  "activities": [
+    {
+      "id": "act-pseudonymise-01",
+      "kind": "pseudonymisation",
+      "started_at": "2026-12-09T08:00:00+00:00",
+      "ended_at": "2026-12-09T08:01:00+00:00",
+      "generated": [
+        "data/batch_records.csv"
+      ]
+    }
+  ]
+}

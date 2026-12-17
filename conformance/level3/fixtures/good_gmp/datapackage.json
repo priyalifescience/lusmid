@@ -1,0 +1,1688 @@
+{
+  "$schema": "https://w3id.org/lusmid/profiles/0.1/datapackage.json",
+  "name": "lusmid-example-fictional-tablet-plant",
+  "title": "Fictional tablet plant: batch, process, QC and deviation records (LUSMID example)",
+  "description": "FICTIONAL gmp_record example package for the LUSMID self-check tool (gmp-record, qc-results and batch-process profiles). Every record is synthetic; it can never be GMP evidence.",
+  "homepage": "https://priyalifescience.com/lusmid/examples/fictional-tablet-plant",
+  "contributors": [
+    {
+      "title": "Priya Life Science (LUSMID maintainers)",
+      "roles": [
+        "creator"
+      ]
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "lusmid": {
+    "spec": "https://w3id.org/lusmid/spec/0.1",
+    "level_claimed": "3",
+    "profiles": [
+      "lusmid:gmp-record/0.1",
+      "lusmid:qc-results/0.1",
+      "lusmid:batch-process/0.1"
+    ],
+    "record_class": "gmp_record",
+    "access": "restricted",
+    "personal_data": "pseudonymised",
+    "licences": [
+      {
+        "name": "CC0-1.0"
+      }
+    ],
+    "dataset_version": "0.3.0+data.2026-12-08",
+    "frozen": true,
+    "regulatory_baseline": "xw-2026.12-a22draft2025-07",
+    "created_at": "2026-12-09T09:00:00+00:00",
+    "residency": [
+      "IE"
+    ],
+    "external_llm_allowed": false,
+    "actor_id_pattern": "^(U|S)-[A-Z0-9]{6}$",
+    "identity_map_ref": {
+      "ref_id": "ref-idmap-01"
+    },
+    "synthetic_example": true,
+    "governance": {
+      "gmp_scope_decision": {
+        "decision": "in_gmp",
+        "approval": {
+          "ref_id": "ref-scope-01",
+          "sha256": "be9145cc478dd6db8205b563e5aa502860e1b2df4458896e8ec1048da2736e88"
+        }
+      },
+      "data_criticality": {
+        "class": "high",
+        "rationale": "Release test results and batch records feed batch review (fictional)",
+        "pointer": {
+          "ref_id": "ref-crit-01",
+          "sha256": "9ed0b4af44895826e1733dcaa539326e1e8dbbc4bac177e9625f9fe9ccc61c95"
+        }
+      },
+      "data_risk": {
+        "class": "medium",
+        "rationale": "Validated interfaces and a second-person source verification (fictional)",
+        "pointer": {
+          "ref_id": "ref-risk-01",
+          "sha256": "c429e95025a16941f40609751e4cd502bd7174959985dedac0f579a9b57024db"
+        }
+      },
+      "data_owner": {
+        "role": "qc_data_owner",
+        "id": "U-6WB3NF"
+      },
+      "process_sme": {
+        "role": "process_sme",
+        "id": "U-0RT4HJ"
+      },
+      "qa_approver": {
+        "role": "qa_approver",
+        "id": "U-5KD20M"
+      },
+      "regulated_user": {
+        "name": "Fictional Tablet Company (example entity, not a real company)"
+      }
+    },
+    "dataset_role": "full",
+    "package_hash": "8e30cd8570e84a858ea37ebe051bcaac100caf8338a8b500fff936ae85360a01"
+  },
+  "resources": [
+    {
+      "name": "batch_records",
+      "path": "data/batch_records.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "Fictional batch records, one row per batch",
+      "schema": {
+        "fields": [
+          {
+            "name": "batch_id",
+            "type": "string",
+            "description": "Batch identifier",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "product_code",
+            "type": "string",
+            "description": "Product code",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "codelists/products.csv"
+          },
+          {
+            "name": "line_id",
+            "type": "string",
+            "description": "Packing line identifier",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "started_at",
+            "type": "datetime",
+            "description": "Start of compression",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "ended_at",
+            "type": "datetime",
+            "description": "End of compression",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "theoretical_tablets",
+            "type": "integer",
+            "description": "Theoretical batch size",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "{count}"
+          },
+          {
+            "name": "yield_pct",
+            "type": "number",
+            "description": "Batch yield against the theoretical size",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "tablets_made",
+            "type": "integer",
+            "description": "Tablets made",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "{count}"
+          },
+          {
+            "name": "operator",
+            "type": "string",
+            "description": "Pseudonymous ID of the person (fictional)",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-pseudonymise-01"
+          },
+          {
+            "name": "operator_role",
+            "type": "string",
+            "description": "Role of the operator",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "recorded_at",
+            "type": "datetime",
+            "description": "When the batch record was completed",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "review_status",
+            "type": "string",
+            "description": "Review state (site code list)",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "codelists/review_status.csv"
+          },
+          {
+            "name": "reviewed_by",
+            "type": "string",
+            "description": "Pseudonymous ID of the person (fictional)",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-pseudonymise-01"
+          },
+          {
+            "name": "reviewed_at",
+            "type": "datetime",
+            "description": "When the batch record was reviewed",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "approved_by",
+            "type": "string",
+            "description": "Pseudonymous ID of the person who e-signed the record (fictional)",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-pseudonymise-01"
+          },
+          {
+            "name": "approved_at",
+            "type": "datetime",
+            "description": "When the record was e-signed",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "signature_meaning",
+            "type": "string",
+            "description": "Meaning of the e-signature",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "is_synthetic",
+            "type": "boolean",
+            "description": "Always true: every record is fictional (R6-34)",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          }
+        ],
+        "primaryKey": [
+          "batch_id"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "lusmid:recordStatus": "derived_extract",
+        "lusmid:originalMedium": "electronic",
+        "lusmid:systemOfRecord": {
+          "ref_id": "ref-val-mes-01"
+        },
+        "lusmid:manualEntry": true,
+        "lusmid:reviewState": "all_final",
+        "lusmid:alcoaMap": {
+          "record_id": "batch_id",
+          "actor": "operator",
+          "actor_role": "operator_role",
+          "recorded_at": "recorded_at",
+          "source_system_id": {
+            "constant": "mes:MES-01"
+          },
+          "batch_or_material_id": "batch_id",
+          "review_status": "review_status",
+          "reviewed_by": "reviewed_by",
+          "reviewed_at": "reviewed_at",
+          "approved_by": "approved_by",
+          "approved_at": "approved_at",
+          "signature_meaning": "signature_meaning"
+        },
+        "foreignKeys": [
+          {
+            "fields": [
+              "product_code"
+            ],
+            "reference": {
+              "resource": "products",
+              "fields": [
+                "code"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "review_status"
+            ],
+            "reference": {
+              "resource": "review_status",
+              "fields": [
+                "code"
+              ]
+            }
+          }
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 15842,
+      "hash": "sha256:6221f813c3da625fe3d39d4b5b64028a6f953434796d1ea735501bbae1714605"
+    },
+    {
+      "name": "batch_phase_parameters",
+      "path": "data/batch_phase_parameters.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "Fictional phase parameters, one row per phase parameter of a batch (batch-process profile)",
+      "schema": {
+        "fields": [
+          {
+            "name": "record_id",
+            "type": "string",
+            "description": "Record identifier",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "batch_id",
+            "type": "string",
+            "description": "Batch",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "product_code",
+            "type": "string",
+            "description": "Product code",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "codelists/products.csv"
+          },
+          {
+            "name": "material_id",
+            "type": "string",
+            "description": "Active substance material",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "line_id",
+            "type": "string",
+            "description": "Line",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "equipment_id",
+            "type": "string",
+            "description": "Equipment",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "recipe_id",
+            "type": "string",
+            "description": "Master recipe",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "recipe_version",
+            "type": "string",
+            "description": "Master recipe version",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "unit_procedure_id",
+            "type": "string",
+            "description": "Unit procedure",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "operation_id",
+            "type": "string",
+            "description": "Operation",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "phase_id",
+            "type": "string",
+            "description": "Phase",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "phase_start",
+            "type": "datetime",
+            "description": "Phase start",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "phase_end",
+            "type": "datetime",
+            "description": "Phase end",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "parameter_tag",
+            "type": "string",
+            "description": "Parameter tag",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "setpoint",
+            "type": "number",
+            "description": "Setpoint",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "Cel"
+          },
+          {
+            "name": "actual_value",
+            "type": "number",
+            "description": "Actual value at the end of the phase",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "Cel",
+            "lusmid:criticality": "critical"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unit (UCUM)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "operator",
+            "type": "string",
+            "description": "Pseudonymous ID of the person (fictional)",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-pseudonymise-01"
+          },
+          {
+            "name": "operator_role",
+            "type": "string",
+            "description": "Role of the operator",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "recorded_at",
+            "type": "datetime",
+            "description": "When the phase record was completed",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "review_status",
+            "type": "string",
+            "description": "Review state (site code list)",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "codelists/review_status.csv"
+          },
+          {
+            "name": "reviewed_by",
+            "type": "string",
+            "description": "Pseudonymous ID of the person (fictional)",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-pseudonymise-01"
+          },
+          {
+            "name": "reviewed_at",
+            "type": "datetime",
+            "description": "When the record was reviewed",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "approved_by",
+            "type": "string",
+            "description": "Pseudonymous ID of the person who e-signed the record (fictional)",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-pseudonymise-01"
+          },
+          {
+            "name": "approved_at",
+            "type": "datetime",
+            "description": "When the record was e-signed",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "signature_meaning",
+            "type": "string",
+            "description": "Meaning of the e-signature",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "is_synthetic",
+            "type": "boolean",
+            "description": "Always true: every record is fictional (R6-34)",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          }
+        ],
+        "primaryKey": [
+          "record_id"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "lusmid:recordStatus": "derived_extract",
+        "lusmid:originalMedium": "electronic",
+        "lusmid:systemOfRecord": {
+          "ref_id": "ref-val-mes-01"
+        },
+        "lusmid:manualEntry": true,
+        "lusmid:reviewState": "all_final",
+        "lusmid:profileTable": "batch",
+        "lusmid:profileMap": {
+          "product_id": "product_code",
+          "site_id": {
+            "constant": "SITE-FX-01"
+          },
+          "area_id": {
+            "constant": "AREA-OSD-1"
+          },
+          "line_or_unit_id": "line_id",
+          "procedure_id": "recipe_id",
+          "procedure_version": "recipe_version"
+        },
+        "lusmid:alcoaMap": {
+          "record_id": "record_id",
+          "actor": "operator",
+          "actor_role": "operator_role",
+          "recorded_at": "recorded_at",
+          "source_system_id": {
+            "constant": "mes:MES-01"
+          },
+          "instrument_or_equipment_id": "equipment_id",
+          "batch_or_material_id": "batch_id",
+          "review_status": "review_status",
+          "reviewed_by": "reviewed_by",
+          "reviewed_at": "reviewed_at",
+          "approved_by": "approved_by",
+          "approved_at": "approved_at",
+          "signature_meaning": "signature_meaning"
+        },
+        "foreignKeys": [
+          {
+            "fields": [
+              "batch_id"
+            ],
+            "reference": {
+              "resource": "batch_records",
+              "fields": [
+                "batch_id"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "product_code"
+            ],
+            "reference": {
+              "resource": "products",
+              "fields": [
+                "code"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "review_status"
+            ],
+            "reference": {
+              "resource": "review_status",
+              "fields": [
+                "code"
+              ]
+            }
+          }
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 40582,
+      "hash": "sha256:66ec4262ac9fa7c57f1a6a50ab8857f7bbd0ddcde375f84fc6e8ec4e9813391f"
+    },
+    {
+      "name": "process_timeseries",
+      "path": "data/process_timeseries.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "Fictional historian values of one drying phase, long form",
+      "schema": {
+        "fields": [
+          {
+            "name": "point_id",
+            "type": "string",
+            "description": "Historian point identifier",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "sequence",
+            "type": "integer",
+            "description": "Historian sequence number",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "{count}"
+          },
+          {
+            "name": "tag_id",
+            "type": "string",
+            "description": "Tag",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "ts",
+            "type": "datetime",
+            "description": "Time of the value",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Recorded value",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "Cel"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unit (UCUM)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "hist_quality",
+            "type": "string",
+            "description": "Historian quality flag",
+            "lusmid:origin": "raw",
+            "categories": [
+              "good",
+              "uncertain",
+              "bad"
+            ]
+          },
+          {
+            "name": "batch_id",
+            "type": "string",
+            "description": "Batch",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "equipment_id",
+            "type": "string",
+            "description": "Equipment",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "is_synthetic",
+            "type": "boolean",
+            "description": "Always true: every record is fictional (R6-34)",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          }
+        ],
+        "primaryKey": [
+          "point_id"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "lusmid:recordStatus": "derived_extract",
+        "lusmid:originalMedium": "electronic",
+        "lusmid:systemOfRecord": {
+          "ref_id": "ref-val-hist-01"
+        },
+        "lusmid:manualEntry": false,
+        "lusmid:profileTable": "time_series",
+        "lusmid:retrievalMode": "recorded",
+        "lusmid:timeSeries": {
+          "sampling_interval": "PT1M",
+          "compression": "none",
+          "deadband": "0.1 Cel",
+          "interpolation": "none",
+          "time_zone": "UTC",
+          "historian_id": "historian:HIST-01"
+        },
+        "lusmid:sequenceFields": [
+          "sequence"
+        ],
+        "lusmid:profileMap": {
+          "timestamp": "ts",
+          "quality_flag": "hist_quality"
+        },
+        "lusmid:alcoaMap": {
+          "record_id": "point_id",
+          "actor": {
+            "constant": "S-HIST01",
+            "actor_kind": "system",
+            "evidence": {
+              "ref_id": "ref-val-hist-auto-01"
+            }
+          },
+          "actor_role": {
+            "constant": "historian_service_account"
+          },
+          "recorded_at": "ts",
+          "source_system_id": {
+            "constant": "historian:HIST-01"
+          },
+          "instrument_or_equipment_id": "equipment_id",
+          "batch_or_material_id": "batch_id"
+        },
+        "foreignKeys": [
+          {
+            "fields": [
+              "batch_id"
+            ],
+            "reference": {
+              "resource": "batch_records",
+              "fields": [
+                "batch_id"
+              ]
+            }
+          }
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 2120,
+      "hash": "sha256:6042a462d691616f1d36e7b24d8ad02c38f9cfb57c316a0cb766ac9304b97d51"
+    },
+    {
+      "name": "qc_results",
+      "path": "data/qc_results.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "Fictional release test results, one row per result (qc-results profile)",
+      "schema": {
+        "fields": [
+          {
+            "name": "result_id",
+            "type": "string",
+            "description": "Result identifier",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "sample_id",
+            "type": "string",
+            "description": "Sample identifier",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "batch_id",
+            "type": "string",
+            "description": "Batch tested",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "test_code",
+            "type": "string",
+            "description": "Test code",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "codelists/qc_tests.csv"
+          },
+          {
+            "name": "test_method_id",
+            "type": "string",
+            "description": "Test method",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "test_method_version",
+            "type": "string",
+            "description": "Test method version",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "spec_id",
+            "type": "string",
+            "description": "Specification identifier",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "specification_version",
+            "type": "string",
+            "description": "Specification version",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "limit_min_pct",
+            "type": "number",
+            "description": "Lower limit; empty when the limit is one-sided",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "limit_max_pct",
+            "type": "number",
+            "description": "Upper limit; empty when the limit is one-sided",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "result_pct",
+            "type": "number",
+            "description": "Reported result",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%",
+            "lusmid:criticality": "critical"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unit of the result (UCUM)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "within_limits",
+            "type": "boolean",
+            "description": "Result within its limits",
+            "lusmid:origin": "derived",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ],
+            "lusmid:derivedBy": "act-derive-01"
+          },
+          {
+            "name": "analyst",
+            "type": "string",
+            "description": "Pseudonymous ID of the person (fictional)",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-pseudonymise-01"
+          },
+          {
+            "name": "analyst_role",
+            "type": "string",
+            "description": "Role of the analyst",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "instrument_id",
+            "type": "string",
+            "description": "Instrument used",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "processing_method_version",
+            "type": "string",
+            "description": "Processing method version (R6-22)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "raw_data_ref",
+            "type": "string",
+            "description": "Raw-data location in the chromatography data system or the LIMS",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "oos_flag",
+            "type": "boolean",
+            "description": "Out of specification",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          },
+          {
+            "name": "oot_flag",
+            "type": "boolean",
+            "description": "Out of trend",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          },
+          {
+            "name": "result_status",
+            "type": "string",
+            "description": "Result status (R6-20)",
+            "lusmid:origin": "raw",
+            "categories": [
+              "reportable",
+              "invalidated",
+              "under_investigation"
+            ]
+          },
+          {
+            "name": "investigation_ref",
+            "type": "string",
+            "description": "Pointer (ref_id) to the investigation; empty when there is none",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "tested_at",
+            "type": "datetime",
+            "description": "When the result was entered",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "review_status",
+            "type": "string",
+            "description": "Review state (site code list)",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "codelists/review_status.csv"
+          },
+          {
+            "name": "reviewed_by",
+            "type": "string",
+            "description": "Pseudonymous ID of the person (fictional)",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-pseudonymise-01"
+          },
+          {
+            "name": "reviewed_at",
+            "type": "datetime",
+            "description": "When the result was reviewed",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "is_synthetic",
+            "type": "boolean",
+            "description": "Always true: every record is fictional (R6-34)",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          }
+        ],
+        "primaryKey": [
+          "result_id"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "lusmid:recordStatus": "derived_extract",
+        "lusmid:originalMedium": "electronic",
+        "lusmid:systemOfRecord": {
+          "ref_id": "ref-val-lims-01"
+        },
+        "lusmid:manualEntry": true,
+        "lusmid:reviewState": "all_final",
+        "lusmid:profileTable": "qc_results",
+        "lusmid:profileMap": {
+          "specification_id": "spec_id",
+          "limit_low": "limit_min_pct",
+          "limit_high": "limit_max_pct",
+          "result": "result_pct"
+        },
+        "lusmid:alcoaMap": {
+          "record_id": "result_id",
+          "actor": "analyst",
+          "actor_role": "analyst_role",
+          "recorded_at": "tested_at",
+          "source_system_id": {
+            "constant": "lims:LIMS-01"
+          },
+          "instrument_or_equipment_id": "instrument_id",
+          "batch_or_material_id": "batch_id",
+          "review_status": "review_status",
+          "reviewed_by": "reviewed_by",
+          "reviewed_at": "reviewed_at"
+        },
+        "foreignKeys": [
+          {
+            "fields": [
+              "batch_id"
+            ],
+            "reference": {
+              "resource": "batch_records",
+              "fields": [
+                "batch_id"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "test_code"
+            ],
+            "reference": {
+              "resource": "qc_tests",
+              "fields": [
+                "code"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "review_status"
+            ],
+            "reference": {
+              "resource": "review_status",
+              "fields": [
+                "code"
+              ]
+            }
+          }
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 47550,
+      "hash": "sha256:e452d6955788f3e124c09ee06c0b1c3807116d1f924c15207fe2111ba6c4fd30"
+    },
+    {
+      "name": "deviations",
+      "path": "data/deviations.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "Fictional deviations, one row per deviation",
+      "schema": {
+        "fields": [
+          {
+            "name": "deviation_id",
+            "type": "string",
+            "description": "Deviation identifier",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "batch_id",
+            "type": "string",
+            "description": "Batch concerned",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "opened_at",
+            "type": "datetime",
+            "description": "When the deviation was opened",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Deviation category",
+            "lusmid:origin": "raw",
+            "categories": [
+              "equipment",
+              "process",
+              "documentation",
+              "environment"
+            ]
+          },
+          {
+            "name": "summary",
+            "type": "string",
+            "description": "Short free-text description, pseudonymised (R13-06)",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-pseudonymise-01"
+          },
+          {
+            "name": "redaction_status",
+            "type": "string",
+            "description": "Per-record redaction status (R13-06)",
+            "lusmid:origin": "raw",
+            "categories": [
+              "pseudonymised",
+              "redacted",
+              "not_needed"
+            ]
+          },
+          {
+            "name": "raised_by",
+            "type": "string",
+            "description": "Pseudonymous ID of the person (fictional)",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-pseudonymise-01"
+          },
+          {
+            "name": "raised_by_role",
+            "type": "string",
+            "description": "Role of the person who raised it",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "closed_at",
+            "type": "datetime",
+            "description": "When the deviation was closed; empty while open",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "review_status",
+            "type": "string",
+            "description": "Review state (site code list)",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "codelists/review_status.csv"
+          },
+          {
+            "name": "reviewed_by",
+            "type": "string",
+            "description": "Pseudonymous ID of the person (fictional)",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-pseudonymise-01"
+          },
+          {
+            "name": "reviewed_at",
+            "type": "datetime",
+            "description": "When the deviation was reviewed; empty while not reviewed",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "is_synthetic",
+            "type": "boolean",
+            "description": "Always true: every record is fictional (R6-34)",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          }
+        ],
+        "primaryKey": [
+          "deviation_id"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "lusmid:recordStatus": "derived_extract",
+        "lusmid:originalMedium": "electronic",
+        "lusmid:systemOfRecord": {
+          "ref_id": "ref-val-qms-01"
+        },
+        "lusmid:manualEntry": true,
+        "lusmid:reviewState": "includes_not_final",
+        "lusmid:alcoaMap": {
+          "record_id": "deviation_id",
+          "actor": "raised_by",
+          "actor_role": "raised_by_role",
+          "recorded_at": "opened_at",
+          "source_system_id": {
+            "constant": "eqms:QMS-01"
+          },
+          "batch_or_material_id": "batch_id",
+          "review_status": "review_status",
+          "reviewed_by": "reviewed_by",
+          "reviewed_at": "reviewed_at"
+        },
+        "foreignKeys": [
+          {
+            "fields": [
+              "batch_id"
+            ],
+            "reference": {
+              "resource": "batch_records",
+              "fields": [
+                "batch_id"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "review_status"
+            ],
+            "reference": {
+              "resource": "review_status",
+              "fields": [
+                "code"
+              ]
+            }
+          }
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 1066,
+      "hash": "sha256:87d060d53c818baa8ac7d3462a91ccfc5ad6a689df6dd199d80d83bc0ff8cdeb"
+    },
+    {
+      "name": "dissolution_model_features",
+      "path": "data/dissolution_model_features.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "Fictional per-batch model features and label for the dissolution-risk use (Level 3)",
+      "schema": {
+        "fields": [
+          {
+            "name": "batch_id",
+            "type": "string",
+            "description": "Batch identifier (batch_records.batch_id)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "product_code",
+            "type": "string",
+            "description": "Product code",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "codelists/products.csv",
+            "lusmid:subgroup": "product"
+          },
+          {
+            "name": "line_id",
+            "type": "string",
+            "description": "Line identifier",
+            "lusmid:origin": "raw",
+            "lusmid:subgroup": "line"
+          },
+          {
+            "name": "gran_temp_actual",
+            "type": "number",
+            "description": "Wet-mix temperature at the end of the phase",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-features-01",
+            "lusmid:unit": "Cel"
+          },
+          {
+            "name": "dry_temp_actual",
+            "type": "number",
+            "description": "Dryer inlet temperature at the end of the phase",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-features-01",
+            "lusmid:unit": "Cel"
+          },
+          {
+            "name": "water_pct",
+            "type": "number",
+            "description": "Water content release result",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-features-01",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "yield_pct",
+            "type": "number",
+            "description": "Batch yield",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-features-01",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "gran_temp_z",
+            "type": "number",
+            "description": "Wet-mix temperature, z-score fitted on train",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-normalise-01",
+            "lusmid:unit": "1"
+          },
+          {
+            "name": "diss_at_risk",
+            "type": "boolean",
+            "description": "Label: DISS30 result below 87.0 % (fictional SME choice)",
+            "lusmid:origin": "derived",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ],
+            "lusmid:derivedBy": "act-features-01"
+          },
+          {
+            "name": "label_batch_id",
+            "type": "string",
+            "description": "Label verification batch (evidence/labels.json)",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-features-01"
+          },
+          {
+            "name": "review_status",
+            "type": "string",
+            "description": "Review state of the source batch record",
+            "lusmid:origin": "derived",
+            "lusmid:vocabulary": "codelists/review_status.csv",
+            "lusmid:derivedBy": "act-features-01"
+          },
+          {
+            "name": "recorded_at",
+            "type": "datetime",
+            "description": "When the feature row was written",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-normalise-01"
+          },
+          {
+            "name": "is_synthetic",
+            "type": "boolean",
+            "description": "Always true: every record is fictional (R6-34)",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          }
+        ],
+        "primaryKey": [
+          "batch_id"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "lusmid:recordStatus": "derived_extract",
+        "lusmid:originalMedium": "electronic",
+        "lusmid:systemOfRecord": {
+          "ref_id": "ref-val-mes-01"
+        },
+        "lusmid:manualEntry": false,
+        "lusmid:reviewState": "all_final",
+        "lusmid:alcoaMap": {
+          "record_id": "batch_id",
+          "actor": {
+            "constant": "S-ETL001",
+            "actor_kind": "system",
+            "evidence": {
+              "ref_id": "ref-val-etl-01"
+            }
+          },
+          "actor_role": {
+            "constant": "feature_pipeline"
+          },
+          "recorded_at": "recorded_at",
+          "source_system_id": {
+            "constant": "mes:MES-01"
+          },
+          "batch_or_material_id": "batch_id",
+          "review_status": "review_status"
+        },
+        "foreignKeys": [
+          {
+            "fields": [
+              "batch_id"
+            ],
+            "reference": {
+              "resource": "batch_records",
+              "fields": [
+                "batch_id"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "product_code"
+            ],
+            "reference": {
+              "resource": "products",
+              "fields": [
+                "code"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "review_status"
+            ],
+            "reference": {
+              "resource": "review_status",
+              "fields": [
+                "code"
+              ]
+            }
+          }
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 6494,
+      "hash": "sha256:3d30d631f72b1dab26056f6eed2d4f1f44bfe50021d0748c2c560b6212aac4dd"
+    },
+    {
+      "name": "products",
+      "path": "codelists/products.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "codelist",
+      "description": "Code list of fictional products",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Label",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Code list version",
+            "lusmid:origin": "raw"
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 118,
+      "hash": "sha256:a8f525edb447b1f684a396a35898f59581a9f83d69429c98c50adb9f87ba1905"
+    },
+    {
+      "name": "qc_tests",
+      "path": "codelists/qc_tests.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "codelist",
+      "description": "Code list of release tests",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Label",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Code list version",
+            "lusmid:origin": "raw"
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 176,
+      "hash": "sha256:595145f822029bdec9e897704d6c3f872ebc9be761d702bd7a75dc2d25e5fedc"
+    },
+    {
+      "name": "review_status",
+      "path": "codelists/review_status.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "codelist",
+      "description": "Code list of review states (fictional site)",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Label",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "final",
+            "type": "boolean",
+            "description": "Final review status",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Code list version",
+            "lusmid:origin": "raw"
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 173,
+      "hash": "sha256:3feb89468345e81631b6a65f9c5e022f39b5adbe93f716521b384ab5c3396514"
+    },
+    {
+      "name": "refs",
+      "path": "evidence/refs.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "QMS pointers used in this package (fictional)",
+      "bytes": 12738,
+      "hash": "sha256:18b41a9540e7b5d6900da422491f27a2babf3f50acadfe3e9d2e19314eccb772"
+    },
+    {
+      "name": "provenance",
+      "path": "provenance.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Provenance of every resource (clause 9)",
+      "bytes": 14818,
+      "hash": "sha256:afeb724c45b479a1a2eea1922b1aaf56dfb8dac50d3b93c2236bff3679111728"
+    },
+    {
+      "name": "quality",
+      "path": "quality.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Quality claims (clause 10)",
+      "bytes": 10136,
+      "hash": "sha256:4d049f19303d8d231762c31cc4bbd479d6700047a43b8802b8a03fe71a69236d"
+    },
+    {
+      "name": "exclusions",
+      "path": "exclusions.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Excluded records (R9-05)",
+      "lusmid:master": {
+        "ref_id": "ref-excl-rules-01",
+        "rule_based": true
+      },
+      "bytes": 347,
+      "hash": "sha256:3a0535bb29c6498d610e420dba577eddb1a8c3f4210d737949c0feb78d345b94"
+    },
+    {
+      "name": "retained_records",
+      "path": "evidence/retained_records.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Hash list of the retained raw set (R9-05)",
+      "bytes": 3737,
+      "hash": "sha256:699401ec1c467007c34542eae1e85aea71f57c0c341442e08e135e690edff315"
+    },
+    {
+      "name": "audit_trail_refs",
+      "path": "evidence/audit_trail_refs.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Audit-trail linkage (R6-11)",
+      "bytes": 2887,
+      "hash": "sha256:7450ed6afcf2b5615ee5365e9dd4dcd649374ff0179374854b58482eb3a45aab"
+    },
+    {
+      "name": "retention",
+      "path": "evidence/retention.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Retention (R6-15)",
+      "bytes": 474,
+      "hash": "sha256:e11f85453e593c865707b590d615141f0bc0dcefadf718b46d543321100bf1e7"
+    },
+    {
+      "name": "retention_inputs",
+      "path": "evidence/retention_inputs.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Per-batch retention inputs (R6-15)",
+      "bytes": 2649,
+      "hash": "sha256:74a985366bbe29a43817e1d29c3a4fffc565dee1a0a8dc2d681b364e08198632"
+    },
+    {
+      "name": "preprocessing",
+      "path": "evidence/preprocessing.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Pre-processing steps (R13-06)",
+      "bytes": 1645,
+      "hash": "sha256:99d3e7e801124b6014b06b57055124467841c72d85037dcb66d2f082a29e722e"
+    },
+    {
+      "name": "intended_use",
+      "path": "evidence/intended_use.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Intended use of the fictional model (R6-25)",
+      "bytes": 1806,
+      "hash": "sha256:aec57a1c03e615a0255a44af129bbf28ba2f5e4a5f0697aceb9217eafe2fc73f"
+    },
+    {
+      "name": "use_gate",
+      "path": "evidence/use_gate.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Use gate: connections, data protection, EU and US GMP texts, EU AI Act (R6-52)",
+      "bytes": 11655,
+      "hash": "sha256:9cf99e99bfafe4113f1c9c96a7ab57688267cc3103769b244148ef72c5c643b8"
+    },
+    {
+      "name": "split",
+      "path": "evidence/split.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Split design (R6-28)",
+      "bytes": 519,
+      "hash": "sha256:b28dee80290a048b4f0e17c34dc24d127ddf64ac096cfc800ab65e9bdd5b1b60"
+    },
+    {
+      "name": "splits",
+      "path": "evidence/splits.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Split assignment per record (R6-27)",
+      "bytes": 3759,
+      "hash": "sha256:b5d941f77dd819116026da1c3e753e3ecb880fa82a787b20cc0e85f2844de277"
+    },
+    {
+      "name": "labels",
+      "path": "evidence/labels.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Label procedure and verification (R6-33)",
+      "bytes": 1146,
+      "hash": "sha256:d3285ea439739d0f6dde1ec298141c34d3a5115ce92552d10aa8be3df6c5c350"
+    },
+    {
+      "name": "monitoring_baseline",
+      "path": "evidence/monitoring_baseline.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Drift baseline (R6-36)",
+      "bytes": 2547,
+      "hash": "sha256:6673281dc12bdfa9c0a0f31d5f14edf81c81b6952cd6e0e65dbe27b1f535a66b"
+    },
+    {
+      "name": "model_bindings",
+      "path": "evidence/model_bindings.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Model bindings (R6-37)",
+      "bytes": 248,
+      "hash": "sha256:c064f396d8c1d1768b96f2174f1be975a2b240326414c6c0da8690498aebb260"
+    },
+    {
+      "name": "test_events",
+      "path": "evidence/test_events.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Uses of the test split (R6-45a)",
+      "bytes": 102,
+      "hash": "sha256:932394ee7c0d915d7f0a7fd0087fa71d1d7cc0c263ee02bf0b6ee74c4566ad5a"
+    },
+    {
+      "name": "hitl_log",
+      "path": "evidence/hitl_log.parquet",
+      "lusmid:role": "evidence",
+      "mediatype": "application/vnd.apache.parquet",
+      "description": "Human-in-the-loop log of the pilot review (R6-38)",
+      "bytes": 2569,
+      "hash": "sha256:f9aafc3d879f5ce9f761caca0d3c0317de2ad0b7a70c641495aa1f2a301b0c89"
+    },
+    {
+      "name": "odcs",
+      "path": "odcs.yaml",
+      "lusmid:role": "view",
+      "mediatype": "application/yaml",
+      "description": "ODCS v3.2.0 data contract generated by lusmid build (5.8.2)",
+      "bytes": 64467,
+      "hash": "sha256:bfe65068f13bc4b2bc098dc3eacfb96478638c346e2f1e943b3bcaa1470e8d2b"
+    },
+    {
+      "name": "readme",
+      "path": "README.md",
+      "lusmid:role": "card",
+      "mediatype": "text/markdown",
+      "bytes": 5789,
+      "hash": "sha256:4c8920423c93675baf1109510916d6c3af1f75aa92c84c29e737d50be162c800"
+    },
+    {
+      "name": "dictionary",
+      "path": "dictionary.csv",
+      "lusmid:role": "view",
+      "mediatype": "text/csv",
+      "description": "Data dictionary generated from the Table Schemas (R5-31)",
+      "bytes": 10870,
+      "hash": "sha256:2a20fdb8ba06101c401cd7868c82de9398316a5d54e90efb4feebf5d5be18c2a"
+    },
+    {
+      "name": "croissant-json",
+      "path": "croissant.json",
+      "lusmid:role": "view",
+      "mediatype": "application/json",
+      "bytes": 63733,
+      "hash": "sha256:9cbebce0b553b875796b3e6c6455fd79916baff8ac0ac61ba379bef8e43907e0"
+    }
+  ]
+}

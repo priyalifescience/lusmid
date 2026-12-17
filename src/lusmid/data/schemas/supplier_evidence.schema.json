@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/lusmid/schemas/0.1/supplier_evidence.schema.json",
+  "title": "LUSMID 0.1 evidence/supplier_evidence.json (DRAFT, IRI proposed only)",
+  "description": "Spec text 0.9, R6-50 (6.14.8); check P3C-SUP-01, which applies when evidence/intended_use.json declares model_supplier.regulated_user false. Lives in the development package of the set. Build decisions (build/spec_issues_P42.md): `supplier` names the model supplier; `training_documentation_ref`, `tuning_documentation_ref` and `test_documentation_ref` point to the supplier's documentation; `review_date` is the date the regulated user reviewed it (Annex 22 draft s.2.2); `evidence_access_terms_ref` and `data_exit_strategy_ref` point to the contract's evidence-access terms and data exit strategy. Every *_ref is listed in evidence/refs.json (R5-13).",
+  "type": "object",
+  "required": ["$schema", "supplier", "training_documentation_ref", "tuning_documentation_ref", "test_documentation_ref",
+               "review_date", "evidence_access_terms_ref", "data_exit_strategy_ref"],
+  "properties": {
+    "$schema": { "const": "https://w3id.org/lusmid/schemas/0.1/supplier_evidence.schema.json" },
+    "supplier": { "type": "string", "minLength": 1 },
+    "training_documentation_ref": { "type": "string", "minLength": 1 },
+    "tuning_documentation_ref": { "type": "string", "minLength": 1 },
+    "test_documentation_ref": { "type": "string", "minLength": 1 },
+    "review_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "reviewed_by": { "type": "string", "minLength": 1 },
+    "evidence_access_terms_ref": { "type": "string", "minLength": 1 },
+    "data_exit_strategy_ref": { "type": "string", "minLength": 1 }
+  }
+}

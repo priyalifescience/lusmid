@@ -1,0 +1,303 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/provenance.schema.json",
+  "activities": [
+    {
+      "id": "act-extract-01",
+      "activity_type": "extraction",
+      "run_id": "run-2026-12-08-01",
+      "started_at": "2026-12-08T08:00:00+00:00",
+      "ended_at": "2026-12-08T08:14:09+00:00",
+      "code": {
+        "repo_commit": "9c41e7a2b5d8f0c3e6a9b2d5f8c1e4a7b0d3f6a9",
+        "change_control_ref": "ref-cc-etl-01"
+      },
+      "parameters": {
+        "window_start": "2026-11-01",
+        "window_end": "2026-11-30",
+        "batches": [
+          "FX-L2-B001",
+          "FX-L2-B002"
+        ]
+      },
+      "agents": [
+        {
+          "id": "S-ETL001",
+          "kind": "system",
+          "role": "extraction_service"
+        },
+        {
+          "id": "U-3HX8TA",
+          "kind": "individual",
+          "role": "data_engineer"
+        }
+      ],
+      "used": [
+        {
+          "entity": "src-lims-results",
+          "source_system_id": "lims:LIMS-01",
+          "validated_state_ref": "ref-val-lims-01",
+          "extraction_method": "validated_interface",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 7
+        },
+        {
+          "entity": "src-mes-batch",
+          "source_system_id": "mes:MES-01",
+          "validated_state_ref": "ref-val-mes-01",
+          "extraction_method": "validated_interface",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 4
+        },
+        {
+          "entity": "src-hist-dryer",
+          "source_system_id": "historian:HIST-01",
+          "validated_state_ref": "ref-val-hist-01",
+          "extraction_method": "validated_interface",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 13
+        },
+        {
+          "entity": "src-qms-deviations",
+          "source_system_id": "eqms:QMS-01",
+          "validated_state_ref": "ref-val-qms-01",
+          "extraction_method": "validated_interface",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 2
+        },
+        {
+          "entity": "src-qms-codelists",
+          "source_system_id": "eqms:QMS-01",
+          "validated_state_ref": "ref-val-qms-01",
+          "extraction_method": "validated_interface",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 3
+        }
+      ],
+      "generated": [
+        {
+          "entity": "extract/qc_results.csv",
+          "sha256": "49367d5f2728a4c465522d06680e1c061e5e4f484e2235c8fea1f3e1a98ecb23",
+          "row_count": 7
+        },
+        {
+          "entity": "extract/batch_records.csv",
+          "sha256": "2c6120c2d8823cdcf73e2e6e8ccf3b4cd84975d6668e9508d056a93b65a50518",
+          "row_count": 4
+        },
+        {
+          "entity": "extract/process_timeseries.csv",
+          "sha256": "0fdf7209d7f289c7ebe0943167242ec51edd49a8fa527875a891431c4ca53df5",
+          "row_count": 13
+        },
+        {
+          "entity": "extract/deviations.csv",
+          "sha256": "6870de8b684e1e200623d948ca0840ae1b806f0bc527779e755da959c7a9948f",
+          "row_count": 2
+        },
+        {
+          "entity": "codelists/review_status.csv",
+          "sha256": "625318fc3173ab99f5665958ac96f3a0826fe45333b1a54e2a80f06ab9c3a631",
+          "row_count": 3
+        }
+      ],
+      "sop_refs": [
+        "ref-sop-extract-01"
+      ]
+    },
+    {
+      "id": "act-curate-01",
+      "activity_type": "curation",
+      "run_id": "run-2026-12-08-02",
+      "started_at": "2026-12-08T09:20:00+00:00",
+      "ended_at": "2026-12-08T09:20:02+00:00",
+      "code": {
+        "repo_commit": "9c41e7a2b5d8f0c3e6a9b2d5f8c1e4a7b0d3f6a9",
+        "change_control_ref": "ref-cc-etl-01"
+      },
+      "parameters": {
+        "rule_set": "DUP-01",
+        "key": [
+          "tag_id",
+          "ts"
+        ]
+      },
+      "agents": [
+        {
+          "id": "S-ETL001",
+          "kind": "system",
+          "role": "extraction_service"
+        },
+        {
+          "id": "U-3HX8TA",
+          "kind": "individual",
+          "role": "data_engineer"
+        }
+      ],
+      "used": [
+        {
+          "entity": "extract/process_timeseries.csv",
+          "sha256": "0fdf7209d7f289c7ebe0943167242ec51edd49a8fa527875a891431c4ca53df5"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "data/process_timeseries.csv",
+          "sha256": "a510e95a2276d6612302d2d1cb275efbd7618ed55e768b91412883a1a1939f28",
+          "row_count": 12
+        }
+      ],
+      "sop_refs": [
+        "ref-sop-extract-01"
+      ]
+    },
+    {
+      "id": "act-derive-01",
+      "activity_type": "derivation",
+      "run_id": "run-2026-12-08-03",
+      "started_at": "2026-12-08T09:30:00+00:00",
+      "ended_at": "2026-12-08T09:30:01+00:00",
+      "code": {
+        "repo_commit": "9c41e7a2b5d8f0c3e6a9b2d5f8c1e4a7b0d3f6a9",
+        "change_control_ref": "ref-cc-etl-01"
+      },
+      "parameters": {
+        "field": "within_limits",
+        "rule": "limit_min <= result_value <= limit_high, empty limit = open"
+      },
+      "agents": [
+        {
+          "id": "S-ETL001",
+          "kind": "system",
+          "role": "extraction_service"
+        },
+        {
+          "id": "U-3HX8TA",
+          "kind": "individual",
+          "role": "data_engineer"
+        }
+      ],
+      "used": [
+        {
+          "entity": "extract/qc_results.csv",
+          "sha256": "49367d5f2728a4c465522d06680e1c061e5e4f484e2235c8fea1f3e1a98ecb23"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "extract/qc_results_derived.csv",
+          "sha256": "a19d1d713998a680337fe438cbc612d12c3890077def7bf82afc9f5c43c924d3",
+          "row_count": 7
+        }
+      ],
+      "sop_refs": [
+        "ref-sop-extract-01"
+      ]
+    },
+    {
+      "id": "act-pseudonymise-01",
+      "activity_type": "pseudonymisation",
+      "run_id": "run-2026-12-08-04",
+      "started_at": "2026-12-08T09:40:00+00:00",
+      "ended_at": "2026-12-08T09:40:05+00:00",
+      "code": {
+        "repo_commit": "9c41e7a2b5d8f0c3e6a9b2d5f8c1e4a7b0d3f6a9",
+        "change_control_ref": "ref-cc-etl-01"
+      },
+      "parameters": {
+        "identity_map_version": "12",
+        "actor_fields": [
+          "analyst",
+          "approved_by",
+          "operator",
+          "raised_by",
+          "reviewed_by"
+        ],
+        "free_text_fields": [
+          "deviations.description"
+        ]
+      },
+      "agents": [
+        {
+          "id": "S-ETL001",
+          "kind": "system",
+          "role": "extraction_service"
+        },
+        {
+          "id": "U-3HX8TA",
+          "kind": "individual",
+          "role": "data_engineer"
+        }
+      ],
+      "used": [
+        {
+          "entity": "extract/qc_results_derived.csv",
+          "sha256": "a19d1d713998a680337fe438cbc612d12c3890077def7bf82afc9f5c43c924d3"
+        },
+        {
+          "entity": "extract/batch_records.csv",
+          "sha256": "2c6120c2d8823cdcf73e2e6e8ccf3b4cd84975d6668e9508d056a93b65a50518"
+        },
+        {
+          "entity": "extract/deviations.csv",
+          "sha256": "6870de8b684e1e200623d948ca0840ae1b806f0bc527779e755da959c7a9948f"
+        },
+        {
+          "entity": "identity-map",
+          "identity_map_ref": "ref-idmap-01"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "data/qc_results.csv",
+          "sha256": "20ca69b29440f72681e7f10f311513724ce265f4d413c185cb7627791d39877e",
+          "row_count": 7
+        },
+        {
+          "entity": "data/batch_records.csv",
+          "sha256": "d3c0438497658652ca5f48480ee34128bd94c7277dc642e01ed79f791101738b",
+          "row_count": 4
+        },
+        {
+          "entity": "data/deviations.csv",
+          "sha256": "84deae8daf3fcb398903e55afb80439f0d89b42a6a30af3fae1445b2149ef2e6",
+          "row_count": 2
+        }
+      ],
+      "sop_refs": [
+        "ref-sop-extract-01"
+      ]
+    }
+  ],
+  "transfer": {
+    "method": "validated_interface",
+    "source_count": 26,
+    "package_count": 25,
+    "excluded_count": 1,
+    "control_totals": {
+      "before": "b998edf9f389bdedaad7f81a8e948609d858f426fd11f3835a4a8de513eb7db5",
+      "after": "97454ee48da4a5293ccd12758996b95c05f567a58d94bb675a1bb4af38ed6df6",
+      "kind": "sha256"
+    },
+    "audit_trail_ref": "ref-xfer-at-01"
+  },
+  "source_verification": {
+    "sample_size": 6,
+    "selection": "two records per source system, highest criticality first (criticality decision ref-crit-01)",
+    "fields": [
+      "result_value",
+      "unit",
+      "recorded_at",
+      "analyst",
+      "batch_id"
+    ],
+    "differences": 0,
+    "verifier": "U-9MW4RC",
+    "verified_at": "2026-12-08T14:00:00+00:00",
+    "record_ref": "ref-sdv-01"
+  }
+}

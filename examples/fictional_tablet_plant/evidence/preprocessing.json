@@ -1,0 +1,56 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/preprocessing.schema.json",
+  "specified_at": "2026-12-01T10:00:00+00:00",
+  "rationale": "Actor IDs and user IDs in free text are pseudonymised before packaging (R13-05, R13-06).",
+  "steps": [
+    {
+      "id": "step-pseudonymise-01",
+      "kind": "pseudonymisation",
+      "parameters": {
+        "identity_map_version": "12"
+      },
+      "code_hash": "4e7a1c9b2d5f8a0c3e6b9d2f5a8c1e4b7d0a3f6c",
+      "activity": "act-pseudonymise-01",
+      "fields": [
+        "qc_results.analyst",
+        "qc_results.reviewed_by",
+        "batch_records.operator",
+        "batch_records.reviewed_by",
+        "batch_records.approved_by",
+        "batch_phase_parameters.operator",
+        "batch_phase_parameters.reviewed_by",
+        "batch_phase_parameters.approved_by",
+        "deviations.raised_by",
+        "deviations.reviewed_by"
+      ]
+    },
+    {
+      "id": "step-redact-01",
+      "kind": "redaction",
+      "parameters": {
+        "pattern_set": "source-user-ids-v2",
+        "replacement": "[PSEUDONYM <id>]"
+      },
+      "code_hash": "4e7a1c9b2d5f8a0c3e6b9d2f5a8c1e4b7d0a3f6c",
+      "activity": "act-pseudonymise-01",
+      "fields": [
+        "deviations.summary"
+      ]
+    },
+    {
+      "id": "step-normalise-01",
+      "kind": "normalisation",
+      "parameters": {
+        "method": "z-score",
+        "fitted_on": "train",
+        "mean": 24.986111,
+        "sd": 0.419757
+      },
+      "code_hash": "4e7a1c9b2d5f8a0c3e6b9d2f5a8c1e4b7d0a3f6c",
+      "activity": "act-normalise-01",
+      "fields": [
+        "dissolution_model_features.gran_temp_z"
+      ]
+    }
+  ]
+}

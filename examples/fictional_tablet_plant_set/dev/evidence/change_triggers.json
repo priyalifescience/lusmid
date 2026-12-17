@@ -1,0 +1,62 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/change_triggers.schema.json",
+  "triggers": [
+    {
+      "id": "trg-01",
+      "category": "source_system",
+      "subject": "fictional LIMS-01, MES-01 and QMS-01",
+      "procedure_ref": "ref-retest-sop-01"
+    },
+    {
+      "id": "trg-02",
+      "category": "input_source",
+      "subject": "table dissolution_model_features and the plant tables it is derived from",
+      "procedure_ref": "ref-retest-sop-01"
+    },
+    {
+      "id": "trg-03",
+      "category": "equipment",
+      "subject": "fictional dissolution baths and dryer temperature probes",
+      "procedure_ref": "ref-retest-sop-01"
+    },
+    {
+      "id": "trg-04",
+      "category": "physical_input",
+      "subject": "fictional API material lots",
+      "procedure_ref": "ref-retest-sop-01"
+    },
+    {
+      "id": "trg-05",
+      "category": "preprocessing_code",
+      "subject": "commit 4e7a1c9b2d5f",
+      "procedure_ref": "ref-retest-sop-01"
+    },
+    {
+      "id": "trg-06",
+      "category": "labelling_procedure",
+      "subject": "SOP-LAB-0002",
+      "procedure_ref": "ref-retest-sop-01"
+    },
+    {
+      "id": "trg-07",
+      "category": "dataset_version",
+      "subject": "0.3.0+data.2026-12-08",
+      "procedure_ref": "ref-retest-sop-01"
+    }
+  ],
+  "configuration_hashes": {
+    "model": {
+      "model_id": "FX-DISS-RISK",
+      "model_version": "1.0.0",
+      "sha256": "1f0753872cc62ec66a89dfe2a2fed02ba3b7f3ea6e29f4009a37431d64332881"
+    },
+    "preprocessing": {
+      "path": "evidence/preprocessing.json",
+      "sha256": "56c9a2f2e22fc72e3e53eaffc50ad56ad2d299f9e93a7c864ba6776d223380e4"
+    },
+    "dataset": {
+      "path": "evidence/split.json",
+      "sha256": "b28dee80290a048b4f0e17c34dc24d127ddf64ac096cfc800ab65e9bdd5b1b60"
+    }
+  }
+}

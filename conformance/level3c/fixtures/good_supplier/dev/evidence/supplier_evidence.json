@@ -1,0 +1,11 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/supplier_evidence.schema.json",
+  "supplier": "FX Model Works (fictional supplier)",
+  "training_documentation_ref": "ref-sup-train-doc-01",
+  "tuning_documentation_ref": "ref-sup-tune-doc-01",
+  "test_documentation_ref": "ref-sup-test-doc-01",
+  "review_date": "2026-10-14",
+  "reviewed_by": "U-9QA52R",
+  "evidence_access_terms_ref": "ref-sup-access-terms-01",
+  "data_exit_strategy_ref": "ref-sup-exit-01"
+}

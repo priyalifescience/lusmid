@@ -1,0 +1,92 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/provenance.schema.json",
+  "activities": [
+    {
+      "id": "act-retrieve-01",
+      "activity_type": "retrieval",
+      "run_id": "download fda_483_fy2025.xlsx",
+      "started_at": "2026-12-17T07:29:29+00:00",
+      "ended_at": "2026-12-17T07:29:29+00:00",
+      "code": {
+        "script_id": "lusmid_realdata/make_real.py",
+        "script_version": "2e662bef599c"
+      },
+      "parameters": {
+        "times": "one recorded time for start and end",
+        "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-references/inspection-observations"
+      },
+      "agents": [
+        {
+          "id": "lusmid-realdata-script",
+          "kind": "system",
+          "role": "downloader"
+        }
+      ],
+      "used": [
+        {
+          "entity": "fda:inspection-observations-fy2025",
+          "source_system_id": "fda:inspection-observations-fy2025",
+          "extraction_method": "report_export",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 316
+        }
+      ],
+      "generated": [
+        {
+          "entity": "src/fda_483_fy2025.xlsx",
+          "sha256": "8d3a824502ad3ce9189826115b4bcb19e0a26cc0b422a64fdf1f5c52f06fe86f",
+          "row_count": 316
+        }
+      ]
+    },
+    {
+      "id": "act-clean-01",
+      "activity_type": "curation",
+      "run_id": "make_real2.py fda_483_drugs_fy2025",
+      "started_at": "2026-12-17T08:00:00+00:00",
+      "ended_at": "2026-12-17T08:00:00+00:00",
+      "code": {
+        "script_id": "lusmid_realdata/make_real.py",
+        "script_version": "2e662bef599c"
+      },
+      "parameters": {
+        "sheet": "Drugs",
+        "columns": "column Citation Program Area left out, because it is Drugs in every row",
+        "text": "repeated spaces removed"
+      },
+      "agents": [
+        {
+          "id": "lusmid-realdata-script",
+          "kind": "system",
+          "role": "packager"
+        }
+      ],
+      "used": [
+        {
+          "entity": "src/fda_483_fy2025.xlsx",
+          "sha256": "8d3a824502ad3ce9189826115b4bcb19e0a26cc0b422a64fdf1f5c52f06fe86f"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "data/fda_483_drugs.csv",
+          "sha256": "dbe7b513c6f62f1e83a462776f2744ea2b952379003c121b67883503d57ad5c7",
+          "row_count": 316
+        }
+      ]
+    }
+  ],
+  "transfer": {
+    "method": "Download, then one script",
+    "source_count": 316,
+    "package_count": 316,
+    "excluded_count": 0,
+    "control_totals": {
+      "kind": "row_count",
+      "before": 316,
+      "after": 316
+    },
+    "audit_trail_ref": "ref-source"
+  }
+}

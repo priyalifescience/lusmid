@@ -1,0 +1,81 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/quality.schema.json",
+  "claims": [
+    {
+      "id": "q-recall_number",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "fda_cgmp_recalls",
+        "field": "recall_number"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-17T08:00:00+00:00",
+      "checked_by_role": "script",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-classification",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "fda_cgmp_recalls",
+        "field": "classification"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-17T08:00:00+00:00",
+      "checked_by_role": "script",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-report_date",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "fda_cgmp_recalls",
+        "field": "report_date"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-17T08:00:00+00:00",
+      "checked_by_role": "script",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-reason_for_recall",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "fda_cgmp_recalls",
+        "field": "reason_for_recall"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-17T08:00:00+00:00",
+      "checked_by_role": "script",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "$schema": "https://w3id.org/lusmid/profiles/0.1/datapackage.json",
+  "name": "lusmid-real-fda-483-drugs-fy2025",
+  "title": "FDA inspection findings for drugs, fiscal year 2025",
+  "description": "How often FDA investigators cited each rule on Form 483 for drugs, in inspections that ended from 1 October 2024 to 30 September 2025. Source: US FDA, public domain.",
+  "homepage": "https://priyalifescience.com/lusmid",
+  "keywords": [
+    "GMP",
+    "FDA 483",
+    "inspection",
+    "open data"
+  ],
+  "contributors": [
+    {
+      "title": "US Food and Drug Administration",
+      "roles": [
+        "source"
+      ]
+    },
+    {
+      "title": "Priya Life Science",
+      "roles": [
+        "publisher"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "FDA inspection observations, fiscal year 2025",
+      "path": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-references/inspection-observations"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "LicenseRef-fda-public-domain",
+      "path": "https://www.fda.gov/about-fda/about-website/website-policies"
+    }
+  ],
+  "lusmid:dcat": {
+    "theme": [
+      {
+        "code": "HEAL",
+        "label": "Health"
+      }
+    ],
+    "contact_point": {
+      "name": "Priya Life Science",
+      "email": "info@priyalifescience.com",
+      "url": "https://priyalifescience.com/lusmid"
+    },
+    "licence_types": {
+      "LicenseRef-fda-public-domain": "PublicDomain"
+    },
+    "publisher_type": {
+      "code": "PrivateIndividual(s)",
+      "label": "Private individual(s)"
+    },
+    "publisher_description": "Independent data and news website on the pharma and life-science industry in Ireland, run by its founder",
+    "temporal": {
+      "start": "2024-10-01",
+      "end": "2025-09-30"
+    },
+    "availability": "EXPERIMENTAL"
+  },
+  "lusmid": {
+    "spec": "https://w3id.org/lusmid/spec/0.1",
+    "level_claimed": "2",
+    "profiles": [
+      "lusmid:public-reference/0.1"
+    ],
+    "record_class": "public_reference",
+    "access": "public",
+    "personal_data": "none",
+    "licences": [
+      {
+        "name": "LicenseRef-fda-public-domain",
+        "path": "https://www.fda.gov/about-fda/about-website/website-policies"
+      }
+    ],
+    "dataset_version": "0.1.0",
+    "frozen": true,
+    "regulatory_baseline": "xw-2026.12-a22draft2025-07",
+    "created_at": "2026-12-17T08:00:00+00:00",
+    "package_hash": "040be5ade82405b1670608b6308104fc49d30124bb1e48523cb2f272e859e849"
+  },
+  "resources": [
+    {
+      "name": "fda_483_drugs",
+      "path": "data/fda_483_drugs.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "One row per citation text",
+      "schema": {
+        "fields": [
+          {
+            "name": "cite_id",
+            "type": "string",
+            "description": "FDA number of the citation text",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "FDA cite IDs"
+          },
+          {
+            "name": "cfr_reference",
+            "type": "string",
+            "description": "Rule in the US Code of Federal Regulations, as written by FDA",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "short_description",
+            "type": "string",
+            "description": "Short text of the citation",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "long_description",
+            "type": "string",
+            "description": "Long text of the citation. Words in square brackets are options of the FDA form; *** marks the part that each investigator fills in",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "frequency",
+            "type": "integer",
+            "description": "Number of times cited in the fiscal year",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "1"
+          }
+        ],
+        "primaryKey": [
+          "cite_id"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "bytes": 82161,
+      "hash": "sha256:dbe7b513c6f62f1e83a462776f2744ea2b952379003c121b67883503d57ad5c7"
+    },
+    {
+      "name": "refs",
+      "path": "evidence/refs.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Pointer to the download record",
+      "bytes": 487,
+      "hash": "sha256:56a4df86b9ab24115199e257cd67306085d90a31d13a37a389baed1952edf357"
+    },
+    {
+      "name": "provenance",
+      "path": "provenance.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Where the data came from and what was changed",
+      "bytes": 2720,
+      "hash": "sha256:83c7c208961b2e0299edf11c70e2225f724065be9fb1d47365f428f5ecb94abf"
+    },
+    {
+      "name": "quality",
+      "path": "quality.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Quality claims, recomputed by the self-check",
+      "bytes": 2952,
+      "hash": "sha256:8836c0d17e5ebb2d2b36fcd6d9fb3c6821fa63951b5d0f1975a673bd8f5742ec"
+    },
+    {
+      "name": "dcat",
+      "path": "dcat.jsonld",
+      "lusmid:role": "view",
+      "mediatype": "application/ld+json",
+      "description": "DCAT-AP 3.0.1 view generated by lusmid build",
+      "bytes": 11623,
+      "hash": "sha256:22f8623b9a1d66fa780109026904af599f3ea0fbf1bf8c1144cab0764df19a9e"
+    },
+    {
+      "name": "readme",
+      "path": "README.md",
+      "lusmid:role": "card",
+      "mediatype": "text/markdown",
+      "bytes": 2148,
+      "hash": "sha256:fc942c5ae193152205e122dcfdc497e592286998964cf9b9b95ea19ba5facf4b"
+    },
+    {
+      "name": "dictionary",
+      "path": "dictionary.csv",
+      "lusmid:role": "view",
+      "mediatype": "text/csv",
+      "description": "Data dictionary generated from the Table Schemas (R5-31)",
+      "bytes": 724,
+      "hash": "sha256:cd1c20cb0e7685dfbfe6540e2ea7315a3e7925ff155b5b1db17049977a94257c"
+    },
+    {
+      "name": "croissant-json",
+      "path": "croissant.json",
+      "lusmid:role": "view",
+      "mediatype": "application/json",
+      "bytes": 6416,
+      "hash": "sha256:555b6522a8696fa439b07f56881e1e57bfa73ab37764ce8461cd11f205f6ec24"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+table,field,position,title,description,type,format,unit,currency,constraints,categories,missing_meaning,vocabulary,origin,alcoa_role,subgroup,personal
+cso_pharma_exports,month,1,,Month (YYYY-MM),yearmonth,,,,,,,,raw,,,
+cso_pharma_exports,country_code,2,,CSO country or territory code,string,,,,,,,CSO TSM10 destination codes,raw,,,
+cso_pharma_exports,country,3,,"Destination country or territory, as named by CSO",string,,,,,,,,raw,,,
+cso_pharma_exports,exports_eur_thousand,4,,"Value of exports of SITC 54 medicinal and pharmaceutical products, euro thousand; empty = not published",number,,,EUR,,,not published by CSO,,raw,,,

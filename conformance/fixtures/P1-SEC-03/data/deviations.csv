@@ -1,0 +1,5 @@
+deviation_id,batch_id,opened_at,category,summary,raised_by,closed_at,is_synthetic
+DEV-2026-001,FX-B0008,2026-01-16T00:11:00+00:00,equipment,Tablet press stopped. Ask fictional.person@example.com,U-3HX8TA,2026-01-23T06:01:00+00:00,true
+DEV-2026-002,FX-B0020,2026-02-03T00:35:00+00:00,documentation,Line clearance record signed 15 minutes after the start of compression.,U-7Q2K9P,2026-02-10T06:31:00+00:00,true
+DEV-2026-003,FX-B0042,2026-03-08T00:25:00+00:00,process,Water content above the limit in the release test; drying time reviewed.,U-4TR7JS,2026-03-15T04:55:00+00:00,true
+DEV-2026-004,FX-B0053,2026-03-24T11:53:00+00:00,environment,Room humidity above the alert level for two hours during compression.,U-5KD20M,,true

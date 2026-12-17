@@ -1,0 +1,2 @@
+used_at,purpose,model_id,model_version,user_id,run_ref,outcome,deviation_ref
+2026-10-20T10:00:00+00:00,acceptance_test,FX-DISS-RISK,1.0.0,U-7TC41K,FX-RUN-AT-0001,pass,

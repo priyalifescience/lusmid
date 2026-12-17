@@ -1,0 +1,456 @@
+{
+  "suite_version": "0.1.0-draft",
+  "note": "FICTIONAL Level 3 fixtures (R4-17). Run each fixture with --qms-index (path relative to this file). Level 3 is provisional in LUSMID 0.1: level_confirmed stays 2 and the report's level3 block gives the advisory result. The good fixtures would confirm Level 3; each broken one fails (or warns on) exactly its check and no other check. The good_g5 fixtures are critical uses that pass every Level 3 check but need module C to would-confirm.",
+  "fixtures": [
+    {
+      "fixture": "good_development",
+      "check": null,
+      "broken": null,
+      "options": {
+        "qms_index": "qms/good_development_qms_index.csv"
+      },
+      "expect_fail": [],
+      "expect_warn": [],
+      "expect_status": null,
+      "level_confirmed": 2,
+      "level3_would_confirm": true
+    },
+    {
+      "fixture": "good_test",
+      "check": null,
+      "broken": null,
+      "options": {
+        "qms_index": "qms/good_test_qms_index.csv"
+      },
+      "expect_fail": [],
+      "expect_warn": [],
+      "expect_status": null,
+      "level_confirmed": 2,
+      "level3_would_confirm": true
+    },
+    {
+      "fixture": "good_monitoring",
+      "check": null,
+      "broken": null,
+      "options": {
+        "qms_index": "qms/good_monitoring_qms_index.csv"
+      },
+      "expect_fail": [],
+      "expect_warn": [],
+      "expect_status": null,
+      "level_confirmed": 2,
+      "level3_would_confirm": true
+    },
+    {
+      "fixture": "good_full",
+      "check": null,
+      "broken": null,
+      "options": {
+        "qms_index": "qms/good_full_qms_index.csv"
+      },
+      "expect_fail": [],
+      "expect_warn": [],
+      "expect_status": null,
+      "level_confirmed": 2,
+      "level3_would_confirm": true
+    },
+    {
+      "fixture": "good_gmp",
+      "check": null,
+      "broken": null,
+      "options": {
+        "qms_index": "qms/good_gmp_qms_index.csv"
+      },
+      "expect_fail": [],
+      "expect_warn": [],
+      "expect_status": null,
+      "level_confirmed": 2,
+      "level3_would_confirm": true
+    },
+    {
+      "fixture": "good_g5_batch_record_review",
+      "check": null,
+      "broken": null,
+      "options": {
+        "qms_index": "qms/good_g5_batch_record_review_qms_index.csv"
+      },
+      "expect_fail": [],
+      "expect_warn": [],
+      "expect_status": null,
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "declared": "Annex G.5 batch record review: critical; rule_based static decision, ml_classical static assist, generative_llm generative assist; human in the loop"
+    },
+    {
+      "fixture": "good_g5_supplier_data",
+      "check": null,
+      "broken": null,
+      "options": {
+        "qms_index": "qms/good_g5_supplier_data_qms_index.csv"
+      },
+      "expect_fail": [],
+      "expect_warn": [],
+      "expect_status": null,
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "declared": "Annex G.5 supplier data: critical; ml_classical static decision, generative_llm generative assist; human in the loop"
+    },
+    {
+      "fixture": "P3-INT-01",
+      "check": "P3-INT-01",
+      "broken": "the intended use is approved by a system account, not an individual",
+      "options": {
+        "qms_index": "qms/P3-INT-01_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-INT-01"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-INT-02",
+      "check": "P3-INT-02",
+      "broken": "the intended use was approved after the first acceptance-test use",
+      "options": {
+        "qms_index": "qms/P3-INT-02_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-INT-02"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-INT-03",
+      "check": "P3-INT-03",
+      "broken": "critical use with a generative decision component; a QA scope pointer and human in the loop are declared and do not clear it",
+      "options": {
+        "qms_index": "qms/P3-INT-03_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-INT-03"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-INT-04",
+      "check": "P3-INT-04",
+      "broken": "a generative assist component with no human in the loop declared",
+      "options": {
+        "qms_index": "qms/P3-INT-04_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-INT-04"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-INT-05",
+      "check": "P3-INT-05",
+      "broken": "a generative_llm component declared static_deterministic (not allowed by Table 6.13.1-A)",
+      "options": {
+        "qms_index": "qms/P3-INT-05_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-INT-05"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-SUB-01",
+      "check": "P3-SUB-01",
+      "broken": "the line subgroup has no column marked lusmid:subgroup",
+      "options": {
+        "qms_index": "qms/P3-SUB-01_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-COV-01",
+        "P3-SUB-01"
+      ],
+      "expect_warn": [
+        "P3-SPL-04"
+      ],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false,
+      "allowed_co_failures": {
+        "fail": [
+          "P3-COV-01"
+        ],
+        "warn": [
+          "P3-SPL-04"
+        ],
+        "reason": "R6-30 and R6-26a read the subgroup column: with no column marked, the coverage section cannot match the data (P3-COV-01) and the subgroup's test count cannot be shown (P3-SPL-04, non-critical so a warning)"
+      }
+    },
+    {
+      "fixture": "P3-SPL-01",
+      "check": "P3-SPL-01",
+      "broken": "splits.csv lists a record that is not in the package",
+      "options": {
+        "qms_index": "qms/P3-SPL-01_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-SPL-01"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-SPL-02",
+      "check": "P3-SPL-02",
+      "broken": "one physical object appears in train and in test",
+      "options": {
+        "qms_index": "qms/P3-SPL-02_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-SPL-02"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-SPL-03",
+      "check": "P3-SPL-03",
+      "broken": "the split was made after training started",
+      "options": {
+        "qms_index": "qms/P3-SPL-03_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-SPL-03"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-SPL-04",
+      "check": "P3-SPL-04",
+      "broken": "critical: a subgroup has 8 test records against min_test_n 9",
+      "options": {
+        "qms_index": "qms/P3-SPL-04_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-SPL-04"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-SPL-05",
+      "check": "P3-SPL-05",
+      "broken": "critical: a test record's review status is not final",
+      "options": {
+        "qms_index": "qms/P3-SPL-05_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-SPL-05"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-LEAK-01",
+      "check": "P3-LEAK-01",
+      "broken": "a test record has the same normalised features as a train record",
+      "options": {
+        "qms_index": "qms/P3-LEAK-01_qms_index.csv"
+      },
+      "expect_fail": [],
+      "expect_warn": [
+        "P3-LEAK-01"
+      ],
+      "expect_status": "warn",
+      "level_confirmed": 2,
+      "level3_would_confirm": true
+    },
+    {
+      "fixture": "P3-LAB-01",
+      "check": "P3-LAB-01",
+      "broken": "critical: the test label batch's only verifier is one of its labellers",
+      "options": {
+        "qms_index": "qms/P3-LAB-01_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-LAB-01"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-SYN-01",
+      "check": "P3-SYN-01",
+      "broken": "synthetic records, but no provenance activity records the generator",
+      "options": {
+        "qms_index": "qms/P3-SYN-01_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-SYN-01"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-SYN-02",
+      "check": "P3-SYN-02",
+      "broken": "gmp_record synthetic rows outside a _synthetic resource, no fictional-example declaration",
+      "options": {
+        "qms_index": "qms/P3-SYN-02_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-SYN-02"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-SYN-03",
+      "check": "P3-SYN-03",
+      "broken": "an empty is_synthetic cell",
+      "options": {
+        "qms_index": "qms/P3-SYN-03_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-SYN-03"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-PRE-01",
+      "check": "P3-PRE-01",
+      "broken": "the normalisation step's code hash differs from its provenance activity",
+      "options": {
+        "qms_index": "qms/P3-PRE-01_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-PRE-01"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-COV-01",
+      "check": "P3-COV-01",
+      "broken": "the coverage section says 15 test records; splits.csv has 16",
+      "options": {
+        "qms_index": "qms/P3-COV-01_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-COV-01"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-MON-01",
+      "check": "P3-MON-01",
+      "broken": "no baseline for one input feature",
+      "options": {
+        "qms_index": "qms/P3-MON-01_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-MON-01"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-BND-01",
+      "check": "P3-BND-01",
+      "broken": "a model binding names a lakehouse anchor that does not exist",
+      "options": {
+        "qms_index": "qms/P3-BND-01_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-BND-01"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-HIT-01",
+      "check": "P3-HIT-01",
+      "broken": "a human-in-the-loop row has no reviewer",
+      "options": {
+        "qms_index": "qms/P3-HIT-01_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-HIT-01"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-DEC-01",
+      "check": "P3-DEC-01",
+      "broken": "the QMS record of the intended-use master cites another file hash",
+      "options": {
+        "qms_index": "qms/P3-DEC-01_qms_index.csv"
+      },
+      "expect_fail": [
+        "P3-DEC-01"
+      ],
+      "expect_warn": [],
+      "expect_status": "fail",
+      "level_confirmed": 2,
+      "level3_would_confirm": false
+    },
+    {
+      "fixture": "P3-USE-01",
+      "check": "P3-USE-01",
+      "broken": "two acceptance-test uses for two versions of the same model",
+      "options": {
+        "qms_index": "qms/P3-USE-01_qms_index.csv"
+      },
+      "expect_fail": [],
+      "expect_warn": [
+        "P3-USE-01"
+      ],
+      "expect_status": "warn",
+      "level_confirmed": 2,
+      "level3_would_confirm": true
+    }
+  ]
+}

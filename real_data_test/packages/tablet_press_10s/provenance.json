@@ -1,0 +1,94 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/provenance.schema.json",
+  "activities": [
+    {
+      "id": "act-retrieve-01",
+      "activity_type": "retrieval",
+      "run_id": "download Process.zip",
+      "started_at": "2026-12-17T07:29:27+00:00",
+      "ended_at": "2026-12-17T07:29:27+00:00",
+      "code": {
+        "script_id": "lusmid_realdata/make_real.py",
+        "script_version": "2e662bef599c"
+      },
+      "parameters": {
+        "times": "one recorded time for start and end",
+        "source": "https://doi.org/10.6084/m9.figshare.16676320.v1"
+      },
+      "agents": [
+        {
+          "id": "lusmid-realdata-script",
+          "kind": "system",
+          "role": "downloader"
+        }
+      ],
+      "used": [
+        {
+          "entity": "figshare:10.6084/m9.figshare.16676320.v1",
+          "source_system_id": "figshare:10.6084/m9.figshare.16676320.v1",
+          "extraction_method": "report_export",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 29762
+        }
+      ],
+      "generated": [
+        {
+          "entity": "src/Process.zip",
+          "sha256": "8a401f1c7ac9880c763e3350f595c45c90487c0950db48caa9cda729582f5c25",
+          "row_count": 29762
+        }
+      ]
+    },
+    {
+      "id": "act-clean-01",
+      "activity_type": "curation",
+      "run_id": "make_real2.py tablet_press_10s",
+      "started_at": "2026-12-17T08:00:00+00:00",
+      "ended_at": "2026-12-17T08:00:00+00:00",
+      "code": {
+        "script_id": "lusmid_realdata/make_real.py",
+        "script_version": "2e662bef599c"
+      },
+      "parameters": {
+        "files": "product codes 9, 18 and 19 of 25; row counts are those of the three files",
+        "separator": "semicolon to comma",
+        "renamed": "timestamp to source_time",
+        "added": "read_at, calculated from source_time with the assumed zone Europe/Ljubljana; no reading falls in a daylight-saving change",
+        "check": "md5 of the archive equals the publisher's value 0525b635081c2c29dc8d4b24aa1e4b09"
+      },
+      "agents": [
+        {
+          "id": "lusmid-realdata-script",
+          "kind": "system",
+          "role": "packager"
+        }
+      ],
+      "used": [
+        {
+          "entity": "src/Process.zip",
+          "sha256": "8a401f1c7ac9880c763e3350f595c45c90487c0950db48caa9cda729582f5c25"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "data/tablet_press.csv",
+          "sha256": "fe3b9a960ec8aa0aeee284e4539fed2769073114f02904088dfb1eae3fb7871c",
+          "row_count": 29762
+        }
+      ]
+    }
+  ],
+  "transfer": {
+    "method": "Download, then one script",
+    "source_count": 29762,
+    "package_count": 29762,
+    "excluded_count": 0,
+    "control_totals": {
+      "kind": "row_count",
+      "before": 29762,
+      "after": 29762
+    },
+    "audit_trail_ref": "ref-source"
+  }
+}

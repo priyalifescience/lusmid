@@ -1,0 +1,237 @@
+id,keyword,condition,verified_by,checks,positive,negative,gap,note
+R4-01,MUST,,validator behaviour (Clause 15),,L2/good_gmp,"every L1, L2 broken fixture (level_confirmed lowered)",gap: no check (validator behaviour),"confirm or downgrade, never upgrade"
+R4-01a,MUST,for validators,validator behaviour (Clause 15),,L2/good_gmp (pre-release: P2-REL-01 not-run does not block),L3C/good_no_custody (missing input blocks),gap: no check (validator behaviour),blocking table
+R4-02,MUST,,validator behaviour (Clause 15),,L2/good_gmp ; L3/good_full,L2 broken fixtures (Level 1 still passes),gap: no check (validator behaviour),
+R4-03,MUST,,validator behaviour (Clause 15),,L3C/good,"L3/P3-SPL-04 ; L3/P3-SPL-05 ; L3/P3-LAB-01 (critical, cap)",gap: no check (validator behaviour),level cap
+R4-04,MUST,,check; validator behaviour,P1-HASH-01,L1/good,L1/P1-HASH-01,,live-copy note; unit tests
+R4-05,MUST,,validator behaviour (Clause 15),,L2/good_public,,gap: no check (validator behaviour),check selection; unit tests
+R4-06,MUST,,check,P1-RPT-01,L1/good,L1/good + report hook drop_disclaimer,—,report statement
+R4-06a,MUST,,check,P1-RPT-01,L1/good,L1/good + report hook drop_disclaimer,,member statement
+R4-07,MUST NOT,,validator behaviour (Clause 15); manual: QA checklist (card claims),,,,gap: no check (validator behaviour); no fixture,record class and profile consistency; unit tests
+R4-08,MUST,,site process (outside package conformance),,,,gap: no check (site process),
+R4-17,MUST NOT,,validator behaviour (Clause 15),,"L3/good_full ; L3C/good (level_confirmed 2, level3.would_confirm true)",L3/P3-INT-01 (would_confirm false),gap: no check (validator behaviour),
+R4-16,MUST,,check,P3-INT-01 P3-INT-02 P3-LAB-01 P3-SPL-04 P3-SPL-05 P3-DEC-01,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp,L3/P3-INT-01 ; L3/P3-INT-02 ; L3/P3-LAB-01 ; L3/P3-SPL-04 ; L3/P3-SPL-05 ; L3/P3-DEC-01,—,severity by criticality; non-critical W form by unit tests
+R4-18,MUST,at Level 3,validator behaviour (Clause 15),,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full,,gap: no check (validator behaviour),check selection by dataset role
+R4-19,MUST,for 3+C,validator behaviour (Clause 15); checks P3C-*,P3C-SEP-01,L3C/good,L3C/good_no_custody ; L3C/P3C-SEP-01,—,"package-set run, sealed hash"
+R4-09,MAY,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,n/a reporting; unit tests
+R4-09a,MUST,for validators,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,always-present subject list; unit tests
+R4-10,MUST,,check; validator behaviour (Clause 15),P1-DP-01,L1/good,L1/P1-DP-01,—,schema of not_applicable
+R4-11,MUST NOT,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,never-n/a list; unit tests
+R4-12,MUST,,check; manual: QA checklist (claim wording),P1-LNT-01,L1/good,L1/P1-LNT-01,—,
+R4-13,MUST,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture; code lag,"`lusmid badge` planned (15.2), not built"
+R4-14,MUST NOT,,check,P1-LNT-01,L1/good,L1/P1-LNT-01,—,
+R4-15,MAY,,Steward obligation,,,,gap: no check (Steward),
+R4-20,MUST,,Steward obligation,,,,gap: no check (Steward),
+R5-01,MUST,,check,P1-LAY-01,L1/good,L1/P1-LAY-01,—,
+R5-01a,MUST,,check,P1-HASH-01 P1-VIEW-01 P1-ODCS-01,L1/good ; L2/good_gmp,L1/P1-HASH-01 ; L1/P1-VIEW-01 ; L2/P1-ODCS-01,,Table Schemas given by path: P1-DP-01
+R5-01b,MUST,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,descriptor parse (exit 3) and evidence readers; no check ID
+R5-02,MUST,,check,P1-LAY-01,L1/good,L1/P1-LAY-01,,
+R5-03,MUST,,check; validator behaviour (Clause 15),P1-HASH-01,L1/good,L1/P1-HASH-01,—,no unlisted files; release-verification report outside the package (tests)
+R5-04,MUST,,check,P1-DP-01,L1/good,L1/P1-DP-01,,
+R5-04a,MUST,for validators,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,stored profile copies with sha256 (review)
+R5-05,MUST,,check,P1-HASH-01,L1/good,L1/P1-HASH-01,,
+R5-06,MUST,,check,P1-ROLE-01,L1/good,L1/P1-ROLE-01,—,
+R5-07,MUST,,check,P1-DP-02,L1/good,L1/P1-DP-02,—,
+R5-08,MUST,,check,P1-HASH-01,L1/good,L1/P1-HASH-01,—,
+R5-08a,SHOULD,,manual: QA checklist,,,,gap: no check (manual QA),large integers written as strings
+R5-09,MAY,,n/a (optional; nothing to verify),,,,none to verify (MAY),
+R5-09a,SHOULD,,manual: QA checklist,,,,gap: no check (manual QA),
+R5-10,MUST,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,alias warning; unit tests
+R5-11,MUST,,Steward obligation,,,,gap: no check (Steward),
+R5-12,MUST NOT,,Steward obligation,,,,gap: no check (Steward),naming policy
+R5-13,MUST,,check,P1-REF-01,L2/good_gmp ; L2/good_public,L2/P1-REF-01,,
+R5-14,MUST,,check,P1-VIEW-01,L1/good,L1/P1-VIEW-01,—,
+R5-15,MUST,,check,P1-CRS-02,L1/good,L1/P1-CRS-02,—,
+R5-15a,MUST,,check,P1-CRS-01,L1/good,L1/P1-CRS-01,—,
+R5-16,MUST,,check,P1-CRS-02,L1/good,L1/P1-CRS-02,—,
+R5-17,MUST,,check,P1-CRS-02,L1/good,L1/P1-CRS-02,—,
+R5-18,MUST,,check,P1-CRS-03,L1/good,L1/P1-CRS-03,—,
+R5-19,MUST,,check,P1-CRS-01,L1/good,L1/P1-CRS-01,—,
+R5-20,MAY,,n/a (optional; nothing to verify),,,,none to verify (MAY),
+R5-20a,MUST,,check,P1-CRS-01,L1/good,L1/P1-CRS-01,—,
+R5-20b,MUST,,check,P1-CRS-01,L1/good,L1/P1-CRS-01,—,generator
+R5-20c,MUST,at Level 3,check,P1-CRS-01,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp,,gap: no fixture,negative case shown by unit tests
+R5-21,MUST,,check,P1-ODCS-01,L2/good_gmp,L2/P1-ODCS-01,—,
+R5-21a,MUST,,check,P1-ODCS-01,L2/good_gmp,L2/P1-ODCS-01,—,
+R5-22,MUST,,check,P1-ODCS-02,L2/good_gmp,L2/P1-ODCS-02,—,
+R5-23,MUST,,check,P1-ODCS-02,L2/good_gmp,L2/P1-ODCS-02,—,
+R5-24,MUST,,check,P1-ODCS-01,L2/good_gmp,L2/P1-ODCS-01,—,
+R5-25,SHOULD,,reference tool output (`lusmid build`); no separate check,,,,gap: no check (tool output),
+R5-26,MUST,,check,P1-CAT-01,L2/good_public,L2/P1-CAT-01,—,
+R5-27,MUST,,check,P1-CAT-01,L2/good_public,L2/P1-CAT-01,—,
+R5-27a,MUST,,check,P1-CAT-01,L2/good_public,L2/P1-CAT-01,—,
+R5-27b,MUST,,check,P1-CAT-01,L2/good_public,L2/P1-CAT-01,—,
+R5-28,SHOULD,,reference tool output (`lusmid build`); no separate check,,,,gap: no check (tool output),
+R5-29,MUST NOT,,manual: QA checklist,,,,gap: no check (manual QA),
+R5-30,MUST,,check,P1-VIEW-01,L1/good,L1/P1-VIEW-01,—,
+R5-31,MUST,,check,P1-DIC-01 P1-VIEW-01,L2/good_gmp ; L2/good_public ; L1/good,L2/P1-DIC-01 ; L1/P1-VIEW-01,—,
+R5-32,SHOULD,,manual: QA checklist,,,,gap: no check (manual QA),public mirrors
+R5-33,MUST,,manual: QA checklist,,,,gap: no check (manual QA),public mirrors
+R5-34,MUST,,check,P1-DP-01 P1-DP-02,L1/good,L1/P1-DP-01 ; L1/P1-DP-02,—,
+R5-35,MAY,,n/a (optional; nothing to verify),,,,none to verify (MAY),
+R5-36,MUST,,check,P1-SNAP-01,L2/good_gmp,L2/P1-SNAP-01,—,
+R5-37,MUST,,check,P1-HASH-01 P3C-SEP-01,L1/good ; L3C/good,L1/P1-HASH-01 ; L3C/P3C-SEP-01,,
+R5-38,MUST,"for frozen `gmp_record` packages at Level 2 and above, whatever the GMP scope decision",check,P2-ANC-01,L2/good_gmp ; L2/good_public,L2/P2-ANC-01,—,
+R5-39,MUST,for validators,check; validator behaviour,P1-HASH-01,—,—,no fixture,shown by unit tests (--expect-hash)
+R6-01,MUST,,site process; check,P2-REC-01,L1/good,L1/P2-REC-01,—,the decision is the site's; its pointer is checked
+R6-02,MUST,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,record class and profile consistency
+R6-02a,MUST,site process,site process (outside package conformance),,,,gap: no check (site process),
+R6-03,MAY,,n/a (optional; nothing to verify),,,,none to verify (MAY),
+R6-04,MUST NOT,,check; manual: QA checklist,P1-LIN-01,L2/good_gmp ; L2/good_public,L2/P1-LIN-01,—,partly manual: P1-LIN-01 sees declared origins only
+R6-05,MUST,from Level 1,check,P2-REC-01,L1/good,L1/P2-REC-01,—,
+R6-05a,MUST,,check,P2-PII-02,L1/good,L1/P2-PII-02,—,
+R6-05b,MUST,from Level 1,check,P2-REC-01 P2-HYB-01,L1/good ; L2/good_gmp,L1/P2-REC-01 ; L2/P2-HYB-01,—,
+R6-06,MUST,from Level 2,check,P2-ALC-01,L2/good_gmp,L2/P2-ALC-01,—,
+R6-06a,MUST,where the source has a review workflow,check,P2-ALC-04 P3-SPL-05,L2/good_gmp ; L3/good_test ; L3/good_full ; L3/good_gmp,L2/P2-ALC-04 ; L3/P3-SPL-05,—,
+R6-07,MUST,,check,P2-ALC-02,L2/good_gmp,L2/P2-ALC-02,—,
+R6-08,MAY,,check,P2-ALC-02 P2-ALC-05,L2/good_gmp,L2/P2-ALC-02 ; L2/P2-ALC-05,—,
+R6-09,MUST,,check,P2-ALC-03,L2/good_gmp,L2/P2-ALC-03,—,
+R6-10,MUST,from Level 2; `gmp_scope_decision` from Level 1,check,P2-REC-01 P2-GOV-01 P2-GOV-02 P1-DP-01,L1/good ; L2/good_gmp,L1/P2-REC-01 ; L2/P2-GOV-01 ; L2/P2-GOV-02 ; L1/P1-DP-01,,missing scope_rationale fails P1-DP-01
+R6-11,MUST,from Level 2,check,P2-AUD-01,L2/good_gmp,L2/P2-AUD-01,—,
+R6-12,MUST NOT,,check,P2-AUD-01,L2/good_gmp,L2/P2-AUD-01,—,stated in the check title
+R6-13,MUST,,check,P3-DEC-01 P2-GOV-01 P2-REC-01,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp ; L2/good_gmp ; L1/good,L3/P3-DEC-01 ; L2/P2-GOV-01 ; L1/P2-REC-01,—,
+R6-14,MUST,,check,P2-REL-01 P2-ANC-01,L2/good_gmp ; L2/good_public,L2/P2-REL-01 ; L2/P2-ANC-01,,
+R6-15,MUST,from Level 2,check,P2-RET-01 P3C-RET-01,L2/good_gmp ; L3C/good,L2/P2-RET-01 ; L3C/P3C-RET-01,,
+R6-16,MUST,,site process (outside package conformance),,,,gap: no check (site process),
+R6-17,MUST,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,`lusmid diff`; unit tests
+R6-18,MUST,,check,P3C-TPL-01,L3C/good,L3C/P3C-TPL-01,—,
+R6-19,MUST,module C,check,P3C-CHG-01,L3C/good,L3C/P3C-CHG-01,—,mapping to the site procedure
+R6-20,MUST,from Level 2,check,P4-QC-02,L2/good_gmp,L2/P4-QC-02,—,
+R6-21,MUST,,check,P4-QC-01,L2/good_gmp,L2/P4-QC-01,—,
+R6-22,SHOULD,,check,P4-QC-02,L2/good_gmp,L2/P4-QC-02,—,warning
+R6-23,MUST,from Level 2,check,P4-BAT-01,L2/good_gmp,L2/P4-BAT-01,,
+R6-24,MUST,,check,P4-BAT-01,L2/good_gmp,L2/P4-BAT-01,,
+R6-25,MUST,,check,P3-INT-01 P3-INT-02 P3-INT-03 P3-INT-05,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp,L3/P3-INT-01 ; L3/P3-INT-02 ; L3/P3-INT-03 ; L3/P3-INT-05,,
+R6-25a,MUST NOT,,check,P3-INT-03,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp,L3/P3-INT-03,,
+R6-25b,MUST,,check,P3-INT-03,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp,,gap: no fixture,"negative cases shown by unit tests: missing criticality, role, class or file"
+R6-25c,MUST,,check,P3-INT-04,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp ; L3/good_g5_batch_record_review ; L3/good_g5_supplier_data,L3/P3-INT-04,,
+R6-25d,MUST,,check,P3-INT-05,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp ; L3/good_g5_batch_record_review ; L3/good_g5_supplier_data,L3/P3-INT-05,,
+R6-25e,MUST,,check,P3-INT-01 P3-INT-02 P3-INT-03 P3-INT-04 P3-INT-05,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp,L3/P3-INT-03 ; L3/P3-INT-04 ; L3/P3-INT-05,,findings name the baseline
+R6-26,MUST,,check,P3-SUB-01,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp,L3/P3-SUB-01,—,
+R6-27,MUST,,check,P3-SPL-01,L3/good_development ; L3/good_test ; L3/good_full ; L3/good_gmp,L3/P3-SPL-01,—,
+R6-28,MUST,,check,P3-SPL-02 P3-SPL-03,L3/good_development ; L3/good_test ; L3/good_full ; L3/good_gmp,L3/P3-SPL-02 ; L3/P3-SPL-03,—,
+R6-29,MUST,,check,P3-SPL-03,L3/good_development ; L3/good_test ; L3/good_full ; L3/good_gmp,L3/P3-SPL-03,—,
+R6-30,MUST,,check,P3-COV-01,L3/good_development ; L3/good_test ; L3/good_full ; L3/good_gmp,L3/P3-COV-01,—,
+R6-31,MUST,,check,P3-SPL-04,L3/good_test ; L3/good_full ; L3/good_gmp,L3/P3-SPL-04,—,
+R6-32,MUST,,check,P3-LEAK-01 P3C-SEP-01,L3/good_development ; L3/good_test ; L3/good_full ; L3/good_gmp ; L3C/good,L3/P3-LEAK-01 ; L3C/P3C-SEP-01,,
+R6-33,MUST,,check,P3-LAB-01,L3/good_test ; L3/good_full ; L3/good_gmp,L3/P3-LAB-01,—,
+R6-34,MUST,,check,P3-SYN-01 P3-SYN-03,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp,L3/P3-SYN-01 ; L3/P3-SYN-03,—,
+R6-34a,MUST NOT,,check,P3-SYN-02,L3/good_gmp,L3/P3-SYN-02,—,
+R6-35,MUST,,check,P3-PRE-01,L3/good_development ; L3/good_test ; L3/good_full ; L3/good_gmp,L3/P3-PRE-01,—,
+R6-36,MUST,,check,P3-MON-01,L3/good_monitoring ; L3/good_full ; L3/good_gmp,L3/P3-MON-01,—,presence only in 0.1
+R6-37,MUST,,check,P3-BND-01 P3-SPL-03,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp,L3/P3-BND-01 ; L3/P3-SPL-03,—,
+R6-37a,MAY,,check,P3-INT-05,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp,,gap: no fixture,unit tests
+R6-45a,MUST,"at Level 3 without module C, once the test split has been used",check,P3-INT-02 P3-PRE-01 P3-USE-01,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp,L3/P3-INT-02 ; L3/P3-PRE-01 ; L3/P3-USE-01,,first test use; `test_events.csv`
+R6-38,MUST,when `human_in_the_loop.declared` is true,check,P3-HIT-01,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp,L3/P3-HIT-01,,"at least one row, typed columns"
+R6-39,MUST,,check,P1-PRV-01 P1-LIN-01 P1-XFR-01 P1-EXC-01,L2/good_gmp ; L2/good_public,L2/P1-PRV-01 ; L2/P1-LIN-01 ; L2/P1-XFR-01 ; L2/P1-EXC-01,—,every split
+R6-40,MUST,,check,P3-COV-01,L3/good_development ; L3/good_test ; L3/good_full ; L3/good_gmp,L3/P3-COV-01,—,
+R6-41,MUST,,check,P3-SPL-03,L3/good_development ; L3/good_test ; L3/good_full ; L3/good_gmp,L3/P3-SPL-03,—,
+R6-42,MUST,,manual: QA checklist,,,,gap: no check (manual QA),card describes biases and gaps
+R6-43,MUST,,check,P3C-SEP-01,L3C/good,L3C/P3C-SEP-01,,
+R6-44,MUST,,check,P3C-CUS-01 P3C-IND-01,L3C/good,L3C/P3C-CUS-01 ; L3C/P3C-IND-01,,
+R6-45,MUST,,check,P3C-LOG-01,L3C/good,L3C/P3C-LOG-01,,
+R6-46,MUST,,check,P3C-TPL-01 P3C-TPL-02,L3C/good,L3C/P3C-TPL-01 ; L3C/P3C-TPL-02,—,
+R6-47,MUST,,check,P3C-PRD-01,L3C/good,L3C/P3C-PRD-01,,
+R6-48,MUST,,check,P3C-DEV-01,L3C/good,L3C/P3C-DEV-01,—,
+R6-49,MUST,,check,P3C-CHG-01,L3C/good,L3C/P3C-CHG-01,—,
+R6-50,MUST,when the model supplier is not the regulated user,check,P3C-SUP-01,L3C/good_supplier,L3C/P3C-SUP-01,—,
+R6-51,MUST,,check,P1-CODE-01,L1/good,L1/P1-CODE-01,—,
+R6-52,MUST,,validator behaviour (Clause 15),,use_gate/good,use_gate/cases.json,gap: no check (validator behaviour),"gate status in every report; unit tests"
+R6-53,MUST,,validator behaviour (Clause 15),,use_gate/good,use_gate/cases.json,gap: no check (validator behaviour),"UG-1; unit tests"
+R6-54,MUST,,validator behaviour (Clause 15),,use_gate/good,use_gate/cases.json,gap: no check (validator behaviour),"UG-2; unit tests"
+R6-55,MUST,when personal_data is not none,validator behaviour (Clause 15),,use_gate/good,use_gate/cases.json,gap: no check (validator behaviour),"UG-3; unit tests"
+R6-56,MUST,GMP use,validator behaviour (Clause 15),,use_gate/good,use_gate/cases.json,gap: no check (validator behaviour),"UG-4; unit tests"
+R6-57,MUST,,validator behaviour (Clause 15),,use_gate/good,use_gate/cases.json,gap: no check (validator behaviour),"UG-5; unit tests"
+R6-58,MUST,,validator behaviour (Clause 15),,use_gate/good,use_gate/cases.json,gap: no check (validator behaviour),"`lusmid gate`, exit code 5; unit tests"
+R6-59,MUST,GMP use,validator behaviour (Clause 15),,use_gate/good,use_gate/cases.json,gap: no check (validator behaviour),"UG-6; unit tests"
+R6-60,MUST,,validator behaviour (Clause 15),,use_gate/good,use_gate/cases.json,gap: no check (validator behaviour),"UG-7; unit tests"
+R6-61,MUST,generative component and free text,validator behaviour (Clause 15),,use_gate/good,use_gate/cases.json,gap: no check (validator behaviour),"UG-8; unit tests"
+R6-62,MUST,GMP use,validator behaviour (Clause 15),,,,gap: no check (validator behaviour),"UG-9, `lusmid gate` only; unit tests"
+R7-01,MUST,,check,P1-VAL-01,L1/good,L1/P1-VAL-01,,
+R7-02,MUST,,check; manual: QA checklist,P1-VAL-01,L1/good,L1/P1-VAL-01,—,
+R7-03,MUST,,check,P1-VAL-02,L1/good,L1/P1-VAL-02,—,SHOULD `pattern` not tested
+R7-04,MUST,,check,P1-TIME-01,L1/good,L1/P1-TIME-01,—,
+R7-04a,MUST,,check,P1-TIME-01 P2-ALC-03,L1/good ; L2/good_gmp,L1/P1-TIME-01 ; L2/P2-ALC-03,—,
+R7-05,MUST,,check,P1-DP-02 P1-TIME-01 P1-VAL-02,L1/good,L1/P1-DP-02 ; L1/P1-TIME-01 ; L1/P1-VAL-02,—,
+R7-06,SHOULD,,manual: QA checklist,,,,gap: no check (manual QA),
+R7-07,MUST,,check,P1-UNIT-01,L1/good,L1/P1-UNIT-01,—,
+R7-08,MUST,,check,P1-DP-01,L1/good,L1/P1-DP-01,—,
+R7-09,MUST,,check,P1-DP-03,L1/good,L1/P1-DP-03,—,
+R7-10,MUST,,check,P1-VAL-03,L1/good,L1/P1-VAL-03,—,
+R7-11,MUST,,check,P1-VAL-04,L1/good,L1/P1-VAL-04,—,HTML entities SHOULD be decoded (W)
+R7-12,SHOULD,,manual: QA checklist,,,,gap: no check (manual QA),
+R7-13,SHOULD,,manual: QA checklist,,,,gap: no check (manual QA),
+R7-14,MUST,,check; manual: QA checklist,P1-LIN-01,L2/good_gmp ; L2/good_public,L2/P1-LIN-01,—,partly manual
+R7-15,MUST NOT,,check,P1-SEC-01,L1/good,L1/P1-SEC-01,—,known forms only
+R7-16,MUST NOT,,check,P1-SEC-02,L1/good,L1/P1-SEC-02,—,
+R7-17,MUST,,check,P1-SEC-03,L2/good_public,L1/P1-SEC-03,—,e-mail addresses only
+R8-01,MUST,,Steward obligation,,,,gap: no check (Steward),
+R8-02,MUST,,check,P1-QUA-02 P2-ALC-02,L2/good_gmp ; L2/good_public,L2/P1-QUA-02 ; L2/P2-ALC-02,—,P2-ALC-02 for the actor-ID pattern
+R8-03,MUST,,manual: QA checklist,,,,gap: no check (manual QA),
+R8-04,MUST,,Steward obligation,,,,gap: no check (Steward),
+R8-05,SHOULD,,manual: QA checklist,,,,gap: no check (manual QA),
+R8-06,MAY,,n/a (optional; nothing to verify),,,,none to verify (MAY),
+R9-01,MUST,from Level 2,check,P1-PRV-01,L2/good_gmp ; L2/good_public,L2/P1-PRV-01,—,
+R9-01a,MUST,"`gmp_record`, from Level 2",check,P1-LIN-02,L2/good_gmp,L2/P1-LIN-02,,
+R9-01b,MUST,module C,check (each member); tool (`lusmid seal`),P1-LIN-01 P1-LIN-02 P1-XFR-01 P1-QUA-02,L3C/good (dev and test members) ; L2/good_gmp ; L2/good_public,L2/P1-LIN-01 ; L2/P1-LIN-02 ; L2/P1-XFR-01 ; L2/P1-QUA-02,—,seal rewrites provenance and claims
+R9-02,MUST,from Level 2,check,P1-LIN-01,L2/good_gmp ; L2/good_public,L2/P1-LIN-01,—,
+R9-03,MUST,,check,P1-LIN-01,L2/good_gmp ; L2/good_public,L2/P1-LIN-01,—,
+R9-04,MUST,from Level 2,check,P1-XFR-01,L2/good_gmp ; L2/good_public,L2/P1-XFR-01,,
+R9-04a,MUST,for `gmp_record` at Level 2,check; manual: QA checklist,P2-SDV-01,L2/good_gmp,L2/P2-SDV-01,—,five compared field kinds: manual QA
+R9-05,MUST,when the transfer record shows excluded records: `excluded_count` > 0 or `source_count` > `package_count`,check,P1-EXC-01 P1-XFR-01,L2/good_gmp ; L2/good_public,L2/P1-EXC-01 ; L2/P1-XFR-01,—,
+R9-05a,MUST,,check,P3-DEC-01,L3/good_development ; L3/good_test ; L3/good_monitoring ; L3/good_full ; L3/good_gmp,L3/P3-DEC-01,—,
+R9-06,MAY,,n/a (optional; nothing to verify),,,,none to verify (MAY),
+R9-07,MUST,,check,P1-CRS-02,L1/good,L1/P1-CRS-02,—,
+R9-08,SHOULD,,Steward obligation,,,,gap: no check (Steward),
+R10-01,MUST,from Level 2,check,P1-QUA-01,L2/good_gmp ; L2/good_public,L2/P1-QUA-01,—,
+R10-02,MUST,,check,P1-QUA-02,L2/good_gmp ; L2/good_public,L2/P1-QUA-02,—,
+R10-03,MUST,at Level 3,check,P3-COV-01,L3/good_development ; L3/good_test ; L3/good_full ; L3/good_gmp,L3/P3-COV-01,—,
+R10-04,SHOULD,,reference tool output (`lusmid build`); no separate check,,,,gap: no check (tool output),
+R10-05,MAY,,n/a (optional; nothing to verify),,,,none to verify (MAY),
+R11-01,MUST,,check,P1-CARD-01,L1/good,L1/P1-CARD-01,—,
+R11-02,MUST,,manual: QA checklist,,,,gap: no check (manual QA),
+R11-03,MUST,,check,P1-CARD-01,L1/good,L1/P1-CARD-01,—,
+R11-03a,MAY,,check,P1-CARD-01,,,gap: no fixture,unit tests
+R11-04,MUST,,check,P1-CARD-01,L1/good,L1/P1-CARD-01,—,
+R13-01,MUST,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,
+R13-02,MUST,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,
+R13-03,MUST NOT,,site process (outside package conformance),,,,gap: no check (site process),
+R13-04,MUST,,check,P1-LIC-01,L1/good,L1/P1-LIC-01,—,
+R13-05,MUST,,check,P2-ALC-02 P2-PII-01,L2/good_gmp ; L1/good,L2/P2-ALC-02 ; L1/P2-PII-01,—,
+R13-05a,MUST,site process,site process (outside package conformance),,,,gap: no check (site process),
+R13-06,MUST,`gmp_record`,check,P2-TXT-01,L2/good_gmp,L2/P2-TXT-01,—,
+R13-07,SHOULD,,check,P2-PII-01,L1/good,L1/P2-PII-01,—,
+R13-08,MUST,,check,P1-LIC-01,L1/good,L1/P1-LIC-01,—,
+R13-09,MUST,,"reference tool output (`lusmid describe --for-agent`, planned); check",P1-ODCS-02,L2/good_gmp,L2/P1-ODCS-02,code lag,"`describe --for-agent` planned, not built"
+R13-10,MUST,,check; validator behaviour (Clause 15),P1-REF-01,L2/good_gmp ; L2/good_public,L2/P1-REF-01,—,
+R13-10a,MUST,for `gmp_record` at Level 2 and above,check,P1-REF-02,L2/good_gmp,L2/P1-REF-02,—,
+R13-11,MAY,,n/a (optional; nothing to verify),,,,none to verify (MAY),
+R13-12,MAY,,n/a (optional; nothing to verify),,,,none to verify (MAY),site decision
+R13-12a,MUST,site process,site process (outside package conformance),,,,gap: no check (site process),
+R13-13,MUST,,site process (outside package conformance),,,,gap: no check (site process),
+R13-14,MUST,site process,site process (outside package conformance),,,,gap: no check (site process),
+R14-01,MUST,,Steward obligation,,,,gap: no check (Steward),
+R14-02,MUST,,Steward obligation,,,,gap: no check (Steward),
+R14-03,MUST,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,unit tests
+R14-04,MUST,,Steward obligation,,,,gap: no check (Steward),
+R14-05,MUST,,check,P1-VER-01,L2/good_gmp ; L2/good_public,L2/P1-VER-01,—,
+R14-06,MUST,,check,P1-HASH-01 P1-VER-01,L1/good ; L2/good_gmp ; L2/good_public,L1/P1-HASH-01 ; L2/P1-VER-01,—,
+R14-07,MUST,,Steward obligation,,,,gap: no check (Steward),
+R14-08,MUST,,Steward obligation,,,,gap: no check (Steward),
+R14-09,SHOULD,,Steward obligation,,,,gap: no check (Steward),
+R15-01,MUST,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,
+R15-02,MUST,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture; code lag,hash-locked files and exit 4 not built
+R15-03,MUST,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,unit tests
+R15-04,MUST,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,
+R15-05,MUST,,validator behaviour (Clause 15),,L3C/good,L3C/good_no_custody (not-run blocks),gap: no check (validator behaviour),statuses; unit tests
+R15-06,MUST,,validator behaviour (Clause 15),,L3C runs (exit_code 0),L3C/good_no_custody (exit_code 1),gap: no check (validator behaviour),exit codes; unit tests
+R15-07,MUST NOT,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,
+R15-07a,MUST,,validator behaviour (Clause 15),,L3C/good,L3C/P3C-SEP-01,gap: no check (validator behaviour),review of P3C messages
+R15-08,MUST,,check,P1-RPT-01,L1/good,L1/good + report hook drop_disclaimer,,
+R15-08a,MUST,,check,P1-RPT-01 P2-REL-01,L1/good ; L2/good_gmp,L1/good + report hook drop_disclaimer ; L2/P2-REL-01,,
+R15-09,MUST,,validator behaviour (Clause 15),,,,gap: no check (validator behaviour); no fixture,
+R15-10,MUST,,check,P1-REF-01,L2/good_gmp ; L2/good_public,L2/P1-REF-01,,four statuses
+R15-10a,MUST,,check,P1-REF-01,L2/good_gmp ; L2/good_public,L2/P1-REF-01,,
+R15-11,MUST,,check,P1-LNT-01,L1/good,L1/P1-LNT-01,—,
+R15-12,MUST,,check,P1-LNT-01,L1/good,L1/P1-LNT-01,,
+R15-13,MUST,,Steward obligation,,,,gap: no check (Steward),this table is its draft

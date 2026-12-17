@@ -1,0 +1,1606 @@
+record_no,package_ndc,generic_name,dosage_form,status,shortage_reason,initial_posting_date,update_date,discontinued_date
+R0001,0002-4184-30,Raloxifene Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-12-01,2026-12-01,2026-12-01
+R0002,0002-7752-05,Insulin Lispro Injection,Injection,To Be Discontinued,,2026-09-01,2026-09-01,2026-09-01
+R0003,0002-8011-27,Mirikizumab-mrkz Injection,Injection,To Be Discontinued,,2025-12-22,2025-12-22,2025-12-22
+R0004,0002-8233-05,Insulin Lispro Protamine and Insulin Lispro Injection,Injection,To Be Discontinued,,2026-09-01,2026-09-01,2026-09-01
+R0005,0002-8870-27,Mirikizumab-mrkz Injection,Injection,To Be Discontinued,,2025-12-22,2025-12-22,2025-12-22
+R0006,0002-8980-05,Insulin Glargine-aglr Injection,Injection,To Be Discontinued,,2026-09-01,2026-09-01,2026-09-01
+R0007,0004-0822-05,"Oseltamivir Phosphate Powder, for Suspension","Powder, For Suspension",To Be Discontinued,,2026-11-20,2026-11-20,2026-11-20
+R0008,0006-0032-01,Ivermectin Tablet,Tablet,To Be Discontinued,,2026-09-29,2026-09-29,2026-09-29
+R0009,0006-3066-03,Aprepitant Oral Powder for Suspension,,To Be Discontinued,,2026-04-08,2026-04-08,2026-04-08
+R0010,0006-3516-59,Imipenem and Cilastatin Injection,Injection,To Be Discontinued,,2026-01-08,2026-01-08,2026-01-08
+R0011,0006-3856-02,"Imipenem Anhydrous, Cilastatin, and Relebactam Anhydrous Injection",Injection,To Be Discontinued,,2026-09-09,2026-09-09,2026-09-09
+R0012,0006-5055-06,Molnupiravir Capsule,Capsule,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0013,0006-5055-07,Molnupiravir Capsule,Capsule,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0014,0006-5055-09,Molnupiravir Capsule,Capsule,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0015,0009-0051-01,Medroxyprogesterone Acetate Tablet,Tablet,To Be Discontinued,,2026-08-31,2026-08-31,2026-08-31
+R0016,0009-0065-01,Medroxyprogesterone Acetate Tablet,Tablet,To Be Discontinued,,2026-08-31,2026-08-31,2026-08-31
+R0017,0009-0104-04,Lincomycin Hydrochloride Injection,Injection,To Be Discontinued,,2026-02-25,2026-02-25,2026-02-25
+R0018,0009-0107-04,Lincomycin Hydrochloride Injection,Injection,To Be Discontinued,,2026-11-06,2026-11-06,2026-11-06
+R0019,0009-0225-02,Clindamycin Hydrochloride Capsule,Capsule,To Be Discontinued,,2026-02-25,2026-02-25,2026-02-25
+R0020,0009-0274-01,Methylprednisolone Acetate Injection,Injection,Current,Other,2021-12-15,2026-12-07,
+R0021,0009-0280-02,Methylprednisolone Acetate Injection,Injection,Current,Other,2021-12-15,2026-12-07,
+R0022,0009-0280-03,Methylprednisolone Acetate Injection,Injection,Current,,2021-12-15,2026-12-07,
+R0023,0009-0280-51,Methylprednisolone Acetate Injection,Injection,Current,Other,2021-12-15,2026-12-07,
+R0024,0009-0280-52,Methylprednisolone Acetate Injection,Injection,Current,Other,2021-12-15,2026-12-07,
+R0025,0009-0287-01,Medroxyprogesterone Acetate Tablet,Tablet,To Be Discontinued,,2026-11-19,2026-11-19,2026-11-19
+R0026,0009-0306-02,Methylprednisolone Acetate Injection,Injection,Current,Other,2021-12-15,2026-12-07,
+R0027,0009-0306-12,Methylprednisolone Acetate Injection,Injection,Current,,2021-12-15,2026-12-07,
+R0028,0009-0331-02,Clindamycin Hydrochloride Capsule,Capsule,To Be Discontinued,,2026-02-25,2026-02-25,2026-02-25
+R0029,0009-0395-14,Clindamycin Hydrochloride Capsule,Capsule,To Be Discontinued,,2026-02-25,2026-02-25,2026-02-25
+R0030,0009-0775-26,Clindamycin Phosphate Injection,Injection,To Be Discontinued,,2026-06-01,2026-06-01,2026-06-01
+R0031,0009-0775-26,Clindamycin Phosphate Injection,Injection,Current,Other,2023-03-21,2026-12-07,
+R0032,0009-0870-26,Clindamycin Phosphate Injection,Injection,To Be Discontinued,,2026-06-01,2026-06-01,2026-06-01
+R0033,0009-0870-26,Clindamycin Phosphate Injection,Injection,Current,Other,2023-03-21,2026-12-07,
+R0034,0009-0902-18,Clindamycin Phosphate Injection,Injection,To Be Discontinued,,2026-06-01,2026-06-01,2026-06-01
+R0035,0009-0902-18,Clindamycin Phosphate Injection,Injection,Current,Other,2023-03-21,2026-12-07,
+R0036,0009-3051-02,Clindamycin Phosphate Injection,Injection,To Be Discontinued,,2026-06-01,2026-06-01,2026-06-01
+R0037,0009-3073-01,Methylprednisolone Acetate Injection,Injection,Current,Other,2021-12-15,2026-12-07,
+R0038,0009-3073-03,Methylprednisolone Acetate Injection,Injection,Current,Demand increase for the drug,2021-12-15,2026-12-07,
+R0039,0009-3073-22,Methylprednisolone Acetate Injection,Injection,Current,,2021-12-15,2026-12-07,
+R0040,0009-3073-23,Methylprednisolone Acetate Injection,Injection,Current,Demand increase for the drug,2021-12-15,2026-12-07,
+R0041,0009-3475-01,Methylprednisolone Acetate Injection,Injection,Current,,2021-12-15,2026-12-07,
+R0042,0009-3475-03,Methylprednisolone Acetate Injection,Injection,Current,Demand increase for the drug,2021-12-15,2026-12-07,
+R0043,0009-4073-04,Clindamycin Phosphate Injection,Injection,To Be Discontinued,,2026-06-01,2026-06-01,2026-06-01
+R0044,0009-5095-06,Clindamycin Phosphate Injection,Injection,To Be Discontinued,,2026-06-01,2026-06-01,2026-06-01
+R0045,0023-6118-03,Podofilox Topical Gel,Topical Gel,To Be Discontinued,,2026-01-28,2026-01-28,2026-01-28
+R0046,0023-6150-04,Progesterone Vaginal Gel,Vaginal Gel,To Be Discontinued,,2026-03-27,2026-03-27,2026-03-27
+R0047,0025-1041-31,Spironolactone Tablet,Tablet,To Be Discontinued,,2026-11-20,2026-11-20,2026-11-20
+R0048,0025-2732-31,"Disopyramide Phosphate Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2026-08-24,2026-08-24,2026-08-24
+R0049,0025-2742-31,"Disopyramide Phosphate Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2026-08-24,2026-08-24,2026-08-24
+R0050,0037-0678-96,Cromolyn Sodium Concentrate,Concentrate,Current,,2023-11-03,2026-12-04,
+R0051,0053-6871-00,Desmopressin Acetate Spray,Spray,Current,Requirements related to complying with good manufacturing practices,2021-03-12,2026-05-01,
+R0052,0054-0370-25,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-12-14,
+R0053,0054-0371-25,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-12-14,
+R0054,0054-0372-25,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-12-14,
+R0055,0054-0373-25,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-12-14,
+R0056,0054-0374-25,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-12-14,
+R0057,0054-0375-25,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-12-14,
+R0058,0054-0652-25,Vigabatrin Tablet,Tablet,To Be Discontinued,,2026-10-16,2026-10-16,2026-10-16
+R0059,0054-0660-25,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-05-12,
+R0060,0054-3294-46,Furosemide Oral Solution,Oral Solution,Current,,2026-03-31,2026-12-14,
+R0061,0054-3294-50,Furosemide Oral Solution,Oral Solution,Current,,2026-03-31,2026-12-14,
+R0062,0054-3298-63,Furosemide Oral Solution,Oral Solution,Current,,2026-03-31,2026-12-14,
+R0063,0068-0597-01,Rifampin Injection,Injection,Current,Discontinuation of the manufacture of the drug,2021-02-17,2026-11-06,
+R0064,0068-0597-01,Rifampin Injection,Injection,To Be Discontinued,,2026-04-20,2026-04-20,2026-04-20
+R0065,0068-0660-50,Rifampin Injection,Injection,Current,,2021-02-17,2026-11-06,
+R0066,0069-0187-21,Palbociclib Capsule,Capsule,To Be Discontinued,,2026-04-22,2026-04-22,2026-04-22
+R0067,0069-0188-21,Palbociclib Capsule,Capsule,To Be Discontinued,,2026-04-22,2026-04-22,2026-04-22
+R0068,0069-0189-21,Palbociclib Capsule,Capsule,To Be Discontinued,,2026-12-01,2026-12-01,2026-12-01
+R0069,0069-0197-30,Dacomitinib Tablet,Tablet,To Be Discontinued,,2026-06-08,2026-06-08,2026-06-08
+R0070,0069-0227-03,Lorlatinib Tablet,Tablet,To Be Discontinued,,2026-06-15,2026-06-15,2026-06-15
+R0071,0069-1198-30,Dacomitinib Tablet,Tablet,To Be Discontinued,,2026-06-08,2026-06-08,2026-06-08
+R0072,0069-2299-30,Dacomitinib Tablet,Tablet,To Be Discontinued,,2026-06-08,2026-06-08,2026-06-08
+R0073,0069-3070-30,Azithromycin Tablet,Tablet,To Be Discontinued,,2026-04-09,2026-04-09,2026-04-09
+R0074,0069-3150-83,Azithromycin Injection,Injection,To Be Discontinued,,2026-01-20,2026-01-20,2026-01-20
+R0075,0069-4061-01,Azithromycin Tablet,Tablet,To Be Discontinued,,2026-04-09,2026-04-09,2026-04-09
+R0076,0069-4310-71,Prazosin Hydrochloride Capsule,Capsule,To Be Discontinued,,2023-04-28,2023-04-28,2023-04-28
+R0077,0069-4370-71,Prazosin Hydrochloride Capsule,Capsule,To Be Discontinued,,2023-04-28,2023-04-28,2023-04-28
+R0078,0069-4380-71,Prazosin Hydrochloride Capsule,Capsule,To Be Discontinued,,2023-04-28,2023-04-28,2023-04-28
+R0079,0071-0737-20,Gemfibrozil Tablet,Tablet,To Be Discontinued,,2026-02-10,2026-02-10,2026-02-10
+R0080,0074-0522-60,Lopinavir and Ritonavir Tablet,Tablet,To Be Discontinued,,2026-07-24,2026-07-24,2026-07-24
+R0081,0074-2340-30,Ritonavir Tablet,Tablet,To Be Discontinued,,2026-07-24,2026-07-24,2026-07-24
+R0082,0074-3008-60,Lopinavir and Ritonavir Tablet,Tablet,To Be Discontinued,,2026-07-24,2026-07-24,2026-07-24
+R0083,0074-3399-30,Ritonavir Oral Powder,Oral Powder,To Be Discontinued,,2026-07-24,2026-07-24,2026-07-24
+R0084,0074-3956-46,Lopinavir and Ritonavir Oral Solution,Oral Solution,To Be Discontinued,,2026-07-24,2026-07-24,2026-07-24
+R0085,0074-4014-12,Lopinavir and Ritonavir Tablet,Tablet,To Be Discontinued,,2026-07-24,2026-07-24,2026-07-24
+R0086,0074-6799-22,Lopinavir and Ritonavir Tablet,Tablet,To Be Discontinued,,2026-07-24,2026-07-24,2026-07-24
+R0087,0074-7098-01,Pilocarpine Hydrochloride Ophthalmic Solution,Ophthalmic Solution,To Be Discontinued,,2026-03-24,2026-03-24,2026-03-24
+R0088,0074-7098-03,Pilocarpine Hydrochloride Ophthalmic Solution,Ophthalmic Solution,To Be Discontinued,,2026-03-24,2026-03-24,2026-03-24
+R0089,0074-7098-04,Pilocarpine Hydrochloride Ophthalmic Solution,Ophthalmic Solution,To Be Discontinued,,2026-03-24,2026-03-24,2026-03-24
+R0090,0074-7098-05,Pilocarpine Hydrochloride Ophthalmic Solution,Ophthalmic Solution,To Be Discontinued,,2026-03-24,2026-03-24,2026-03-24
+R0091,0074-7098-06,Pilocarpine Hydrochloride Ophthalmic Solution,Ophthalmic Solution,To Be Discontinued,,2026-03-24,2026-03-24,2026-03-24
+R0092,0075-0620-40,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0093,0075-0621-60,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0094,0075-0622-80,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0095,0075-0623-00,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0096,0075-0624-30,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0097,0075-0626-03,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0098,0075-2912-01,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0099,0075-2915-01,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0100,0075-8013-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0101,0075-8014-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0102,0075-8016-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0103,0075-8018-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0104,0075-8020-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0105,0075-8022-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0106,0075-8025-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0107,0075-8030-01,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0108,0078-0240-15,Cyclosporine Capsule,Capsule,To Be Discontinued,,2026-12-01,2026-12-01,2026-12-01
+R0109,0078-0241-15,Cyclosporine Capsule,Capsule,To Be Discontinued,,2026-12-01,2026-12-01,2026-12-01
+R0110,0088-2102-24,"Rifapentine Tablet, Film Coated",Tablet,Resolved,,2020-03-25,2026-08-06,
+R0111,0088-2160-30,Leflunomide Tablet,Tablet,To Be Discontinued,,2026-06-08,2026-06-08,2026-06-08
+R0112,0088-2161-30,Leflunomide Tablet,Tablet,To Be Discontinued,,2026-06-08,2026-06-08,2026-06-08
+R0113,0088-2162-33,Leflunomide Tablet,Tablet,To Be Discontinued,,2026-06-08,2026-06-08,2026-06-08
+R0114,0093-0264-15,Fluocinonide Ointment,Ointment,To Be Discontinued,,2026-10-02,2026-10-02,2026-10-02
+R0115,0093-0264-30,Fluocinonide Ointment,Ointment,To Be Discontinued,,2026-10-02,2026-10-02,2026-10-02
+R0116,0093-0264-92,Fluocinonide Ointment,Ointment,To Be Discontinued,,2026-10-02,2026-10-02,2026-10-02
+R0117,0093-0832-01,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0118,0093-0832-05,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0119,0093-1010-42,Mupirocin Ointment,Ointment,To Be Discontinued,,2026-12-10,2026-12-10,2026-12-10
+R0120,0093-2401-01,Hydroxychloroquine Sulfate Tablet,Tablet,To Be Discontinued,,2026-01-05,2026-01-05,2026-01-05
+R0121,0093-3160-06,Cefdinir Capsule,Capsule,To Be Discontinued,,2026-12-09,2026-12-09,2026-12-09
+R0122,0093-3212-01,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0123,0093-3212-05,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0124,0093-3213-01,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0125,0093-3213-05,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0126,0093-4136-64,Cefdinir Oral Suspension,Oral Suspension,To Be Discontinued,,2026-12-09,2026-12-09,2026-12-09
+R0127,0093-4136-73,Cefdinir Oral Suspension,Oral Suspension,To Be Discontinued,,2026-12-09,2026-12-09,2026-12-09
+R0128,0093-4137-64,Cefdinir Oral Suspension,Oral Suspension,To Be Discontinued,,2026-12-09,2026-12-09,2026-12-09
+R0129,0093-4137-73,Cefdinir Oral Suspension,Oral Suspension,To Be Discontinued,,2026-12-09,2026-12-09,2026-12-09
+R0130,0093-5030-56,Tiagabine Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-04-15,2026-04-15,2026-04-15
+R0131,0093-5031-56,Tiagabine Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-04-15,2026-04-15,2026-04-15
+R0132,0093-7766-24,Everolimus Tablet,Tablet,To Be Discontinued,,2026-03-02,2026-03-02,2026-03-02
+R0133,0093-7767-24,Everolimus Tablet,Tablet,To Be Discontinued,,2026-03-02,2026-03-02,2026-03-02
+R0134,0093-7768-24,Everolimus Tablet,Tablet,To Be Discontinued,,2026-03-02,2026-03-02,2026-03-02
+R0135,0093-7769-24,Everolimus Tablet,Tablet,To Be Discontinued,,2026-03-02,2026-03-02,2026-03-02
+R0136,0093-8072-56,Tiagabine Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-04-15,2026-04-15,2026-04-15
+R0137,0093-8076-56,Tiagabine Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-04-15,2026-04-15,2026-04-15
+R0138,0093-9364-01,Glyburide Tablet,Tablet,To Be Discontinued,,2026-08-10,2026-08-10,2026-08-10
+R0139,0093-9364-10,Glyburide Tablet,Tablet,To Be Discontinued,,2026-08-10,2026-08-10,2026-08-10
+R0140,0093-9433-01,Glyburide Tablet,Tablet,To Be Discontinued,,2026-08-10,2026-08-10,2026-08-10
+R0141,0093-9477-53,Glyburide Tablet,Tablet,To Be Discontinued,,2026-08-10,2026-08-10,2026-08-10
+R0142,0143-9144-02,Liraglutide Injection,Injection,Current,,2023-07-18,2026-12-14,
+R0143,0143-9144-03,Liraglutide Injection,Injection,Current,,2023-07-18,2026-12-14,
+R0144,0143-9250-10,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-14,
+R0145,0143-9251-10,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-14,
+R0146,0143-9252-25,Dopamine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2017-11-06,2026-12-14,
+R0147,0143-9254-25,Dopamine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2017-11-06,2026-10-14,
+R0148,0143-9310-10,Etomidate Injection,Injection,Current,,2022-10-05,2026-12-14,
+R0149,0143-9311-10,Etomidate Injection,Injection,Current,,2022-10-05,2026-12-14,
+R0150,0143-9378-01,Daptomycin Injection,Injection,To Be Discontinued,,2026-06-30,2026-06-30,2026-06-30
+R0151,0143-9391-10,Remifentanil Hydrochloride Injection,Injection,Current,Demand increase for the drug,2022-06-28,2026-12-14,
+R0152,0143-9392-10,Remifentanil Hydrochloride Injection,Injection,Current,Demand increase for the drug,2022-06-28,2026-12-14,
+R0153,0143-9393-10,Remifentanil Hydrochloride Injection,Injection,Current,Demand increase for the drug,2022-06-28,2026-12-14,
+R0154,0143-9506-10,Etomidate Injection,Injection,Current,,2022-10-05,2026-12-14,
+R0155,0143-9507-10,Etomidate Injection,Injection,Current,,2022-10-05,2026-12-14,
+R0156,0143-9519-10,Methotrexate Sodium Injection,Injection,Current,Demand increase for the drug,2023-03-13,2026-10-14,
+R0157,0143-9530-01,Ifosfamide Injection,Injection,Current,Demand increase for the drug,2026-06-12,2026-12-14,
+R0158,0143-9531-01,Ifosfamide Injection,Injection,Current,Demand increase for the drug,2026-06-12,2026-12-14,
+R0159,0143-9532-25,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-14,
+R0160,0143-9575-10,Lidocaine Hydrochloride Injection,Injection,Current,,2018-06-13,2026-12-14,
+R0161,0143-9577-10,Lidocaine Hydrochloride Injection,Injection,Current,,2018-06-13,2026-12-14,
+R0162,0143-9594-25,Lidocaine Hydrochloride Injection,Injection,Current,,2018-06-13,2026-12-14,
+R0163,0143-9595-25,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-06-13,2026-10-14,
+R0164,0143-9606-01,Azacitidine Injection,Injection,Current,Demand increase for the drug,2020-12-18,2026-10-14,
+R0165,0143-9785-10,Valproate Sodium Injection,Injection,Current,,2020-12-30,2026-12-14,
+R0166,0143-9830-01,Methotrexate Sodium Injection,Injection,Current,Demand increase for the drug,2023-03-13,2026-10-14,
+R0167,0143-9872-10,Propranolol Hydrochloride Injection,Injection,Current,Shortage of an active ingredient,2023-10-31,2026-12-14,
+R0168,0143-9930-10,"Cefotaxime Sodium Powder, for Solution","Powder, For Solution",Current,Demand increase for the drug,2015-02-17,2026-12-14,
+R0169,0143-9931-25,"Cefotaxime Sodium Powder, for Solution","Powder, For Solution",Current,Demand increase for the drug,2015-02-17,2026-12-14,
+R0170,0143-9933-25,"Cefotaxime Sodium Powder, for Solution","Powder, For Solution",Current,Demand increase for the drug,2015-02-17,2026-12-14,
+R0171,0143-9935-01,"Cefotaxime Sodium Powder, for Solution","Powder, For Solution",Current,Demand increase for the drug,2015-02-17,2026-12-14,
+R0172,0169-2800-15,Liraglutide Injection,Injection,Current,Discontinuation of the manufacture of the drug,2023-07-18,2026-09-22,
+R0173,0169-2800-15,Liraglutide Injection,Injection,To Be Discontinued,,2026-08-25,2026-08-25,2026-08-25
+R0174,0169-4060-12,Liraglutide Injection,Injection,Current,Delay in shipping of the drug,2023-07-18,2026-09-22,
+R0175,0169-4060-13,Liraglutide Injection,Injection,Current,Delay in shipping of the drug,2023-07-18,2026-09-22,
+R0176,0169-4303-30,Semaglutide Tablet,Tablet,To Be Discontinued,,2026-06-04,2026-06-04,2026-06-04
+R0177,0169-4307-30,Semaglutide Tablet,Tablet,To Be Discontinued,,2026-06-04,2026-06-04,2026-06-04
+R0178,0169-4314-30,Semaglutide Tablet,Tablet,To Be Discontinued,,2026-06-04,2026-06-04,2026-06-04
+R0179,0173-0715-22,"Fluticasone Propionate and Salmeterol Xinafoate Aerosol, Metered",,To Be Discontinued,,2026-07-27,2026-07-27,2026-07-27
+R0180,0173-0716-22,"Fluticasone Propionate and Salmeterol Xinafoate Aerosol, Metered",,To Be Discontinued,,2026-07-27,2026-07-27,2026-07-27
+R0181,0173-0717-22,"Fluticasone Propionate and Salmeterol Xinafoate Aerosol, Metered",,To Be Discontinued,,2026-07-27,2026-07-27,2026-07-27
+R0182,0185-0842-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Other,2022-10-12,2026-12-11,
+R0183,0185-0853-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Other,2022-10-12,2026-12-11,
+R0184,0185-2098-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Other,2022-10-12,2026-12-11,
+R0185,0185-2099-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Other,2022-10-12,2026-12-11,
+R0186,0228-2550-06,"Diclofenac Sodium Tablet, Delayed Release",Tablet,To Be Discontinued,,2026-08-13,2026-08-13,2026-08-13
+R0187,0228-2550-11,"Diclofenac Sodium Tablet, Delayed Release",Tablet,To Be Discontinued,,2026-08-13,2026-08-13,2026-08-13
+R0188,0228-2550-96,"Diclofenac Sodium Tablet, Delayed Release",Tablet,To Be Discontinued,,2026-08-13,2026-08-13,2026-08-13
+R0189,0228-2551-06,"Diclofenac Sodium Tablet, Delayed Release",Tablet,To Be Discontinued,,2026-08-13,2026-08-13,2026-08-13
+R0190,0228-2551-11,"Diclofenac Sodium Tablet, Delayed Release",Tablet,To Be Discontinued,,2026-08-13,2026-08-13,2026-08-13
+R0191,0228-2551-96,"Diclofenac Sodium Tablet, Delayed Release",Tablet,To Be Discontinued,,2026-08-13,2026-08-13,2026-08-13
+R0192,0228-2778-11,"Propranolol Hydrochloride Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2026-11-13,2026-11-13,2026-11-13
+R0193,0228-2779-11,"Propranolol Hydrochloride Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2026-11-13,2026-11-13,2026-11-13
+R0194,0228-2780-11,"Propranolol Hydrochloride Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2026-11-13,2026-11-13,2026-11-13
+R0195,0228-2781-11,"Propranolol Hydrochloride Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2026-11-13,2026-11-13,2026-11-13
+R0196,0264-1510-31,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-11-23,
+R0197,0264-1510-32,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-11-23,
+R0198,0264-1933-10,Amino Acid Injection,Injection,Current,,2020-12-08,2026-11-23,
+R0199,0264-2101-00,Sterile Water Irrigant,Irrigant,Current,,2023-04-28,2026-11-23,
+R0200,0264-2101-10,Sterile Water Irrigant,Irrigant,Current,,2023-04-28,2026-11-23,
+R0201,0264-4500-00,Amino Acid Injection,Injection,Current,,2020-12-08,2026-11-23,
+R0202,0264-4500-05,Amino Acid Injection,Injection,Current,,2020-12-08,2026-11-23,
+R0203,0264-7387-50,Dextrose Monohydrate 70% Injection,Injection,Current,,2024-10-11,2026-11-23,
+R0204,0264-7510-00,Dextrose Monohydrate 5% Injection,Injection,Current,Demand increase for the drug,2022-02-14,2026-11-23,
+R0205,0264-7510-10,Dextrose Monohydrate 5% Injection,Injection,Current,Demand increase for the drug,2022-02-14,2026-11-23,
+R0206,0264-7510-20,Dextrose Monohydrate 5% Injection,Injection,Current,Demand increase for the drug,2022-02-14,2026-11-23,
+R0207,0264-7520-00,Dextrose Monohydrate 10% Injection,Injection,Current,Demand increase for the drug,2022-03-01,2026-11-23,
+R0208,0264-7520-10,Dextrose Monohydrate 10% Injection,Injection,Current,Demand increase for the drug,2022-03-01,2026-11-23,
+R0209,0264-7520-20,Dextrose Monohydrate 10% Injection,Injection,Current,Demand increase for the drug,2022-03-01,2026-11-23,
+R0210,0264-9594-10,Lidocaine Hydrochloride Injection,Injection,Current,,2017-10-25,2026-11-23,
+R0211,0264-9594-20,Lidocaine Hydrochloride Injection,Injection,Current,,2017-10-25,2026-11-23,
+R0212,0264-9598-20,Lidocaine Hydrochloride Injection,Injection,Current,,2017-10-25,2026-11-23,
+R0213,0264-9872-00,Heparin Sodium Injection,Injection,Current,Other,2017-11-14,2026-11-23,
+R0214,0264-9872-10,Heparin Sodium Injection,Injection,Current,Other,2017-11-14,2026-11-23,
+R0215,0338-0004-02,Sterile Water Irrigant,Irrigant,Current,Demand increase for the drug,2023-04-28,2026-12-03,
+R0216,0338-0004-03,Sterile Water Irrigant,Irrigant,Current,,2023-04-28,2026-12-03,
+R0217,0338-0004-04,Sterile Water Irrigant,Irrigant,Current,Demand increase for the drug,2023-04-28,2026-12-03,
+R0218,0338-0017-02,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-03,
+R0219,0338-0017-03,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-03,
+R0220,0338-0017-10,Dextrose Monohydrate 5% Injection,Injection,Current,Other,2022-02-14,2026-12-03,
+R0221,0338-0017-11,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-03,
+R0222,0338-0017-18,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-03,
+R0223,0338-0017-31,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-03,
+R0224,0338-0017-38,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-03,
+R0225,0338-0017-41,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-03,
+R0226,0338-0017-48,Dextrose Monohydrate 5% Injection,Injection,Current,Demand increase for the drug,2022-02-14,2026-12-03,
+R0227,0338-0023-02,Dextrose Monohydrate 10% Injection,Injection,Current,,2022-03-01,2026-12-03,
+R0228,0338-0023-03,Dextrose Monohydrate 10% Injection,Injection,Current,,2022-03-01,2026-12-03,
+R0229,0338-0023-04,Dextrose Monohydrate 10% Injection,Injection,Current,,2022-03-01,2026-12-03,
+R0230,0338-0069-10,Ketorolac Tromethamine Injection,Injection,Current,Demand increase for the drug,2018-06-06,2026-12-03,
+R0231,0338-0070-10,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-03,
+R0232,0338-0072-25,Ketorolac Tromethamine Injection,Injection,Current,,2018-06-06,2026-12-03,
+R0233,0338-0074-30,Dextrose Monohydrate 5% Injection,Injection,Current,Other,2026-07-20,2026-12-03,
+R0234,0338-0078-20,Dextrose Monohydrate 5% Injection,Injection,Current,Other,2022-02-14,2026-12-03,
+R0235,0338-0096-06,Cefazolin in Dextrose Injection,Injection,To Be Discontinued,,2026-10-30,2026-10-30,2026-10-30
+R0236,0338-0409-03,Lidocaine Hydrochloride Injection,Injection,Current,Other,2017-10-25,2026-12-03,
+R0237,0338-0411-02,Lidocaine Hydrochloride Injection,Injection,Current,,2017-10-25,2026-12-03,
+R0238,0338-0431-03,Heparin Sodium Injection,Injection,Current,Demand increase for the drug,2017-11-14,2026-12-03,
+R0239,0338-0433-04,Heparin Sodium Injection,Injection,Current,,2017-11-14,2026-12-03,
+R0240,0338-0499-06,Amino Acid Injection,Injection,Current,Demand increase for the drug,2020-12-08,2026-12-03,
+R0241,0338-0502-03,Amino Acid Injection,Injection,Current,,2020-12-08,2026-12-03,
+R0242,0338-0502-06,Amino Acid Injection,Injection,Current,,2020-12-08,2026-12-03,
+R0243,0338-0551-11,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-03,
+R0244,0338-0551-18,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-03,
+R0245,0338-0644-03,Amino Acid Injection,Injection,Current,Shortage of an inactive ingredient component,2020-12-08,2026-12-03,
+R0246,0338-0644-04,Amino Acid Injection,Injection,Current,,2020-12-08,2026-12-03,
+R0247,0338-0644-06,Amino Acid Injection,Injection,Current,,2020-12-08,2026-12-03,
+R0248,0338-0719-06,Dextrose Monohydrate 70% Injection,Injection,Current,Other,2024-10-11,2026-12-03,
+R0249,0338-1005-02,Dopamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-03,
+R0250,0338-1005-03,Dopamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-03,
+R0251,0338-1007-02,Dopamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-03,
+R0252,0338-1007-03,Dopamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-03,
+R0253,0338-1055-48,Metronidazole Injection,Injection,Current,,2022-01-13,2026-12-03,
+R0254,0338-1073-02,Dobutamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-03,
+R0255,0338-1075-02,Dobutamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-03,
+R0256,0338-1077-02,Dobutamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-03,
+R0257,0338-1130-03,Amino Acid Injection,Injection,Current,,2020-12-08,2026-12-03,
+R0258,0338-1130-04,Amino Acid Injection,Injection,Current,,2020-12-08,2026-12-03,
+R0259,0338-1130-06,Amino Acid Injection,Injection,Current,,2020-12-08,2026-12-03,
+R0260,0338-1301-41,Cefepime Hydrochloride Injection,Injection,To Be Discontinued,,2026-10-30,2026-10-30,2026-10-30
+R0261,0338-1301-48,Cefepime Hydrochloride Injection,Injection,To Be Discontinued,,2026-10-30,2026-10-30,2026-10-30
+R0262,0338-3410-50,Clindamycin Phosphate Injection,Injection,Current,,2023-03-21,2026-12-03,
+R0263,0338-3503-41,Cefazolin in Dextrose Injection,Injection,To Be Discontinued,,2026-10-30,2026-10-30,2026-10-30
+R0264,0338-3508-41,Cefazolin in Dextrose Injection,Injection,To Be Discontinued,,2026-10-30,2026-10-30,2026-10-30
+R0265,0338-3612-50,Clindamycin Phosphate Injection,Injection,Current,Other,2023-03-21,2026-12-03,
+R0266,0338-3814-50,Clindamycin Phosphate Injection,Injection,Current,Other,2023-03-21,2026-12-03,
+R0267,0338-3991-01,Ifosfamide Injection,Injection,Current,,2026-06-12,2026-12-03,
+R0268,0338-3993-01,Ifosfamide Injection,Injection,Current,,2026-06-12,2026-12-03,
+R0269,0338-5002-41,Ceftriaxone Sodium Injection,Injection,To Be Discontinued,,2026-10-30,2026-10-30,2026-10-30
+R0270,0338-5003-41,Ceftriaxone Sodium Injection,Injection,To Be Discontinued,,2026-10-30,2026-10-30,2026-10-30
+R0271,0338-9545-50,Clindamycin Phosphate Injection,Injection,Current,,2023-03-21,2026-12-03,
+R0272,0338-9549-50,Clindamycin Phosphate Injection,Injection,Current,Other,2023-03-21,2026-12-03,
+R0273,0338-9553-50,Clindamycin Phosphate Injection,Injection,Current,,2023-03-21,2026-12-03,
+R0274,0338-9555-24,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-03,
+R0275,0338-9557-12,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-03,
+R0276,0338-9664-40,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-03,
+R0277,0338-9666-35,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-03,
+R0278,0378-0167-02,Doxycycline Hyclate Tablet,Tablet,To Be Discontinued,,2026-01-12,2026-01-12,2026-01-12
+R0279,0378-0167-13,Doxycycline Hyclate Tablet,Tablet,To Be Discontinued,,2026-01-12,2026-01-12,2026-01-12
+R0280,0378-1134-01,Ketorolac Tromethamine Tablet,Tablet,To Be Discontinued,,2026-04-20,2026-04-20,2026-04-20
+R0281,0378-1375-78,"Mesalamine Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2026-08-25,2026-08-25,2026-08-25
+R0282,0378-4415-01,Flurazepam Hydrochloride Capsule,Capsule,Current,Regulatory delay,2022-08-03,2026-09-01,
+R0283,0378-4430-01,Flurazepam Hydrochloride Capsule,Capsule,Current,Regulatory delay,2022-08-03,2026-09-01,
+R0284,0378-4615-01,"Doxylamine Succinate and Pyridoxine Hydrochloride Tablet, Delayed Release",Tablet,To Be Discontinued,,2026-01-12,2026-01-12,2026-01-12
+R0285,0378-6001-91,"Metformin Hydrochloride Tablet, Extended Release",Tablet,To Be Discontinued,,2026-10-22,2026-10-22,2026-10-22
+R0286,0378-6002-91,"Metformin Hydrochloride Tablet, Extended Release",Tablet,To Be Discontinued,,2026-10-22,2026-10-22,2026-10-22
+R0287,0378-6854-77,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-04,
+R0288,0378-6855-77,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-04,
+R0289,0378-6856-77,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-04,
+R0290,0378-6857-77,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-04,
+R0291,0378-6858-77,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-04,
+R0292,0378-6859-77,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-04,
+R0293,0378-6860-77,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-04,
+R0294,0378-9070-93,"Rivastigmine Film, Extended Release","Film, Extended Release",To Be Discontinued,,2026-09-18,2026-09-18,2026-09-18
+R0295,0378-9651-32,Travoprost Ophthalmic Solution,Ophthalmic Solution,To Be Discontinued,,2026-07-07,2026-07-07,2026-07-07
+R0296,0378-9651-50,Travoprost Ophthalmic Solution,Ophthalmic Solution,To Be Discontinued,,2026-07-07,2026-07-07,2026-07-07
+R0297,0406-5111-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-16,
+R0298,0406-5112-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-16,
+R0299,0406-5113-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-16,
+R0300,0406-5114-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-16,
+R0301,0406-5115-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-16,
+R0302,0406-5116-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-16,
+R0303,0406-5117-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-16,
+R0304,0406-8884-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Demand increase for the drug,2022-10-12,2026-12-16,
+R0305,0406-8885-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-16,
+R0306,0406-8891-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Demand increase for the drug,2022-10-12,2026-12-16,
+R0307,0406-8892-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-16,
+R0308,0406-8893-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-16,
+R0309,0406-8894-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-16,
+R0310,0409-0001-25,Midazolam Hydrochloride Injection,Injection,Current,Demand increase for the drug,2020-04-02,2026-12-07,
+R0311,0409-0024-10,Sterile Water Injection,Injection,Current,,2021-11-23,2026-12-07,
+R0312,0409-0025-10,Dobutamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-07,
+R0313,0409-0042-12,Dopamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-07,
+R0314,0409-0151-10,Dobutamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-07,
+R0315,0409-0152-24,Metronidazole Injection,Injection,Current,Other,2022-01-13,2026-11-16,
+R0316,0409-0155-02,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0317,0409-0525-25,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0318,0409-0801-01,Pentostatin Injection,Injection,Current,Other,2026-08-27,2026-12-07,
+R0319,0409-1005-20,Heparin Sodium Injection,Injection,Current,,2017-11-14,2026-12-07,
+R0320,0409-1098-02,Cisatracurium Besylate Injection,Injection,To Be Discontinued,,2026-09-11,2026-09-11,2026-09-11
+R0321,0409-1100-10,Dobutamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-07,
+R0322,0409-1103-01,Cisatracurium Besylate Injection,Injection,To Be Discontinued,,2026-05-06,2026-05-06,2026-05-06
+R0323,0409-1105-02,Atracurium Besylate Injection,Injection,To Be Discontinued,,2026-12-11,2026-12-11,2026-12-11
+R0324,0409-1109-01,Atracurium Besylate Injection,Injection,To Be Discontinued,,2026-12-11,2026-12-11,2026-12-11
+R0325,0409-1112-01,Busulfan Injection,Injection,To Be Discontinued,,2026-12-09,2026-12-09,2026-12-09
+R0326,0409-1159-01,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0327,0409-1159-02,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0328,0409-1160-01,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0329,0409-1160-01,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0330,0409-1162-01,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0331,0409-1162-02,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0332,0409-1163-01,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0333,0409-1165-01,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0334,0409-1165-01,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0335,0409-1165-02,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0336,0409-1174-10,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0337,0409-1176-30,Meperidine Hydrochloride Injection,Injection,Current,,2025-05-30,2026-12-07,
+R0338,0409-1178-30,Meperidine Hydrochloride Injection,Injection,Current,,2025-05-30,2026-12-07,
+R0339,0409-1181-30,Meperidine Hydrochloride Injection,Injection,Current,,2025-05-30,2026-12-07,
+R0340,0409-1208-01,Cisatracurium Besylate Injection,Injection,To Be Discontinued,,2026-05-06,2026-05-06,2026-05-06
+R0341,0409-1209-01,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2012-02-22,2026-12-07,
+R0342,0409-1283-31,Hydromorphone Hydrochloride Injection,Injection,Current,Other,2017-10-31,2026-12-07,
+R0343,0409-1283-37,Hydromorphone Hydrochloride Injection,Injection,Current,Other,2017-10-31,2026-12-07,
+R0344,0409-1304-31,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-10-31,2026-12-07,
+R0345,0409-1312-30,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-10-31,2026-12-07,
+R0346,0409-1312-36,Hydromorphone Hydrochloride Injection,Injection,Current,Other,2017-10-31,2026-12-07,
+R0347,0409-1323-05,Lidocaine Hydrochloride Injection,Injection,Current,Other,2012-02-22,2026-12-07,
+R0348,0409-1403-10,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-07,
+R0349,0409-1434-01,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0350,0409-1454-20,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0351,0409-1530-01,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0352,0409-1541-10,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-07,
+R0353,0409-1596-10,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0354,0409-1630-10,Atropine Sulfate Injection,Injection,Current,Other,2012-01-01,2026-12-07,
+R0355,0409-1638-02,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0356,0409-1660-20,Dexmedetomidine Hydrochloride Injection,Injection,Current,Other,2020-04-10,2026-12-07,
+R0357,0409-1660-50,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0358,0409-1746-10,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-07,
+R0359,0409-1746-30,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-07,
+R0360,0409-1749-10,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-07,
+R0361,0409-1749-29,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-07,
+R0362,0409-1752-50,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,Other,2018-02-20,2026-12-07,
+R0363,0409-1755-50,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-07,
+R0364,0409-1761-10,Bupivacaine Hydrochloride Injection,Injection,Current,Other,2018-02-20,2026-12-07,
+R0365,0409-1761-62,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0366,0409-1805-01,Hydromorphone Hydrochloride Injection,Injection,Current,Other,2017-11-01,2026-12-07,
+R0367,0409-1858-12,Dopamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-07,
+R0368,0409-1890-01,Morphine Sulfate Injection,Injection,Current,,2017-10-31,2026-12-07,
+R0369,0409-1890-23,Morphine Sulfate Injection,Injection,Current,Other,2017-10-31,2026-12-07,
+R0370,0409-1891-01,Morphine Sulfate Injection,Injection,Current,,2017-10-31,2026-12-07,
+R0371,0409-1893-01,Morphine Sulfate Injection,Injection,Current,Discontinuation of the manufacture of the drug,2017-10-31,2026-12-07,
+R0372,0409-1896-20,Morphine Sulfate Injection,Injection,Current,Other,2017-10-31,2026-12-07,
+R0373,0409-1985-30,Lorazepam Injection,Injection,Current,Demand increase for the drug,2018-05-03,2026-12-07,
+R0374,0409-2022-01,Morphine Sulfate Injection,Injection,Current,Other,2017-10-31,2026-12-07,
+R0375,0409-2066-05,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R0376,0409-2222-12,Heparin Sodium Injection,Injection,Current,,2017-11-14,2026-12-07,
+R0377,0409-2253-01,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0378,0409-2253-25,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0379,0409-2305-05,Midazolam Hydrochloride Injection,Injection,Current,Demand increase for the drug,2020-04-02,2026-12-07,
+R0380,0409-2305-17,Midazolam Hydrochloride Injection,Injection,Current,Demand increase for the drug,2020-04-02,2026-12-07,
+R0381,0409-2305-50,Midazolam Hydrochloride Injection,Injection,Current,Other,2020-04-02,2026-12-07,
+R0382,0409-2308-01,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-07,
+R0383,0409-2308-02,Midazolam Hydrochloride Injection,Injection,Current,Demand increase for the drug,2020-04-02,2026-12-07,
+R0384,0409-2308-49,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-07,
+R0385,0409-2308-50,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-07,
+R0386,0409-2344-01,Dobutamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-07,
+R0387,0409-2344-02,Dobutamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-07,
+R0388,0409-2344-88,Dobutamine Hydrochloride Injection,Injection,Current,Other,2017-11-06,2026-12-07,
+R0389,0409-2510-01,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0390,0409-2587-05,Midazolam Hydrochloride Injection,Injection,Current,Demand increase for the drug,2020-04-02,2026-12-07,
+R0391,0409-2596-03,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-07,
+R0392,0409-2596-05,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-07,
+R0393,0409-2634-01,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-10-31,2026-12-07,
+R0394,0409-2634-05,Hydromorphone Hydrochloride Injection,Injection,Current,Other,2017-10-31,2026-12-07,
+R0395,0409-2634-50,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-10-31,2026-12-07,
+R0396,0409-2815-01,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0397,0409-3177-01,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,,2012-02-22,2026-12-07,
+R0398,0409-3178-01,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2012-02-22,2026-12-07,
+R0399,0409-3178-02,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2012-02-22,2026-12-07,
+R0400,0409-3178-03,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2012-02-22,2026-12-07,
+R0401,0409-3181-01,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2012-02-22,2026-12-07,
+R0402,0409-3182-01,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2012-02-22,2026-12-07,
+R0403,0409-3182-02,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2012-02-22,2026-12-07,
+R0404,0409-3182-03,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2012-02-22,2026-12-07,
+R0405,0409-3183-01,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2012-02-22,2026-12-07,
+R0406,0409-3189-10,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-07,
+R0407,0409-3299-05,Sodium Acetate Injection,Injection,Current,,2016-02-03,2026-12-07,
+R0408,0409-3299-06,Sodium Acetate Injection,Injection,Current,,2016-02-03,2026-12-07,
+R0409,0409-3299-25,Sodium Acetate Injection,Injection,Current,,2016-02-03,2026-12-07,
+R0410,0409-3299-26,Sodium Acetate Injection,Injection,Current,,2016-02-03,2026-12-07,
+R0411,0409-3301-10,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0412,0409-3365-10,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-10-31,2026-12-07,
+R0413,0409-3382-21,Sufentanil Citrate Injection,Injection,Current,Other,2022-05-03,2026-12-07,
+R0414,0409-3578-01,Tobramycin Sulfate Injection,Injection,To Be Discontinued,,2026-07-17,2026-07-17,2026-07-17
+R0415,0409-3613-01,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0416,0409-3793-01,Ketorolac Tromethamine Injection,Injection,Current,Other,2018-03-26,2026-12-07,
+R0417,0409-3795-01,Ketorolac Tromethamine Injection,Injection,Current,Other,2018-03-26,2026-12-07,
+R0418,0409-3796-01,Ketorolac Tromethamine Injection,Injection,Current,Other,2018-03-26,2026-12-07,
+R0419,0409-3812-01,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,Other,2018-02-20,2026-12-07,
+R0420,0409-3814-12,Morphine Sulfate Injection,Injection,Current,,2017-10-31,2026-12-07,
+R0421,0409-3815-12,Morphine Sulfate Injection,Injection,Current,Other,2017-10-31,2026-12-07,
+R0422,0409-3977-03,Sterile Water Injection,Injection,Current,,2021-12-03,2026-12-07,
+R0423,0409-4208-10,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-07,
+R0424,0409-4264-01,Hydromorphone Hydrochloride Injection,Injection,Current,Other,2017-11-01,2026-12-07,
+R0425,0409-4275-01,Lidocaine Hydrochloride Injection,Injection,Current,Other,2012-02-22,2026-12-07,
+R0426,0409-4276-01,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R0427,0409-4276-02,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R0428,0409-4277-01,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R0429,0409-4277-02,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R0430,0409-4278-01,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R0431,0409-4279-02,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R0432,0409-4282-01,Lidocaine Hydrochloride Injection,Injection,Current,Other,2012-02-22,2026-12-07,
+R0433,0409-4282-02,Lidocaine Hydrochloride Injection,Injection,Current,Other,2012-02-22,2026-12-07,
+R0434,0409-4283-01,Lidocaine Hydrochloride Injection,Injection,Current,Other,2012-02-22,2026-12-07,
+R0435,0409-4350-03,Diltiazem Hydrochloride Injection,Injection,To Be Discontinued,,2026-01-05,2026-01-05,2026-01-05
+R0436,0409-4596-20,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0437,0409-4713-02,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R0438,0409-4713-32,Lidocaine Hydrochloride Injection,Injection,Current,Other,2012-02-22,2026-12-07,
+R0439,0409-4776-01,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R0440,0409-4887-10,Sterile Water Injection,Injection,Current,,2021-11-23,2026-12-07,
+R0441,0409-4887-20,Sterile Water Injection,Injection,Current,,2021-11-23,2026-12-07,
+R0442,0409-4887-50,Sterile Water Injection,Injection,Current,,2021-11-23,2026-12-07,
+R0443,0409-4887-99,Sterile Water Injection,Injection,Current,,2021-11-23,2026-12-07,
+R0444,0409-5010-01,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0445,0409-5160-10,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-07,
+R0446,0409-5555-01,Sodium Bicarbonate Injection,Injection,Current,Other,2017-03-01,2026-12-07,
+R0447,0409-5555-02,Sodium Bicarbonate Injection,Injection,Current,Demand increase for the drug,2017-03-01,2026-12-07,
+R0448,0409-5738-10,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-07,
+R0449,0409-5820-01,Dopamine Hydrochloride Injection,Injection,Current,Other,2017-11-06,2026-12-07,
+R0450,0409-6102-02,Furosemide Injection,Injection,Current,,2020-04-07,2026-12-07,
+R0451,0409-6102-04,Furosemide Injection,Injection,Current,Other,2020-04-07,2026-12-07,
+R0452,0409-6102-10,Furosemide Injection,Injection,Current,,2020-04-07,2026-12-07,
+R0453,0409-6102-25,Furosemide Injection,Injection,Current,Other,2020-04-07,2026-12-07,
+R0454,0409-6102-26,Furosemide Injection,Injection,Current,Other,2020-04-07,2026-12-07,
+R0455,0409-6102-27,Furosemide Injection,Injection,Current,Other,2020-04-07,2026-12-07,
+R0456,0409-6581-01,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-07,
+R0457,0409-6625-14,Sodium Bicarbonate Injection,Injection,Current,,2017-03-01,2026-12-07,
+R0458,0409-6625-35,Sodium Bicarbonate Injection,Injection,Current,Other,2017-03-01,2026-12-07,
+R0459,0409-6648-02,Dextrose Monohydrate 50% Injection,Injection,Current,Other,2022-01-13,2026-12-07,
+R0460,0409-6695-01,Etomidate Injection,Injection,Current,,2022-10-05,2026-12-07,
+R0461,0409-6695-02,Etomidate Injection,Injection,Current,,2022-10-05,2026-12-07,
+R0462,0409-7037-10,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-07,
+R0463,0409-7299-25,Sodium Acetate Injection,Injection,Current,,2016-02-03,2026-12-07,
+R0464,0409-7299-73,Sodium Acetate Injection,Injection,Current,,2016-02-03,2026-12-07,
+R0465,0409-7517-16,Dextrose Monohydrate 50% Injection,Injection,Current,Other,2022-01-13,2026-12-07,
+R0466,0409-7535-01,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-07,
+R0467,0409-7809-24,Dopamine Hydrochloride Injection,Injection,Current,Other,2017-11-06,2026-12-07,
+R0468,0409-7838-24,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0469,0409-7853-24,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0470,0409-7875-12,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0471,0409-8126-10,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-07,
+R0472,0409-9042-01,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,Other,2018-02-20,2026-12-07,
+R0473,0409-9042-17,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,Other,2018-02-20,2026-12-07,
+R0474,0409-9043-01,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,Other,2018-02-20,2026-12-07,
+R0475,0409-9045-01,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,Other,2018-02-20,2026-12-07,
+R0476,0409-9045-17,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,Other,2018-02-20,2026-12-07,
+R0477,0409-9046-01,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,Other,2018-02-20,2026-12-07,
+R0478,0409-9094-22,Fentanyl Citrate Injection,Injection,Current,,2012-01-01,2026-12-07,
+R0479,0409-9094-25,Fentanyl Citrate Injection,Injection,Current,Demand increase for the drug,2012-01-01,2026-12-07,
+R0480,0409-9094-28,Fentanyl Citrate Injection,Injection,Current,,2012-01-01,2026-12-07,
+R0481,0409-9094-31,Fentanyl Citrate Injection,Injection,Current,Demand increase for the drug,2012-01-01,2026-12-07,
+R0482,0409-9094-55,Fentanyl Citrate Injection,Injection,Current,,2012-01-01,2026-12-07,
+R0483,0409-9094-61,Fentanyl Citrate Injection,Injection,Current,,2012-01-01,2026-12-07,
+R0484,0409-9104-20,Dopamine Hydrochloride Injection,Injection,Current,Other,2017-11-06,2026-12-07,
+R0485,0409-9137-05,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R0486,0409-9630-05,Atropine Sulfate Injection,Injection,Current,Other,2012-01-01,2026-12-07,
+R0487,0480-3564-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R0488,0480-3565-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R0489,0480-3566-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R0490,0480-3567-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R0491,0480-3568-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R0492,0480-3569-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R0493,0480-3570-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R0494,0480-3667-20,Liraglutide Injection,Injection,Current,,2023-07-18,2026-09-22,
+R0495,0480-3667-22,Liraglutide Injection,Injection,Current,,2023-07-18,2026-09-22,
+R0496,0480-7250-46,Liraglutide Injection,Injection,To Be Discontinued,,2026-05-14,2026-05-14,2026-05-14
+R0497,0487-6105-01,Sterile Water Injection,Injection,Current,Other,2021-11-23,2026-08-04,
+R0498,0487-9901-30,Albuterol Sulfate Solution,Solution,Resolved,,2022-10-25,2026-08-27,
+R0499,0517-1001-25,Atropine Sulfate Injection,Injection,Current,,2012-01-01,2026-12-01,
+R0500,0517-1004-25,Atropine Sulfate Injection,Injection,Current,Requirements related to complying with good manufacturing practices,2012-01-01,2026-12-01,
+R0501,0527-0760-37,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-15,
+R0502,0527-0761-37,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-15,
+R0503,0527-0763-37,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Demand increase for the drug,2022-10-12,2026-12-15,
+R0504,0527-0764-37,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-15,
+R0505,0527-0766-37,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-12-15,
+R0506,0527-1502-37,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-15,
+R0507,0527-1505-37,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-15,
+R0508,0527-4661-37,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-15,
+R0509,0527-4662-37,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-15,
+R0510,0527-4663-37,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-15,
+R0511,0527-4664-37,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-15,
+R0512,0527-4665-37,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-15,
+R0513,0527-4666-37,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-09-20,2026-12-15,
+R0514,0527-4667-37,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Other,2023-07-14,2026-12-15,
+R0515,0555-0775-02,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R0516,0555-0776-02,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R0517,0555-0777-02,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R0518,0555-0971-02,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R0519,0555-0972-02,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R0520,0555-0973-02,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R0521,0555-0974-02,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R0522,0574-0520-74,Activated Charcoal Oral Suspension,Oral Suspension,To Be Discontinued,,2026-05-15,2026-05-15,2026-05-15
+R0523,0574-0520-76,Activated Charcoal Oral Suspension,Oral Suspension,To Be Discontinued,,2026-05-15,2026-05-15,2026-05-15
+R0524,0574-0521-25,Activated Charcoal Oral Suspension,Oral Suspension,To Be Discontinued,,2026-05-15,2026-05-15,2026-05-15
+R0525,0574-0521-74,Activated Charcoal Oral Suspension,Oral Suspension,To Be Discontinued,,2026-05-15,2026-05-15,2026-05-15
+R0526,0574-0521-76,Activated Charcoal Oral Suspension,Oral Suspension,To Be Discontinued,,2026-05-15,2026-05-15,2026-05-15
+R0527,0574-0601-15,Podophyllum Resin Topical Tincture,,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R0528,0574-2410-65,"Methylphenidate Film, Extended Release","Film, Extended Release",Current,,2025-02-28,2026-10-16,
+R0529,0574-2415-65,"Methylphenidate Film, Extended Release","Film, Extended Release",Current,,2025-02-28,2026-10-16,
+R0530,0574-2420-65,"Methylphenidate Film, Extended Release","Film, Extended Release",Current,,2025-02-28,2026-10-16,
+R0531,0574-2430-65,"Methylphenidate Film, Extended Release","Film, Extended Release",Current,,2025-02-28,2026-10-16,
+R0532,0574-4022-35,Bacitracin Ophthalmic Ointment,Ophthalmic Ointment,Current,Discontinuation of the manufacture of the drug,2025-03-03,2026-10-23,
+R0533,0574-7034-12,Aspirin Suppository,Suppository,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R0534,0574-7040-04,Belladonna and Opium Suppository,Suppository,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R0535,0574-7040-12,Belladonna and Opium Suppository,Suppository,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R0536,0574-7045-04,Belladonna and Opium Suppository,Suppository,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R0537,0574-7045-12,Belladonna and Opium Suppository,Suppository,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R0538,0574-7090-12,Hydrocortisone Acetate Suppository,Suppository,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R0539,0574-7093-12,Hydrocortisone Acetate Suppository,Suppository,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R0540,0574-7110-12,Morphine Sulfate Suppository,Suppository,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R0541,0574-7112-12,Morphine Sulfate Suppository,Suppository,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R0542,0574-7114-12,Morphine Sulfate Suppository,Suppository,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R0543,0574-7116-12,Morphine Sulfate Suppository,Suppository,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R0544,0574-7224-06,Hydromorphone Hydrochloride Suppository,Suppository,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R0545,0591-2888-30,Hydroxocobalamin Injection,Injection,Current,Other,2024-11-04,2026-12-01,
+R0546,0591-2888-30,Hydroxocobalamin Injection,Injection,To Be Discontinued,,2026-11-20,2026-11-20,2026-11-20
+R0547,0591-4550-22,"Doxycycline Hyclate Tablet, Delayed Release",Tablet,To Be Discontinued,,2026-07-30,2026-07-30,2026-07-30
+R0548,0591-4575-60,"Doxycycline Hyclate Tablet, Delayed Release",Tablet,To Be Discontinued,,2026-07-30,2026-07-30,2026-07-30
+R0549,0591-5543-01,Allopurinol Tablet,Tablet,To Be Discontinued,,2026-02-19,2026-02-19,2026-02-19
+R0550,0591-5543-10,Allopurinol Tablet,Tablet,To Be Discontinued,,2026-02-19,2026-02-19,2026-02-19
+R0551,0591-5544-01,Allopurinol Tablet,Tablet,To Be Discontinued,,2026-02-19,2026-02-19,2026-02-19
+R0552,0591-5544-05,Allopurinol Tablet,Tablet,To Be Discontinued,,2026-02-19,2026-02-19,2026-02-19
+R0553,0603-3581-21,"Felodipine Tablet, Extended Release",Tablet,To Be Discontinued,,2026-10-07,2026-10-07,2026-10-01
+R0554,0603-3581-28,"Felodipine Tablet, Extended Release",Tablet,To Be Discontinued,,2026-10-07,2026-10-07,2026-10-01
+R0555,0603-3582-21,"Felodipine Tablet, Extended Release",Tablet,To Be Discontinued,,2026-10-07,2026-10-07,2026-10-01
+R0556,0603-3582-28,"Felodipine Tablet, Extended Release",Tablet,To Be Discontinued,,2026-10-07,2026-10-07,2026-10-01
+R0557,0603-3583-21,"Felodipine Tablet, Film Coated, Extended Release",Tablet,To Be Discontinued,,2026-10-07,2026-10-07,2026-10-01
+R0558,0603-3583-28,"Felodipine Tablet, Film Coated, Extended Release",Tablet,To Be Discontinued,,2026-10-07,2026-10-07,2026-10-01
+R0559,0641-0121-25,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-11-03,2026-12-14,
+R0560,0641-0367-25,Dexamethasone Sodium Phosphate Injection,Injection,Current,,2019-02-08,2026-12-14,
+R0561,0641-0928-25,Promethazine Hydrochloride Injection,Injection,Current,,2023-11-21,2026-12-14,
+R0562,0641-0929-25,Promethazine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2023-11-21,2026-12-14,
+R0563,0641-1495-35,Promethazine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2023-11-21,2026-10-14,
+R0564,0641-1496-35,Promethazine Hydrochloride Injection,Injection,Current,,2023-11-21,2026-12-14,
+R0565,0641-6000-10,Lorazepam Injection,Injection,Current,Other,2018-09-05,2026-12-14,
+R0566,0641-6001-25,Lorazepam Injection,Injection,Current,Demand increase for the drug,2018-09-05,2026-12-14,
+R0567,0641-6002-10,Lorazepam Injection,Injection,Current,Other,2018-09-05,2026-12-14,
+R0568,0641-6003-25,Lorazepam Injection,Injection,Current,Demand increase for the drug,2018-09-05,2026-12-14,
+R0569,0641-6007-10,Bumetanide Injection,Injection,Resolved,,2018-01-31,2026-09-30,
+R0570,0641-6008-10,Bumetanide Injection,Injection,Resolved,,2018-01-31,2026-09-30,
+R0571,0641-6019-10,Morphine Sulfate Injection,Injection,Current,,2017-11-03,2026-12-14,
+R0572,0641-6020-10,Morphine Sulfate Injection,Injection,Current,,2017-11-03,2026-12-14,
+R0573,0641-6024-10,Fentanyl Citrate Injection,Injection,Current,Other,2023-12-20,2026-12-14,
+R0574,0641-6025-10,Fentanyl Citrate Injection,Injection,Current,Other,2023-12-20,2026-12-14,
+R0575,0641-6026-05,Fentanyl Citrate Injection,Injection,Current,Other,2023-12-20,2026-12-14,
+R0576,0641-6027-25,Fentanyl Citrate Injection,Injection,Current,,2023-12-20,2026-12-14,
+R0577,0641-6028-25,Fentanyl Citrate Injection,Injection,Current,,2023-12-20,2026-12-14,
+R0578,0641-6029-25,Fentanyl Citrate Injection,Injection,Current,,2023-12-20,2026-12-14,
+R0579,0641-6030-01,Fentanyl Citrate Injection,Injection,Current,,2023-12-20,2026-10-14,
+R0580,0641-6039-01,Morphine Sulfate Injection,Injection,Current,Demand increase for the drug,2017-11-03,2026-10-14,
+R0581,0641-6040-01,Morphine Sulfate Injection,Injection,Current,,2017-11-03,2026-12-14,
+R0582,0641-6041-25,Ketorolac Tromethamine Injection,Injection,Current,Other,2018-06-06,2026-12-14,
+R0583,0641-6042-25,Ketorolac Tromethamine Injection,Injection,Current,Other,2018-06-06,2026-12-14,
+R0584,0641-6043-25,Ketorolac Tromethamine Injection,Injection,Current,Other,2018-06-06,2026-12-14,
+R0585,0641-6044-25,Lorazepam Injection,Injection,Current,Demand increase for the drug,2018-09-05,2026-12-14,
+R0586,0641-6045-25,Lorazepam Injection,Injection,Current,Demand increase for the drug,2018-09-05,2026-12-14,
+R0587,0641-6046-10,Lorazepam Injection,Injection,Current,Other,2018-09-05,2026-12-14,
+R0588,0641-6047-10,Lorazepam Injection,Injection,Current,Other,2018-05-03,2026-12-14,
+R0589,0641-6052-25,Meperidine Hydrochloride Injection,Injection,Current,,2025-05-30,2026-12-14,
+R0590,0641-6053-25,Meperidine Hydrochloride Injection,Injection,Current,,2025-05-30,2026-12-14,
+R0591,0641-6054-25,Meperidine Hydrochloride Injection,Injection,Current,,2025-05-30,2026-12-14,
+R0592,0641-6056-10,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-14,
+R0593,0641-6057-25,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-14,
+R0594,0641-6059-01,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-14,
+R0595,0641-6060-10,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-14,
+R0596,0641-6061-25,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-14,
+R0597,0641-6082-25,Promethazine Hydrochloride Injection,Injection,Current,,2023-11-21,2026-12-14,
+R0598,0641-6083-25,Promethazine Hydrochloride Injection,Injection,Current,,2023-11-21,2026-12-14,
+R0599,0641-6084-25,Promethazine Hydrochloride Injection,Injection,Current,Other,2023-11-21,2026-12-14,
+R0600,0641-6085-25,Promethazine Hydrochloride Injection,Injection,Current,Other,2023-11-21,2026-12-14,
+R0601,0641-6125-25,Morphine Sulfate Injection,Injection,Current,,2017-11-03,2026-12-14,
+R0602,0641-6126-25,Morphine Sulfate Injection,Injection,Current,,2017-11-03,2026-12-14,
+R0603,0641-6127-25,Morphine Sulfate Injection,Injection,Current,,2017-11-03,2026-12-14,
+R0604,0641-6145-25,Dexamethasone Sodium Phosphate Injection,Injection,Current,,2019-02-08,2026-12-14,
+R0605,0641-6146-25,Dexamethasone Sodium Phosphate Injection,Injection,Current,,2019-02-08,2026-12-14,
+R0606,0641-6147-10,Sterile Water Injection,Injection,Current,Demand increase for the drug,2021-11-23,2026-10-14,
+R0607,0641-6247-25,Fentanyl Citrate Injection,Injection,Current,,2023-12-20,2026-12-14,
+R0608,0641-6251-10,Atropine Sulfate Injection,Injection,Current,,2023-12-20,2026-12-14,
+R0609,0641-6254-01,Hydromorphone Hydrochloride Injection,Injection,Current,Demand increase for the drug,2017-11-01,2026-10-14,
+R0610,0641-6261-01,Sodium Acetate Injection,Injection,Current,,2016-02-03,2026-12-14,
+R0611,0641-6262-01,Sodium Acetate Injection,Injection,Current,,2016-02-03,2026-12-14,
+R0612,0703-0018-01,Hydromorphone Hydrochloride Injection,Injection,Current,Other,2017-11-01,2026-12-01,
+R0613,0703-0110-03,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-11-01,2026-12-01,
+R0614,0703-0113-03,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-11-01,2026-12-01,
+R0615,0703-3671-01,Methotrexate Sodium Injection,Injection,Current,,2023-03-13,2026-12-01,
+R0616,0703-3675-01,Methotrexate Sodium Injection,Injection,Current,Other,2023-03-13,2026-12-01,
+R0617,0703-3678-01,Methotrexate Sodium Injection,Injection,Current,,2023-03-13,2026-12-01,
+R0618,0703-4239-01,Carboplatin Injection,Injection,Current,Other,2023-04-28,2026-12-01,
+R0619,0703-4244-01,Carboplatin Injection,Injection,Current,Other,2023-04-28,2026-12-01,
+R0620,0703-4246-01,Carboplatin Injection,Injection,Current,,2023-04-28,2026-12-01,
+R0621,0703-4248-01,Carboplatin Injection,Injection,Current,Other,2023-04-28,2026-12-01,
+R0622,0703-4636-01,"Streptozocin Powder, For Solution","Powder, For Solution",Current,Other,2022-07-12,2026-12-01,
+R0623,0781-3220-92,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-11,
+R0624,0781-3220-95,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-11,
+R0625,0781-3288-09,Clindamycin Phosphate Injection,Injection,Current,,2023-03-21,2026-12-11,
+R0626,0781-3289-09,Clindamycin Phosphate Injection,Injection,Current,,2023-03-21,2026-12-11,
+R0627,0781-3290-09,Clindamycin Phosphate Injection,Injection,Current,,2023-03-21,2026-11-24,
+R0628,0781-3421-94,Caspofungin Acetate Injection,Injection,To Be Discontinued,,2026-06-30,2026-06-30,2026-06-30
+R0629,0781-3423-94,Caspofungin Acetate Injection,Injection,To Be Discontinued,,2026-06-30,2026-06-30,2026-06-30
+R0630,0781-3493-95,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-10-05,
+R0631,0781-3494-95,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-10-05,
+R0632,0781-3495-95,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-10-05,
+R0633,0781-6172-86,Desflurane Liquid for Inhalation,,To Be Discontinued,,2026-07-02,2026-07-02,2026-07-02
+R0634,0781-8017-01,"Fluvastatin Sodium Tablet, Extended Release",Tablet,To Be Discontinued,,2026-01-27,2026-01-27,2026-01-27
+R0635,0781-8017-31,"Fluvastatin Sodium Tablet, Extended Release",Tablet,To Be Discontinued,,2026-01-27,2026-01-27,2026-01-27
+R0636,0832-0273-11,Morphine Sulfate Tablet,Tablet,To Be Discontinued,,2025-12-22,2025-12-22,2025-12-22
+R0637,0832-0274-11,Morphine Sulfate Tablet,Tablet,To Be Discontinued,,2025-12-22,2025-12-22,2025-12-22
+R0638,0832-1211-00,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0639,0832-1211-01,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0640,0832-1211-10,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0641,0832-1212-00,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0642,0832-1212-01,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0643,0832-1212-10,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0644,0832-1213-00,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0645,0832-1213-01,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0646,0832-1213-10,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0647,0832-1214-00,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0648,0832-1214-01,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0649,0832-1214-10,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0650,0832-1215-00,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0651,0832-1215-01,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0652,0832-1215-10,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0653,0832-1216-00,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0654,0832-1216-01,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0655,0832-1216-10,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0656,0832-1217-00,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0657,0832-1217-01,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0658,0832-1217-10,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0659,0832-1218-00,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0660,0832-1218-01,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0661,0832-1219-00,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0662,0832-1219-01,Warfarin Sodium Tablet,Tablet,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R0663,0941-0409-07,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0664,0941-0411-06,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0665,0941-0411-07,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0666,0941-0413-06,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0667,0941-0413-07,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0668,0941-0415-06,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0669,0941-0415-07,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0670,0941-0424-51,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0671,0941-0426-52,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0672,0941-0426-53,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0673,0941-0427-52,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0674,0941-0427-53,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0675,0941-0429-52,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0676,0941-0429-53,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0677,0941-0430-51,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0678,0941-0433-51,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0679,0941-0457-05,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0680,0941-0459-05,"Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal Injection, Solution",Solution,To Be Discontinued,,2026-08-03,2026-08-03,2026-08-03
+R0681,0955-1003-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0682,0955-1004-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0683,0955-1006-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0684,0955-1008-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0685,0955-1010-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0686,0955-1012-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0687,0955-1015-10,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0688,0955-1016-01,Enoxaparin Sodium Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R0689,0955-1735-30,Leflunomide Tablet,Tablet,To Be Discontinued,,2026-06-08,2026-06-08,2026-06-08
+R0690,0955-1737-30,Leflunomide Tablet,Tablet,To Be Discontinued,,2026-06-08,2026-06-08,2026-06-08
+R0691,0990-4178-03,Amino Acid Injection,Injection,Current,Shortage of an active ingredient,2020-12-08,2026-12-15,
+R0692,0990-4179-05,Amino Acid Injection,Injection,Current,Shortage of an active ingredient,2020-12-08,2026-12-15,
+R0693,0990-6139-03,Sterile Water Irrigant,Irrigant,Current,Discontinuation of the manufacture of the drug,2023-04-28,2026-12-15,
+R0694,0990-6139-22,Sterile Water Irrigant,Irrigant,Current,Discontinuation of the manufacture of the drug,2023-04-28,2026-12-15,
+R0695,0990-7120-07,Dextrose Monohydrate 70% Injection,Injection,Current,,2024-10-11,2026-12-15,
+R0696,0990-7139-09,Sterile Water Irrigant,Irrigant,Current,Discontinuation of the manufacture of the drug,2023-04-28,2026-12-15,
+R0697,0990-7139-36,Sterile Water Irrigant,Irrigant,Current,Discontinuation of the manufacture of the drug,2023-04-28,2026-12-15,
+R0698,0990-7171-17,Amino Acid Injection,Injection,Current,,2020-12-08,2026-12-15,
+R0699,0990-7172-17,Amino Acid Injection,Injection,Current,,2020-12-08,2026-12-15,
+R0700,0990-7918-19,Dextrose Monohydrate 70% Injection,Injection,Current,,2024-10-11,2026-12-15,
+R0701,0990-7922-02,Dextrose Monohydrate 5% Injection,Injection,Current,Demand increase for the drug,2022-02-14,2026-12-15,
+R0702,0990-7922-03,Dextrose Monohydrate 5% Injection,Injection,Current,Demand increase for the drug,2022-02-14,2026-12-15,
+R0703,0990-7922-09,Dextrose Monohydrate 5% Injection,Injection,Current,Demand increase for the drug,2022-02-14,2026-12-15,
+R0704,0990-7922-55,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-15,
+R0705,0990-7922-61,Dextrose Monohydrate 5% Injection,Injection,Current,Demand increase for the drug,2022-02-14,2026-12-15,
+R0706,0990-7923-13,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-15,
+R0707,0990-7923-20,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-15,
+R0708,0990-7923-23,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-15,
+R0709,0990-7923-36,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-15,
+R0710,0990-7923-37,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-15,
+R0711,0990-7930-02,Dextrose Monohydrate 10% Injection,Injection,Current,Demand increase for the drug,2022-03-01,2026-12-15,
+R0712,0990-7930-03,Dextrose Monohydrate 10% Injection,Injection,Current,Demand increase for the drug,2022-03-01,2026-12-15,
+R0713,0990-7930-09,Dextrose Monohydrate 10% Injection,Injection,Current,Demand increase for the drug,2022-03-01,2026-12-15,
+R0714,0990-7938-19,Dextrose Monohydrate 10% Injection,Injection,Current,Discontinuation of the manufacture of the drug,2022-03-01,2026-12-15,
+R0715,10019-925-01,Ifosfamide Injection,Injection,Current,,2026-06-12,2026-12-03,
+R0716,10019-926-02,Ifosfamide Injection,Injection,Current,,2026-06-12,2026-12-03,
+R0717,10147-0570-1,Etravirine Tablet,Tablet,To Be Discontinued,,2026-04-28,2026-04-28,2026-04-28
+R0718,10147-1700-3,Itraconazole Capsule,Capsule,To Be Discontinued,,2026-02-27,2026-02-27,2026-02-27
+R0719,11534-190-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-16,
+R0720,11534-191-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-16,
+R0721,11534-192-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-16,
+R0722,11534-193-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-16,
+R0723,11534-194-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-16,
+R0724,11534-195-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-16,
+R0725,11534-196-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-16,
+R0726,13107-068-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-11-04,
+R0727,13107-069-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-11-04,
+R0728,13107-070-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-11-04,
+R0729,13107-072-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-11-04,
+R0730,13107-073-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-11-04,
+R0731,13107-074-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-11-04,
+R0732,13668-353-01,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0733,13668-353-05,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0734,13668-353-30,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0735,13668-353-90,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0736,13668-354-01,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0737,13668-354-05,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0738,13668-354-30,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0739,13668-354-90,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0740,13668-355-01,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0741,13668-355-05,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0742,13668-355-30,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0743,13668-355-90,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0744,13668-356-01,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0745,13668-356-05,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0746,13668-356-30,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0747,13668-356-90,Nebivolol Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-25,2026-03-25,2026-03-25
+R0748,13811-700-30,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Demand increase for the drug,2023-07-26,2026-12-02,
+R0749,13811-706-10,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Demand increase for the drug,2023-07-26,2026-12-02,
+R0750,13811-707-10,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Demand increase for the drug,2023-07-26,2026-12-02,
+R0751,13811-708-10,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Demand increase for the drug,2023-07-26,2026-12-02,
+R0752,13811-709-10,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Demand increase for the drug,2023-07-26,2026-12-02,
+R0753,13811-710-30,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Demand increase for the drug,2023-07-26,2026-12-02,
+R0754,13811-711-30,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Demand increase for the drug,2023-07-26,2026-12-02,
+R0755,15054-0025-1,Palovarotene Capsule,Capsule,To Be Discontinued,,2026-08-31,2026-08-31,2026-08-31
+R0756,16571-600-96,Cromolyn Sodium Concentrate,Concentrate,Current,,2023-11-03,2026-09-01,
+R0757,16729-136-00,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0758,16729-136-16,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0759,16729-137-00,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0760,16729-137-16,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0761,16729-138-00,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0762,16729-138-16,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0763,16729-239-93,Dexmedetomidine Hydrochloride Injection,Injection,Current,Discontinuation of the manufacture of the drug,2020-04-10,2026-12-01,
+R0764,16729-239-93,Dexmedetomidine Hydrochloride Injection,Injection,To Be Discontinued,,2026-04-21,2026-04-21,2026-04-21
+R0765,16729-277-30,Methotrexate Sodium Injection,Injection,Current,Other,2023-03-13,2026-12-01,
+R0766,16729-277-35,Methotrexate Sodium Injection,Injection,Current,Other,2023-03-13,2026-12-01,
+R0767,16729-295-12,Carboplatin Injection,Injection,Current,Discontinuation of the manufacture of the drug,2023-04-28,2026-12-01,
+R0768,16729-295-31,Carboplatin Injection,Injection,Current,Discontinuation of the manufacture of the drug,2023-04-28,2026-12-01,
+R0769,16729-295-33,Carboplatin Injection,Injection,Current,Discontinuation of the manufacture of the drug,2023-04-28,2026-12-01,
+R0770,16729-295-34,Carboplatin Injection,Injection,Current,Discontinuation of the manufacture of the drug,2023-04-28,2026-12-01,
+R0771,16729-306-10,Azacitidine Injection,Injection,Current,Demand increase for the drug,2020-12-21,2026-12-01,
+R0772,16729-432-93,Dexmedetomidine Hydrochloride Injection,Injection,Current,Discontinuation of the manufacture of the drug,2020-04-10,2026-12-01,
+R0773,16729-483-03,Atropine Sulfate Injection,Injection,Current,Discontinuation of the manufacture of the drug,2020-01-01,2026-12-01,
+R0774,16729-484-45,Atropine Sulfate Injection,Injection,Current,,2020-01-01,2026-12-01,
+R0775,16729-484-90,Atropine Sulfate Injection,Injection,Current,Discontinuation of the manufacture of the drug,2020-01-01,2026-12-01,
+R0776,16729-500-08,Furosemide Injection,Injection,Current,Requirements related to complying with good manufacturing practices,2020-04-07,2026-12-01,
+R0777,16729-501-43,Furosemide Injection,Injection,Current,Requirements related to complying with good manufacturing practices,2020-04-07,2026-12-01,
+R0778,16729-502-43,Furosemide Injection,Injection,Current,Requirements related to complying with good manufacturing practices,2020-04-07,2026-12-01,
+R0779,16729-512-43,Atropine Sulfate Injection,Injection,Current,Discontinuation of the manufacture of the drug,2012-01-01,2026-12-01,
+R0780,16729-525-08,Atropine Sulfate Injection,Injection,Current,Requirements related to complying with good manufacturing practices,2012-01-01,2026-12-01,
+R0781,16729-526-08,Atropine Sulfate Injection,Injection,Current,Requirements related to complying with good manufacturing practices,2012-01-01,2026-12-01,
+R0782,16729-710-45,"Dehydrated Alcohol Injection, Solution",Injection,To Be Discontinued,,2026-05-27,2026-05-27,2026-05-27
+R0783,17478-050-01,Sufentanil Citrate Injection,Injection,Current,Other,2022-05-03,2026-12-14,
+R0784,17478-050-02,Sufentanil Citrate Injection,Injection,Current,Other,2022-05-03,2026-12-14,
+R0785,17478-050-05,Sufentanil Citrate Injection,Injection,Current,Other,2022-05-03,2026-12-14,
+R0786,21586-011-02,"Cefotaxime Sodium Powder, for Solution","Powder, For Solution",Current,,2015-02-17,2026-06-15,
+R0787,21586-012-02,"Cefotaxime Sodium Powder, for Solution","Powder, For Solution",Current,,2015-02-17,2026-06-15,
+R0788,21586-211-02,Ifosfamide Injection,Injection,Current,,2026-06-12,2026-09-08,
+R0789,23155-473-41,Furosemide Injection,Injection,Current,,2020-04-07,2026-12-02,
+R0790,23155-473-42,Furosemide Injection,Injection,Current,,2020-04-07,2026-12-02,
+R0791,23155-473-44,Furosemide Injection,Injection,Current,,2020-04-07,2026-12-02,
+R0792,23155-600-41,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-02,
+R0793,23155-601-41,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-02,
+R0794,23155-601-42,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-02,
+R0795,25021-115-02,Clindamycin Phosphate Injection,Injection,Current,Discontinuation of the manufacture of the drug,2023-03-21,2026-11-06,
+R0796,25021-115-04,Clindamycin Phosphate Injection,Injection,Current,Discontinuation of the manufacture of the drug,2023-03-21,2026-11-06,
+R0797,25021-115-06,Clindamycin Phosphate Injection,Injection,Current,Discontinuation of the manufacture of the drug,2023-03-21,2026-11-06,
+R0798,25021-131-82,Metronidazole Injection,Injection,Current,Other,2022-01-13,2026-11-16,
+R0799,25021-233-10,Oxaliplatin Injection,Injection,To Be Discontinued,,2026-06-29,2026-06-29,2026-06-29
+R0800,25021-233-20,Oxaliplatin Injection,Injection,To Be Discontinued,,2026-06-29,2026-06-29,2026-06-29
+R0801,25021-311-02,Furosemide Injection,Injection,Current,Discontinuation of the manufacture of the drug,2020-04-07,2026-12-10,
+R0802,25021-311-02,Furosemide Injection,Injection,To Be Discontinued,,2026-04-28,2026-04-28,2026-04-28
+R0803,25021-311-04,Furosemide Injection,Injection,Current,Discontinuation of the manufacture of the drug,2020-04-07,2026-12-10,
+R0804,25021-311-04,Furosemide Injection,Injection,To Be Discontinued,,2026-04-28,2026-04-28,2026-04-28
+R0805,25021-311-10,Furosemide Injection,Injection,Current,Discontinuation of the manufacture of the drug,2020-04-07,2026-12-10,
+R0806,25021-311-10,Furosemide Injection,Injection,To Be Discontinued,,2026-04-28,2026-04-28,2026-04-28
+R0807,25021-321-04,Bumetanide Injection,Injection,Resolved,,2018-01-31,2026-09-30,
+R0808,25021-321-10,Bumetanide Injection,Injection,Resolved,,2018-01-31,2026-09-30,
+R0809,25021-652-82,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-27,2026-11-16,
+R0810,25021-652-87,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-27,2026-11-16,
+R0811,25021-655-02,Midazolam Hydrochloride Injection,Injection,Current,Other,2020-04-02,2026-12-10,
+R0812,25021-661-10,Midazolam Hydrochloride Injection,Injection,Current,Other,2020-04-02,2026-12-10,
+R0813,25021-671-66,Ropivacaine Hydrochloride Injection,Injection,Current,Other,2018-03-27,2026-11-16,
+R0814,25021-671-67,Ropivacaine Hydrochloride Injection,Injection,Current,Other,2018-03-27,2026-11-16,
+R0815,25021-671-82,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-27,2026-11-16,
+R0816,25021-671-87,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-27,2026-11-16,
+R0817,25021-687-05,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-11-06,
+R0818,25021-700-01,Ketorolac Tromethamine Injection,Injection,Current,,2018-03-23,2026-12-10,
+R0819,25021-700-01,Ketorolac Tromethamine Injection,Injection,Current,Delay in shipping of the drug,2018-03-26,2026-11-06,
+R0820,25021-701-01,Ketorolac Tromethamine Injection,Injection,Current,,2018-03-26,2026-11-06,
+R0821,25021-701-01,Ketorolac Tromethamine Injection,Injection,Current,,2018-03-23,2026-12-10,
+R0822,25021-701-02,Ketorolac Tromethamine Injection,Injection,Current,,2018-03-23,2026-12-10,
+R0823,25021-701-02,Ketorolac Tromethamine Injection,Injection,Current,Demand increase for the drug,2018-03-26,2026-11-06,
+R0824,25021-820-05,Methylprednisolone Acetate Injection,Injection,Current,,2021-12-15,2026-11-06,
+R0825,25021-820-10,Methylprednisolone Acetate Injection,Injection,Current,Shortage of an active ingredient,2021-12-15,2026-11-06,
+R0826,25021-821-05,Methylprednisolone Acetate Injection,Injection,Current,Shortage of an active ingredient,2021-12-15,2026-11-06,
+R0827,25357-025-03,Riboflavin 5-phosphate Ophthalmic Solution,Ophthalmic Solution,To Be Discontinued,,2026-01-20,2026-01-20,2026-01-20
+R0828,31722-275-32,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-07-17,
+R0829,31722-275-34,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-07-17,
+R0830,31722-276-32,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-07-17,
+R0831,31722-276-34,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-07-17,
+R0832,31722-277-32,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-07-17,
+R0833,31722-277-34,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-07-17,
+R0834,36000-282-25,Furosemide Injection,Injection,Current,,2020-04-07,2026-12-03,
+R0835,36000-283-25,Furosemide Injection,Injection,Current,Other,2020-04-07,2026-12-03,
+R0836,36000-284-25,Furosemide Injection,Injection,Current,,2020-04-07,2026-12-03,
+R0837,39822-0350-2,Lincomycin Hydrochloride Injection,Injection,To Be Discontinued,,2026-03-26,2026-03-26,2026-03-26
+R0838,39822-0355-6,Lincomycin Hydrochloride Injection,Injection,To Be Discontinued,,2026-03-26,2026-03-26,2026-03-26
+R0839,39822-3050-2,Pentamidine Isethionate Injection,Injection,To Be Discontinued,,2026-03-23,2026-03-23,2026-03-23
+R0840,39822-4200-2,Rocuronium Bromide Injection,Injection,Current,Demand increase for the drug,2023-02-15,2026-12-04,
+R0841,39822-4200-6,Rocuronium Bromide Injection,Injection,Current,Demand increase for the drug,2023-02-15,2026-12-04,
+R0842,39822-5525-3,Promethazine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2023-11-21,2026-12-04,
+R0843,39822-5550-6,Promethazine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2023-11-21,2026-12-04,
+R0844,42023-146-25,Dexmedetomidine Hydrochloride Injection,Injection,Current,Other,2020-04-10,2026-12-15,
+R0845,42023-186-20,Dexmedetomidine Hydrochloride Injection,Injection,Current,Other,2020-04-10,2026-12-15,
+R0846,42023-187-10,Dexmedetomidine Hydrochloride Injection,Injection,Current,Other,2020-04-10,2026-12-15,
+R0847,42023-229-10,Micafungin Sodium Injection,Injection,To Be Discontinued,,2026-09-11,2026-09-11,2026-09-11
+R0848,42023-230-10,Micafungin Sodium Injection,Injection,To Be Discontinued,,2026-09-11,2026-09-11,2026-09-11
+R0849,42023-240-01,Methylprednisolone Acetate Injection,Injection,Current,Other,2022-06-16,2026-12-15,
+R0850,42291-043-60,Cefdinir Capsule,Capsule,To Be Discontinued,,2026-12-09,2026-12-09,2026-12-09
+R0851,42367-521-25,Bendamustine Hydrochloride Injection,Injection,To Be Discontinued,,2026-11-13,2026-11-13,2026-11-13
+R0852,42571-132-52,Cromolyn Sodium Concentrate,Concentrate,Current,,2023-11-03,2026-12-16,
+R0853,42806-339-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-12-01,
+R0854,42806-341-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-12-01,
+R0855,42806-343-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-12-01,
+R0856,42806-344-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-12-01,
+R0857,42806-345-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-12-01,
+R0858,42806-799-01,Rifampin Capsule,Capsule,Current,Discontinuation of the manufacture of the drug,2021-12-22,2026-12-01,
+R0859,42806-799-05,Rifampin Capsule,Capsule,Current,Discontinuation of the manufacture of the drug,2021-12-22,2026-12-01,
+R0860,42806-799-30,Rifampin Capsule,Capsule,Current,Discontinuation of the manufacture of the drug,2021-12-22,2026-12-01,
+R0861,42806-799-60,Rifampin Capsule,Capsule,Current,,2021-12-22,2026-12-01,
+R0862,42806-801-01,Rifampin Capsule,Capsule,Current,Discontinuation of the manufacture of the drug,2021-12-22,2026-12-01,
+R0863,42806-801-30,Rifampin Capsule,Capsule,Current,,2021-12-22,2026-12-01,
+R0864,42858-161-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-06-24,
+R0865,42858-162-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-06-24,
+R0866,42858-163-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-06-24,
+R0867,42858-164-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-06-24,
+R0868,42858-165-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-06-24,
+R0869,42858-166-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-06-24,
+R0870,42858-167-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2024-01-11,2026-06-24,
+R0871,43066-007-10,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-03,
+R0872,43066-013-10,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-03,
+R0873,43066-015-10,Ropivacaine Hydrochloride Injection,Injection,Current,Other,2020-12-22,2026-06-10,
+R0874,43066-019-10,Ropivacaine Hydrochloride Injection,Injection,Current,,2020-12-22,2026-06-10,
+R0875,43066-023-10,Ropivacaine Hydrochloride Injection,Injection,Current,Other,2020-12-22,2026-06-10,
+R0876,43066-027-10,Ropivacaine Hydrochloride Injection,Injection,Current,,2020-12-22,2026-06-10,
+R0877,43066-555-24,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-03,
+R0878,43066-557-12,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-03,
+R0879,43547-406-10,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0880,43547-406-11,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0881,43547-406-50,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0882,43547-407-10,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0883,43547-407-11,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0884,43547-407-50,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0885,43547-408-10,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0886,43547-408-50,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R0887,43547-410-09,Quinapril Hydrochloride Tablet,Tablet,Current,Shortage of an active ingredient,2023-01-19,2026-06-29,
+R0888,43547-411-09,Quinapril Hydrochloride Tablet,Tablet,Current,Shortage of an active ingredient,2023-01-19,2026-06-29,
+R0889,43547-412-09,Quinapril Hydrochloride Tablet,Tablet,Current,Shortage of an active ingredient,2023-01-19,2026-06-29,
+R0890,43547-413-09,Quinapril Hydrochloride Tablet,Tablet,Current,Shortage of an active ingredient,2023-01-19,2026-06-29,
+R0891,43547-602-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-06-29,
+R0892,43547-603-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-06-29,
+R0893,43547-604-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-06-29,
+R0894,43547-605-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-06-29,
+R0895,43547-606-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-06-29,
+R0896,43547-607-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-06-29,
+R0897,43547-608-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-06-29,
+R0898,43598-305-62,Azacitidine Injection,Injection,Current,,2020-12-18,2026-12-01,
+R0899,43598-975-58,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-10,
+R0900,43598-976-58,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-10,
+R0901,44567-600-04,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0902,44567-601-04,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0903,44567-602-24,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0904,44567-603-24,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-07,
+R0905,44567-610-10,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-11-02,
+R0906,44567-611-10,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-11-02,
+R0907,45567-0060-1,Technetium TC-99M Pyrophosphate Kit Injection,Injection,Current,Other,2023-12-27,2026-12-02,
+R0908,45567-0060-2,Technetium TC-99M Pyrophosphate Kit Injection,Injection,Current,Other,2023-12-27,2026-12-02,
+R0909,45963-607-55,Vinorelbine Tartrate Injection,Injection,To Be Discontinued,,2026-12-07,2026-12-07,2026-12-07
+R0910,45963-607-56,Vinorelbine Tartrate Injection,Injection,To Be Discontinued,,2026-12-07,2026-12-07,2026-12-07
+R0911,45963-676-11,"Metoprolol Succinate Tablet, Extended Release",Tablet,To Be Discontinued,,2026-08-31,2026-08-31,2026-08-31
+R0912,45963-676-96,"Metoprolol Succinate Tablet, Extended Release",Tablet,To Be Discontinued,,2026-08-31,2026-08-31,2026-08-31
+R0913,45963-677-11,"Metoprolol Succinate Tablet, Extended Release",Tablet,To Be Discontinued,,2026-08-31,2026-08-31,2026-08-31
+R0914,45963-677-96,"Metoprolol Succinate Tablet, Extended Release",Tablet,To Be Discontinued,,2026-08-31,2026-08-31,2026-08-31
+R0915,45963-678-11,"Metoprolol Succinate Tablet, Extended Release",Tablet,To Be Discontinued,,2026-08-31,2026-08-31,2026-08-31
+R0916,45963-709-11,"Metoprolol Succinate Tablet, Extended Release",Tablet,To Be Discontinued,,2026-08-31,2026-08-31,2026-08-31
+R0917,45963-709-96,"Metoprolol Succinate Tablet, Extended Release",Tablet,To Be Discontinued,,2026-08-31,2026-08-31,2026-08-31
+R0918,46163-206-92,Peritoneal Dialysis Solution,Solution,To Be Discontinued,,2026-03-10,2026-03-10,2026-03-10
+R0919,46163-212-92,Peritoneal Dialysis Solution,Solution,To Be Discontinued,,2026-03-10,2026-03-10,2026-03-10
+R0920,46163-212-94,Peritoneal Dialysis Solution,Solution,To Be Discontinued,,2026-03-10,2026-03-10,2026-03-10
+R0921,46163-212-95,"Dextrose Monohydrate, Sodium Chloride, Sodium Lactate, Calcium Chloride, Magnesium Chloride Solution",Solution,To Be Discontinued,,2026-09-10,2026-09-10,2026-09-10
+R0922,47335-993-01,Metronidazole Injection,Injection,Current,Discontinuation of the manufacture of the drug,2022-01-13,2026-12-10,
+R0923,47781-174-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-02,
+R0924,47781-176-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-02,
+R0925,47781-178-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-02,
+R0926,47781-179-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-02,
+R0927,47781-180-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-02,
+R0928,47781-562-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-02,
+R0929,47781-563-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-02,
+R0930,47781-564-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-02,
+R0931,47781-565-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-02,
+R0932,47781-566-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-02,
+R0933,47781-567-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-02,
+R0934,47781-568-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-02,
+R0935,48102-053-05,Echothiophate Iodide Ophthalmic Solution,Ophthalmic Solution,Current,,2019-09-24,2026-12-01,
+R0936,49230-206-94,Peritoneal Dialysis Solution,Solution,To Be Discontinued,,2026-03-10,2026-03-10,2026-03-10
+R0937,49230-209-92,Peritoneal Dialysis Solution,Solution,To Be Discontinued,,2026-03-10,2026-03-10,2026-03-10
+R0938,49230-209-94,Peritoneal Dialysis Solution,Solution,To Be Discontinued,,2026-03-10,2026-03-10,2026-03-10
+R0939,49702-203-18,Lamivudine Tablet,Tablet,To Be Discontinued,,2026-10-19,2026-10-19,2026-10-19
+R0940,49702-204-13,Lamivudine Tablet,Tablet,To Be Discontinued,,2026-10-19,2026-10-19,2026-10-19
+R0941,49702-205-48,Lamivudine Oral Solution,Oral Solution,To Be Discontinued,,2026-11-16,2026-11-16,2026-11-16
+R0942,49702-222-48,Abacavir Sulfate Oral Solution,Oral Solution,To Be Discontinued,,2026-11-16,2026-11-16,2026-11-16
+R0943,49702-260-55,Maraviroc Solution,Solution,To Be Discontinued,,2026-01-20,2026-01-20,2026-01-20
+R0944,49884-119-91,Everolimus Tablet,Tablet,To Be Discontinued,,2026-01-06,2026-01-06,2026-01-06
+R0945,49884-125-91,Everolimus Tablet,Tablet,To Be Discontinued,,2026-01-06,2026-01-06,2026-01-06
+R0946,49884-127-91,Everolimus Tablet,Tablet,To Be Discontinued,,2026-01-06,2026-01-06,2026-01-06
+R0947,49884-128-91,Everolimus Tablet,Tablet,To Be Discontinued,,2026-01-06,2026-01-06,2026-01-06
+R0948,49884-158-02,Everolimus Tablet,Tablet,To Be Discontinued,,2026-10-14,2026-10-14,2026-10-14
+R0949,49884-159-02,Everolimus Tablet,Tablet,To Be Discontinued,,2026-10-14,2026-10-14,2026-10-14
+R0950,49884-160-02,Everolimus Tablet,Tablet,To Be Discontinued,,2026-10-14,2026-10-14,2026-10-14
+R0951,49884-283-02,Everolimus Tablet,Tablet,To Be Discontinued,,2026-10-14,2026-10-14,2026-10-14
+R0952,49884-561-11,"Lamotrigine Tablet, Extended Release",Tablet,To Be Discontinued,,2026-04-29,2026-04-29,2026-04-29
+R0953,49884-562-11,"Lamotrigine Tablet, Extended Release",Tablet,To Be Discontinued,,2026-04-29,2026-04-29,2026-04-29
+R0954,49884-563-11,"Lamotrigine Tablet, Extended Release",Tablet,To Be Discontinued,,2026-04-29,2026-04-29,2026-04-29
+R0955,49884-564-11,"Lamotrigine Tablet, Extended Release",Tablet,To Be Discontinued,,2026-04-29,2026-04-29,2026-04-29
+R0956,49884-604-11,"Lamotrigine Tablet, Extended Release",Tablet,To Be Discontinued,,2026-04-29,2026-04-29,2026-04-29
+R0957,49884-605-11,"Lamotrigine Tablet, Extended Release",Tablet,To Be Discontinued,,2026-04-29,2026-04-29,2026-04-29
+R0958,50222-303-50,Azelaic Acid Aerosol Topical Foam,,To Be Discontinued,,2026-12-14,2026-12-14,2026-12-14
+R0959,50242-085-27,Alteplase Injection,Injection,To Be Discontinued,,2026-05-21,2026-05-21,2026-05-21
+R0960,50458-290-01,Itraconazole Capsule,Capsule,To Be Discontinued,,2026-02-27,2026-02-27,2026-02-27
+R0961,50458-290-04,Itraconazole Capsule,Capsule,To Be Discontinued,,2026-02-27,2026-02-27,2026-02-27
+R0962,50458-575-01,Rivaroxaban For Suspension,,To Be Discontinued,,2026-09-18,2026-09-18,2026-09-18
+R0963,50458-585-01,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-01,
+R0964,50458-586-01,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-01,
+R0965,50458-587-01,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-01,
+R0966,50458-588-01,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-01,
+R0967,50633-310-11,Hydroxocobalamin Injection,Injection,Current,Other,2024-11-04,2026-12-03,
+R0968,50742-401-02,Irinotecan Hydrochloride Injection,Injection,To Be Discontinued,,2026-02-24,2026-02-24,2026-02-24
+R0969,50742-402-05,Irinotecan Hydrochloride Injection,Injection,To Be Discontinued,,2026-02-24,2026-02-24,2026-02-24
+R0970,50742-430-01,Decitabine Injection,Injection,To Be Discontinued,,2026-02-20,2026-02-20,2026-02-20
+R0971,50742-431-08,Docetaxel Injection,Injection,To Be Discontinued,,2026-02-20,2026-02-20,2026-02-20
+R0972,50742-438-10,Arsenic Trioxide Injection,Injection,To Be Discontinued,,2026-02-24,2026-02-24,2026-02-24
+R0973,50742-447-45,Carboplatin Injection,Injection,To Be Discontinued,,2026-02-20,2026-02-20,2026-02-20
+R0974,50742-448-60,Carboplatin Injection,Injection,To Be Discontinued,,2026-02-20,2026-02-20,2026-02-20
+R0975,50742-463-16,Docetaxel Injection,Injection,To Be Discontinued,,2026-02-20,2026-02-20,2026-02-20
+R0976,51754-5001-5,Sodium Bicarbonate Injection,Injection,Current,,2017-07-24,2026-10-15,
+R0977,51754-5011-4,Sodium Bicarbonate Injection,Injection,Current,,2017-07-24,2026-10-15,
+R0978,51754-5012-4,Sodium Bicarbonate Injection,Injection,Current,,2017-07-24,2026-10-15,
+R0979,52536-125-10,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-10-15,
+R0980,52536-126-08,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-10-15,
+R0981,53746-468-19,Clindamycin Palmitate Hydrochloride Injection,Injection,To Be Discontinued,,2026-02-27,2026-02-27,2026-02-27
+R0982,53746-468-19,Clindamycin Palmitate Hydrochloride Injection,Injection,To Be Discontinued,,2026-03-26,2026-03-26,2026-03-26
+R0983,53746-555-48,Demeclocycline Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-11-18,2026-11-18,2026-11-18
+R0984,54092-171-12,"Carbamazepine Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2025-12-19,2025-12-19,2025-12-19
+R0985,54092-172-12,"Carbamazepine Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2025-12-19,2025-12-19,2025-12-19
+R0986,54092-173-12,"Carbamazepine Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2025-12-19,2025-12-19,2025-12-19
+R0987,54092-189-81,"Mesalamine Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2026-09-16,2026-09-16,2026-09-16
+R0988,54092-191-12,"Mesalamine Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2026-09-16,2026-09-16,2026-09-16
+R0989,54288-164-01,Carboplatin Injection,Injection,Current,Discontinuation of the manufacture of the drug,2023-04-28,2026-12-10,
+R0990,54288-165-01,Carboplatin Injection,Injection,Current,,2023-04-28,2026-12-10,
+R0991,54288-166-01,Carboplatin Injection,Injection,Current,Demand increase for the drug,2023-04-28,2026-12-10,
+R0992,54288-167-01,Carboplatin Injection,Injection,Current,Demand increase for the drug,2023-04-28,2026-12-10,
+R0993,55150-159-74,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-02-20,2026-12-03,
+R0994,55150-161-02,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-02-20,2026-12-03,
+R0995,55150-162-05,Lidocaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-03,
+R0996,55150-163-30,Lidocaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-03,
+R0997,55150-164-02,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-02-20,2026-12-03,
+R0998,55150-165-05,Lidocaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-03,
+R0999,55150-167-10,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-03,
+R1000,55150-168-30,Bupivacaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-02-20,2026-12-03,
+R1001,55150-169-10,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-03,
+R1002,55150-170-30,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-03,
+R1003,55150-171-10,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-03,
+R1004,55150-172-30,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-03,
+R1005,55150-195-20,Ropivacaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-03-23,2026-12-03,
+R1006,55150-196-99,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-03,
+R1007,55150-197-20,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-03,
+R1008,55150-198-30,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-03,
+R1009,55150-199-20,Ropivacaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-03-23,2026-12-03,
+R1010,55150-200-10,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-03,
+R1011,55150-201-20,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-03,
+R1012,55150-209-02,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-03,
+R1013,55150-221-10,Etomidate Injection,Injection,Current,Demand increase for the drug,2022-10-05,2026-12-03,
+R1014,55150-222-20,Etomidate Injection,Injection,Current,Demand increase for the drug,2022-10-05,2026-12-03,
+R1015,55150-225-05,Rocuronium Bromide Injection,Injection,Current,Demand increase for the drug,2023-02-15,2026-12-03,
+R1016,55150-226-10,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-03,
+R1017,55150-249-50,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-03,
+R1018,55150-250-50,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-03,
+R1019,55150-251-10,Lidocaine Hydrochloride Injection,Injection,Current,,2018-06-13,2026-12-03,
+R1020,55150-252-20,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-06-13,2026-12-03,
+R1021,55150-254-10,Lidocaine Hydrochloride Injection,Injection,Current,,2018-06-13,2026-12-03,
+R1022,55150-255-20,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-06-13,2026-12-03,
+R1023,55150-256-50,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-06-13,2026-12-03,
+R1024,55150-296-10,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-03,
+R1025,55150-297-10,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-03,
+R1026,55150-304-25,Dexamethasone Sodium Phosphate Injection,Injection,Current,Demand increase for the drug,2019-02-08,2026-12-03,
+R1027,55150-313-01,Methylprednisolone Acetate Injection,Injection,Current,Demand increase for the drug,2021-12-15,2026-12-03,
+R1028,55150-314-01,Methylprednisolone Acetate Injection,Injection,Current,Demand increase for the drug,2021-12-15,2026-12-03,
+R1029,55150-322-25,Furosemide Injection,Injection,Current,Demand increase for the drug,2020-04-07,2026-12-03,
+R1030,55150-323-25,Furosemide Injection,Injection,Current,,2020-04-07,2026-12-03,
+R1031,55150-324-25,Furosemide Injection,Injection,Current,,2020-04-07,2026-12-03,
+R1032,55150-335-01,Carboplatin Injection,Injection,Current,,2023-04-28,2026-12-03,
+R1033,55150-386-01,Carboplatin Injection,Injection,Current,,2023-04-28,2026-12-03,
+R1034,55150-393-01,Azacitidine Injection,Injection,Current,Demand increase for the drug,2020-12-22,2026-12-03,
+R1035,55513-800-60,Ivabradine Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-24,2026-03-24,2026-01-01
+R1036,55513-810-60,Ivabradine Hydrochloride Tablet,Tablet,To Be Discontinued,,2026-03-24,2026-03-24,2026-01-01
+R1037,55513-813-28,Ivabradine Solution,Solution,To Be Discontinued,,2026-03-24,2026-03-24,2026-01-01
+R1038,55566-1801-1,Somatropin Injection,Injection,To Be Discontinued,,2026-11-13,2026-11-13,2026-11-13
+R1039,55566-2500-0,Desmopressin Acetate Spray,Spray,Current,Requirements related to complying with good manufacturing practices,2021-03-12,2026-05-01,
+R1040,57664-046-88,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Other,2023-07-14,2026-12-02,
+R1041,57664-048-88,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Other,2023-07-14,2026-12-02,
+R1042,57664-048-88,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Other,2023-07-14,2026-12-02,
+R1043,57664-049-88,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Other,2023-07-14,2026-12-02,
+R1044,57664-050-88,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Other,2023-07-14,2026-12-02,
+R1045,57664-051-88,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Other,2023-07-14,2026-12-02,
+R1046,57664-052-88,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Other,2023-07-14,2026-12-02,
+R1047,57664-083-88,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-12-02,
+R1048,57664-084-88,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-12-02,
+R1049,57664-085-88,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-12-02,
+R1050,57664-086-88,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-12-02,
+R1051,57664-087-88,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-12-02,
+R1052,57664-088-88,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-12-02,
+R1053,57664-606-88,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Discontinuation of the manufacture of the drug,2023-07-26,2026-12-02,
+R1054,57664-607-88,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Discontinuation of the manufacture of the drug,2023-07-26,2026-12-02,
+R1055,57664-608-88,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Discontinuation of the manufacture of the drug,2023-07-26,2026-12-02,
+R1056,57664-609-88,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Discontinuation of the manufacture of the drug,2023-07-26,2026-12-02,
+R1057,57664-655-88,Pindolol Tablet,Tablet,To Be Discontinued,,2026-01-30,2026-01-30,2026-01-30
+R1058,57664-656-88,Pindolol Tablet,Tablet,To Be Discontinued,,2026-01-30,2026-01-30,2026-01-30
+R1059,57844-105-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R1060,57844-110-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R1061,57844-112-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R1062,57844-115-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R1063,57844-117-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R1064,57844-120-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R1065,57844-130-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R1066,57884-3151-1,Daptomycin Injection,Injection,To Be Discontinued,,2026-06-30,2026-06-30,2026-06-30
+R1067,58468-0050-1,Olipudase alfa-rpcp Injection,Injection,Current,,2026-11-16,2026-12-16,
+R1068,58468-0051-1,Olipudase alfa-rpcp Injection,Injection,Current,Other,2026-11-16,2026-12-16,
+R1069,58468-0160-1,Alglucosidase Alfa Injection,Injection,Current,Other,2026-12-08,2026-12-08,
+R1070,58914-301-80,Nitroglycerin Ointment,Ointment,To Be Discontinued,,2026-04-14,2026-04-14,2026-04-14
+R1071,59137-570-01,Triamcinolone Hexacetonide Injection,Injection,Current,,2021-05-04,2026-09-15,
+R1072,59417-101-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R1073,59417-102-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R1074,59417-103-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R1075,59417-104-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R1076,59417-105-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R1077,59417-106-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R1078,59417-107-10,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-12-01,
+R1079,59417-115-01,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-12-01,
+R1080,59417-116-01,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-12-01,
+R1081,59417-117-01,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-12-01,
+R1082,59417-118-01,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-12-01,
+R1083,59417-119-01,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-12-01,
+R1084,59417-120-01,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-12-01,
+R1085,59572-102-01,Azacitidine Injection,Injection,Current,,2020-12-18,2026-12-01,
+R1086,59651-722-01,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1087,59651-722-99,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1088,59651-723-01,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1089,59651-723-99,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1090,59651-724-01,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1091,59651-724-05,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1092,59676-570-01,Etravirine Tablet,Tablet,To Be Discontinued,,2026-04-28,2026-04-28,2026-04-28
+R1093,60429-005-12,Icosapent Ethyl Capsule,Capsule,To Be Discontinued,,2026-04-01,2026-04-01,2026-04-01
+R1094,60505-0815-0,Desmopressin Acetate Spray,Spray,Current,Delay in shipping of the drug,2021-03-12,2026-11-17,
+R1095,60505-4739-1,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-11-01,2026-11-17,
+R1096,60505-4740-1,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-11-01,2026-11-17,
+R1097,60505-4741-1,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-11-01,2026-11-17,
+R1098,60505-4742-1,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-11-01,2026-11-17,
+R1099,60505-4743-1,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-11-01,2026-11-17,
+R1100,60505-4744-1,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-11-01,2026-11-17,
+R1101,60505-4745-1,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-11-01,2026-11-17,
+R1102,60505-6282-1,Carboplatin Injection,Injection,To Be Discontinued,,2026-06-01,2026-06-01,2026-06-01
+R1103,60505-6282-3,Carboplatin Injection,Injection,To Be Discontinued,,2026-06-01,2026-06-01,2026-06-01
+R1104,60505-6282-6,Carboplatin Injection,Injection,To Be Discontinued,,2026-06-01,2026-06-01,2026-06-01
+R1105,60505-6282-7,Carboplatin Injection,Injection,To Be Discontinued,,2026-06-01,2026-06-01,2026-06-01
+R1106,60793-700-10,Penicillin G Benzathine Injection,Injection,Current,Other,2023-04-26,2026-12-07,
+R1107,60793-701-10,Penicillin G Benzathine Injection,Injection,Current,Other,2023-04-26,2026-12-07,
+R1108,60793-702-10,Penicillin G Benzathine Injection,Injection,Current,Other,2023-04-26,2026-12-07,
+R1109,61269-605-10,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1110,61269-610-10,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1111,61269-620-10,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1112,61314-454-36,Adalimumab-adaz Injection,Injection,To Be Discontinued,,2026-01-13,2026-01-13,2026-01-13
+R1113,61314-454-68,Adalimumab-adaz Injection,Injection,To Be Discontinued,,2026-01-13,2026-01-13,2026-01-13
+R1114,61314-473-64,Adalimumab-adaz Injection,Injection,To Be Discontinued,,2026-01-13,2026-01-13,2026-01-13
+R1115,61314-517-36,Adalimumab-adaz Injection,Injection,To Be Discontinued,,2026-01-13,2026-01-13,2026-01-13
+R1116,61314-531-64,Adalimumab-adaz Injection,Injection,To Be Discontinued,,2026-01-13,2026-01-13,2026-01-13
+R1117,61474-9711-1,Icosapent Ethyl Capsule,Capsule,To Be Discontinued,,2026-04-01,2026-04-01,2026-04-01
+R1118,61703-124-40,Methotrexate Sodium Injection,Injection,Current,,2023-03-13,2026-12-07,
+R1119,61703-150-05,Carboplatin Injection,Injection,Current,Other,2023-04-28,2026-12-07,
+R1120,61703-161-05,Methotrexate Sodium Injection,Injection,Current,Other,2023-03-13,2026-12-07,
+R1121,61703-262-05,Carboplatin Injection,Injection,Current,Demand increase for the drug,2023-04-28,2026-12-07,
+R1122,61703-339-18,Carboplatin Injection,Injection,Current,Other,2023-04-28,2026-12-07,
+R1123,61703-339-22,Carboplatin Injection,Injection,Current,Other,2023-04-28,2026-12-07,
+R1124,61703-339-50,Carboplatin Injection,Injection,Current,Demand increase for the drug,2023-04-28,2026-12-07,
+R1125,61703-339-56,Carboplatin Injection,Injection,Current,Other,2023-04-28,2026-12-07,
+R1126,61703-350-10,Methotrexate Sodium Injection,Injection,Current,,2023-03-13,2026-12-07,
+R1127,61703-350-38,Methotrexate Sodium Injection,Injection,Current,,2023-03-13,2026-12-07,
+R1128,61703-360-18,Carboplatin Injection,Injection,Current,Other,2023-04-28,2026-12-07,
+R1129,61703-408-25,Methotrexate Sodium Injection,Injection,Current,,2023-03-13,2026-12-07,
+R1130,61703-408-41,Methotrexate Sodium Injection,Injection,Current,,2023-03-13,2026-12-07,
+R1131,61703-600-05,Carboplatin Injection,Injection,Current,Other,2023-04-28,2026-12-07,
+R1132,61958-0601-1,Emtricitabine Capsule,Capsule,To Be Discontinued,,2026-06-17,2026-06-17,2026-06-17
+R1133,61958-0602-1,Emtricitabine Oral Solution,Oral Solution,To Be Discontinued,,2026-06-17,2026-06-17,2026-06-17
+R1134,61958-1701-1,Idelalisib Tablet,Tablet,To Be Discontinued,,2026-04-07,2026-04-07,2026-04-07
+R1135,61958-1702-1,Idelalisib Tablet,Tablet,To Be Discontinued,,2026-04-07,2026-04-07,2026-04-07
+R1136,62037-725-01,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-01,
+R1137,62037-726-01,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-01,
+R1138,62037-727-01,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-01,
+R1139,62037-734-01,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-01,
+R1140,62135-484-60,Quinapril Hydrochloride Tablet,Tablet,Current,,2023-01-19,2026-12-01,
+R1141,62135-485-90,Quinapril Hydrochloride Tablet,Tablet,Current,,2023-01-19,2026-12-01,
+R1142,62135-486-90,Quinapril Hydrochloride Tablet,Tablet,Current,,2023-01-19,2026-12-01,
+R1143,62135-487-90,Quinapril Hydrochloride Tablet,Tablet,Current,,2023-01-19,2026-12-01,
+R1144,62135-667-90,Quinapril/Hydrochlorothiazide Tablet,Tablet,Current,,2023-01-19,2026-12-01,
+R1145,62135-668-90,Quinapril/Hydrochlorothiazide Tablet,Tablet,Current,,2023-01-19,2026-12-01,
+R1146,62135-669-90,Quinapril/Hydrochlorothiazide Tablet,Tablet,Current,,2023-01-19,2026-12-01,
+R1147,62135-736-30,Flurazepam Hydrochloride Capsule,Capsule,Current,,2022-08-03,2026-09-15,
+R1148,62135-736-90,Flurazepam Hydrochloride Capsule,Capsule,Current,,2022-08-03,2026-09-15,
+R1149,62135-737-30,Flurazepam Hydrochloride Capsule,Capsule,Current,,2022-08-03,2026-09-15,
+R1150,62135-737-90,Flurazepam Hydrochloride Capsule,Capsule,Current,,2022-08-03,2026-09-15,
+R1151,62175-310-37,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-15,
+R1152,62175-311-37,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-15,
+R1153,62175-312-37,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Other,2023-07-26,2026-12-15,
+R1154,62175-313-37,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Other,2023-07-26,2026-12-15,
+R1155,62332-599-25,Ketorolac Tromethamine Injection,Injection,Current,,2018-03-23,2026-11-20,
+R1156,62332-600-25,Ketorolac Tromethamine Injection,Injection,Current,,2018-03-23,2026-11-20,
+R1157,62332-601-25,Ketorolac Tromethamine Injection,Injection,Current,,2018-03-23,2026-11-20,
+R1158,63323-032-00,Sodium Acetate Injection,Injection,Current,Other,2016-03-23,2026-12-08,
+R1159,63323-083-05,Sodium Bicarbonate Injection,Injection,Current,,2017-07-24,2026-12-08,
+R1160,63323-089-50,Sodium Bicarbonate Injection,Injection,Current,,2017-07-24,2026-12-08,
+R1161,63323-122-50,Methotrexate Sodium Injection,Injection,Current,,2023-03-13,2026-12-08,
+R1162,63323-123-10,Methotrexate Sodium Injection,Injection,Current,,2023-03-13,2026-12-08,
+R1163,63323-142-10,Ifosfamide Injection,Injection,To Be Discontinued,,2026-12-16,2026-12-16,2026-12-16
+R1164,63323-142-10,Ifosfamide Injection,Injection,Current,Demand increase for the drug,2026-06-12,2026-12-08,
+R1165,63323-161-01,Ketorolac Tromethamine Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1166,63323-162-01,Ketorolac Tromethamine Injection,Injection,Current,Delay in shipping of the drug,2018-03-23,2026-12-08,
+R1167,63323-162-02,Ketorolac Tromethamine Injection,Injection,Current,Delay in shipping of the drug,2018-03-23,2026-12-08,
+R1168,63323-165-01,Dexamethasone Sodium Phosphate Injection,Injection,Current,Demand increase for the drug,2019-02-08,2026-12-08,
+R1169,63323-165-05,Dexamethasone Sodium Phosphate Injection,Injection,Current,Demand increase for the drug,2019-02-08,2026-12-08,
+R1170,63323-165-30,Dexamethasone Sodium Phosphate Injection,Injection,Current,Demand increase for the drug,2019-02-08,2026-12-08,
+R1171,63323-172-60,Carboplatin Injection,Injection,Current,Delay in shipping of the drug,2023-04-28,2026-12-08,
+R1172,63323-178-76,Sterile Water Injection,Injection,Current,,2021-11-23,2026-12-08,
+R1173,63323-185-10,Sterile Water Injection,Injection,Current,Demand increase for the drug,2021-11-23,2026-12-08,
+R1174,63323-185-20,Sterile Water Injection,Injection,Current,,2021-11-23,2026-12-08,
+R1175,63323-185-50,Sterile Water Injection,Injection,Current,Demand increase for the drug,2021-11-23,2026-12-08,
+R1176,63323-201-02,Lidocaine Hydrochloride Injection,Injection,Current,Other,2012-02-22,2026-12-08,
+R1177,63323-201-10,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2012-02-22,2026-12-08,
+R1178,63323-202-02,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-08,
+R1179,63323-208-05,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2012-02-22,2026-12-08,
+R1180,63323-278-10,Vinblastine Sulfate Injection,Injection,Current,Other,2026-12-11,2026-12-11,
+R1181,63323-280-02,Furosemide Injection,Injection,Current,,2020-04-07,2026-12-08,
+R1182,63323-280-04,Furosemide Injection,Injection,Current,,2020-04-07,2026-12-08,
+R1183,63323-280-10,Furosemide Injection,Injection,Current,,2020-04-07,2026-12-08,
+R1184,63323-285-10,Ropivacaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-03-23,2026-12-08,
+R1185,63323-285-13,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1186,63323-285-20,Ropivacaine Hydrochloride Injection,Injection,Current,Other,2018-03-23,2026-12-08,
+R1187,63323-285-23,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1188,63323-285-61,Ropivacaine Hydrochloride Injection,Injection,Current,Other,2018-03-23,2026-12-08,
+R1189,63323-285-63,Ropivacaine Hydrochloride Injection,Injection,Current,Other,2018-03-23,2026-12-08,
+R1190,63323-285-64,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1191,63323-285-65,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1192,63323-286-00,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1193,63323-286-20,Ropivacaine Hydrochloride Injection,Injection,Current,Delay in shipping of the drug,2018-03-23,2026-12-08,
+R1194,63323-286-23,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1195,63323-286-31,Ropivacaine Hydrochloride Injection,Injection,Current,Delay in shipping of the drug,2018-03-23,2026-12-08,
+R1196,63323-286-35,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1197,63323-286-63,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1198,63323-287-20,Ropivacaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-03-23,2026-12-08,
+R1199,63323-287-21,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1200,63323-288-10,Ropivacaine Hydrochloride Injection,Injection,Current,Delay in shipping of the drug,2018-03-23,2026-12-08,
+R1201,63323-288-11,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1202,63323-288-20,Ropivacaine Hydrochloride Injection,Injection,Current,Delay in shipping of the drug,2018-03-23,2026-12-08,
+R1203,63323-288-21,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1204,63323-326-20,Cefepime Hydrochloride Injection,Injection,To Be Discontinued,,2026-02-10,2026-02-10,2026-02-10
+R1205,63323-340-20,Cefepime Hydrochloride Injection,Injection,To Be Discontinued,,2026-02-10,2026-02-10,2026-02-10
+R1206,63323-351-20,Rifampin Injection,Injection,Current,Other,2021-02-17,2026-12-08,
+R1207,63323-358-10,Caspofungin Acetate Injection,Injection,To Be Discontinued,,2026-01-12,2026-01-12,2026-01-12
+R1208,63323-411-10,Midazolam Hydrochloride Injection,Injection,Current,Delay in shipping of the drug,2020-04-02,2026-12-08,
+R1209,63323-411-12,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-08,
+R1210,63323-411-25,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-08,
+R1211,63323-412-02,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-08,
+R1212,63323-412-10,Midazolam Hydrochloride Injection,Injection,Current,Demand increase for the drug,2020-04-02,2026-12-08,
+R1213,63323-412-25,Midazolam Hydrochloride Injection,Injection,Current,,2020-04-02,2026-12-08,
+R1214,63323-413-10,Neostigmine Methylsulfate Injection,Injection,To Be Discontinued,,2026-01-12,2026-01-12,2026-01-12
+R1215,63323-421-02,Dexmedetomidine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2020-04-10,2026-12-08,
+R1216,63323-426-05,Rocuronium Bromide Injection,Injection,Current,Delay in shipping of the drug,2023-02-15,2026-12-08,
+R1217,63323-426-10,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-08,
+R1218,63323-451-01,Morphine Sulfate Injection,Injection,Current,,2017-10-31,2026-12-08,
+R1219,63323-452-01,Morphine Sulfate Injection,Injection,Current,,2017-10-31,2026-12-08,
+R1220,63323-454-01,Morphine Sulfate Injection,Injection,Current,,2017-10-31,2026-12-08,
+R1221,63323-455-01,Morphine Sulfate Injection,Injection,Current,Demand increase for the drug,2017-10-31,2026-12-08,
+R1222,63323-460-37,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-08,
+R1223,63323-461-57,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,Demand increase for the drug,2018-02-20,2026-12-08,
+R1224,63323-462-17,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-08,
+R1225,63323-462-31,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,Delay in shipping of the drug,2018-02-20,2026-12-08,
+R1226,63323-462-37,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,Other,2018-02-20,2026-12-08,
+R1227,63323-463-57,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-08,
+R1228,63323-464-17,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-08,
+R1229,63323-464-31,Bupivacaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-02-20,2026-12-08,
+R1230,63323-464-37,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-08,
+R1231,63323-465-57,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-08,
+R1232,63323-466-17,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-08,
+R1233,63323-466-31,Bupivacaine Hydrochloride Injection,Injection,Current,Delay in shipping of the drug,2018-02-20,2026-12-08,
+R1234,63323-466-37,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-08,
+R1235,63323-467-57,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-08,
+R1236,63323-468-17,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,Other,2018-02-20,2026-12-08,
+R1237,63323-468-37,"Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",Injection,Current,,2018-02-20,2026-12-08,
+R1238,63323-469-01,Haloperidol Decanoate Injection,Injection,To Be Discontinued,,2026-01-09,2026-01-09,2026-01-09
+R1239,63323-469-05,Haloperidol Decanoate Injection,Injection,To Be Discontinued,,2026-01-09,2026-01-09,2026-01-09
+R1240,63323-472-17,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-08,
+R1241,63323-472-37,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-12-08,
+R1242,63323-481-57,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Demand increase for the drug,2016-10-14,2026-12-08,
+R1243,63323-482-17,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Demand increase for the drug,2016-10-14,2026-12-08,
+R1244,63323-482-27,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,,2016-10-14,2026-12-08,
+R1245,63323-482-57,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2016-10-14,2026-12-08,
+R1246,63323-483-27,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,,2016-10-14,2026-12-08,
+R1247,63323-483-57,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2016-10-14,2026-12-08,
+R1248,63323-484-57,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2012-02-22,2026-12-08,
+R1249,63323-485-27,Lidocaine Hydrochloride Injection,Injection,Current,Other,2012-02-22,2026-12-08,
+R1250,63323-485-57,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2012-02-22,2026-12-08,
+R1251,63323-486-17,Lidocaine Hydrochloride Injection,Injection,Current,Other,2012-02-22,2026-12-08,
+R1252,63323-486-27,Lidocaine Hydrochloride Injection,Injection,Current,Other,2012-02-22,2026-12-08,
+R1253,63323-486-57,Lidocaine Hydrochloride Injection,Injection,Current,Other,2012-02-22,2026-12-08,
+R1254,63323-487-17,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,,2016-10-14,2026-12-08,
+R1255,63323-487-37,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,,2016-10-14,2026-12-08,
+R1256,63323-488-17,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2016-10-14,2026-12-08,
+R1257,63323-488-37,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,,2016-10-14,2026-12-08,
+R1258,63323-489-17,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2016-10-14,2026-12-08,
+R1259,63323-489-27,"Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",Injection,Current,Other,2016-10-14,2026-12-08,
+R1260,63323-491-57,Lidocaine Hydrochloride Injection,Injection,Current,Other,2012-02-22,2026-12-08,
+R1261,63323-492-27,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-08,
+R1262,63323-492-31,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2012-02-22,2026-12-08,
+R1263,63323-492-37,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-08,
+R1264,63323-492-57,Lidocaine Hydrochloride Injection,Injection,Current,Other,2012-02-22,2026-12-08,
+R1265,63323-493-91,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2012-02-22,2026-12-08,
+R1266,63323-493-97,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2012-02-22,2026-12-08,
+R1267,63323-494-05,Valproate Sodium Injection,Injection,Current,Demand increase for the drug,2020-12-30,2026-12-08,
+R1268,63323-495-07,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-08,
+R1269,63323-495-27,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-08,
+R1270,63323-496-97,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2012-02-22,2026-12-08,
+R1271,63323-506-01,Dexamethasone Sodium Phosphate Injection,Injection,Current,Demand increase for the drug,2019-02-08,2026-12-08,
+R1272,63323-516-10,Dexamethasone Sodium Phosphate Injection,Injection,Current,,2019-02-08,2026-12-08,
+R1273,63323-519-10,Heparin Sodium Injection,Injection,Current,Other,2017-11-14,2026-12-08,
+R1274,63323-519-77,Heparin Sodium Injection,Injection,Current,Other,2017-11-14,2026-12-08,
+R1275,63323-574-86,Icatibant Acetate Injection,Injection,To Be Discontinued,,2026-05-07,2026-05-07,2026-05-07
+R1276,63323-574-93,Icatibant Acetate Injection,Injection,To Be Discontinued,,2026-05-07,2026-05-07,2026-05-07
+R1277,63323-578-01,Glycopyrrolate Injection,Injection,To Be Discontinued,,2026-07-30,2026-07-30,2026-07-30
+R1278,63323-578-02,Glycopyrrolate Injection,Injection,To Be Discontinued,,2026-07-30,2026-07-30,2026-07-30
+R1279,63323-578-05,Glycopyrrolate Injection,Injection,To Be Discontinued,,2026-07-30,2026-07-30,2026-07-30
+R1280,63323-580-20,Atropine Sulfate Injection,Injection,Current,Other,2012-01-01,2026-12-08,
+R1281,63323-604-01,Propranolol Hydrochloride Injection,Injection,Current,,2023-10-31,2026-12-08,
+R1282,63323-637-10,Arsenic Trioxide Injection,Injection,To Be Discontinued,,2026-09-21,2026-09-21,2026-09-21
+R1283,63323-671-00,Dexmedetomidine Hydrochloride Injection,Injection,Current,Delay in shipping of the drug,2020-04-10,2026-12-08,
+R1284,63323-671-20,Dexmedetomidine Hydrochloride Injection,Injection,Current,Other,2020-04-10,2026-12-08,
+R1285,63323-671-50,Dexmedetomidine Hydrochloride Injection,Injection,Current,Delay in shipping of the drug,2020-04-10,2026-12-08,
+R1286,63323-715-05,Fulvestrant Injection,Injection,To Be Discontinued,,2026-08-14,2026-08-14,2026-08-14
+R1287,63323-723-03,Remifentanil Hydrochloride Injection,Injection,Current,Delay in shipping of the drug,2022-06-28,2026-12-08,
+R1288,63323-724-05,Remifentanil Hydrochloride Injection,Injection,Current,,2022-06-28,2026-12-08,
+R1289,63323-725-10,Remifentanil Hydrochloride Injection,Injection,Current,,2022-06-28,2026-12-08,
+R1290,63323-750-10,Oxaliplatin Injection,Injection,To Be Discontinued,,2026-02-25,2026-02-25,2026-02-25
+R1291,63323-750-20,Oxaliplatin Injection,Injection,To Be Discontinued,,2026-02-25,2026-02-25,2026-02-25
+R1292,63323-760-20,Melphalan Hydrochloride Injection,Injection,To Be Discontinued,,2026-09-16,2026-09-16,2026-09-16
+R1293,63323-771-39,Azacitidine Injection,Injection,Current,Discontinuation of the manufacture of the drug,2020-12-18,2026-12-08,
+R1294,63323-806-01,Fentanyl Citrate Injection,Injection,Current,,2012-01-01,2026-12-08,
+R1295,63323-806-02,Fentanyl Citrate Injection,Injection,Current,,2012-01-01,2026-12-08,
+R1296,63323-806-05,Fentanyl Citrate Injection,Injection,Current,,2012-01-01,2026-12-08,
+R1297,63323-806-20,Fentanyl Citrate Injection,Injection,Current,Other,2012-01-01,2026-12-08,
+R1298,63323-806-50,Fentanyl Citrate Injection,Injection,Current,Other,2012-01-01,2026-12-08,
+R1299,63323-808-11,Fentanyl Citrate Injection,Injection,Current,,2012-01-01,2026-12-08,
+R1300,63323-824-74,Dextrose Monohydrate 10% Injection,Injection,Current,Demand increase for the drug,2022-03-01,2026-12-08,
+R1301,63323-824-75,Dextrose Monohydrate 10% Injection,Injection,Current,,2022-03-01,2026-12-08,
+R1302,63323-824-76,Dextrose Monohydrate 10% Injection,Injection,Current,Demand increase for the drug,2022-03-01,2026-12-08,
+R1303,63323-851-10,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-10-31,2026-12-08,
+R1304,63323-851-15,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-10-31,2026-12-08,
+R1305,63323-851-50,Hydromorphone Hydrochloride Injection,Injection,Current,Other,2017-10-31,2026-12-08,
+R1306,63323-852-25,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-10-31,2026-12-08,
+R1307,63323-853-25,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-10-31,2026-12-08,
+R1308,63323-854-10,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-11-01,2026-12-08,
+R1309,63323-943-10,Succinylcholine Chloride Injection,Injection,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R1310,63323-970-02,Benztropine Mesylate Injection,Injection,To Be Discontinued,,2026-01-27,2026-01-27,2026-01-27
+R1311,63323-972-10,Fosaprepitant Dimeglumine Injection,Injection,To Be Discontinued,,2026-04-08,2026-04-08,2026-04-08
+R1312,63459-390-08,"Bendamustine Hydrochloride Injection, Solution",Injection,To Be Discontinued,,2026-07-23,2026-07-23,2026-07-23
+R1313,63481-025-09,Frovatriptan Succinate Tablet,Tablet,To Be Discontinued,,2026-02-24,2026-02-24,2026-02-24
+R1314,64253-020-30,Sterile Water Injection,Injection,Current,,2021-11-23,2026-12-01,
+R1315,64253-400-91,Atropine Sulfate Injection,Injection,Current,,2012-01-01,2026-12-01,
+R1316,64380-844-06,Ursodiol Capsule,Capsule,To Be Discontinued,,2026-04-06,2026-04-06,2026-04-06
+R1317,64764-805-10,Ramelteon Tablet,Tablet,To Be Discontinued,,2026-03-19,2026-03-19,2026-03-19
+R1318,64764-805-30,Ramelteon Tablet,Tablet,To Be Discontinued,,2026-03-19,2026-03-19,2026-03-19
+R1319,64850-500-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-02,
+R1320,64850-501-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-02,
+R1321,64850-502-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-02,
+R1322,64850-503-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-02,
+R1323,64850-504-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-02,
+R1324,64850-505-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-02,
+R1325,64850-506-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2023-08-15,2026-12-02,
+R1326,64850-550-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-12-02,
+R1327,64850-551-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-12-02,
+R1328,64850-552-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-12-02,
+R1329,64850-553-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-12-02,
+R1330,64850-554-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-12-02,
+R1331,64850-555-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-12-02,
+R1332,64850-556-01,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,Shortage of an active ingredient,2023-07-14,2026-12-02,
+R1333,64980-642-03,Albuterol Sulfate Solution,Solution,Resolved,,2022-10-25,2026-08-27,
+R1334,65162-023-09,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-10-06,
+R1335,65162-024-09,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-10-06,
+R1336,65162-025-09,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-10-06,
+R1337,65162-026-09,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-10-06,
+R1338,65162-027-09,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-10-06,
+R1339,65162-028-09,Lisdexamfetamine Dimesylate Capsule,Capsule,Current,,2023-07-14,2026-10-06,
+R1340,65219-065-05,Rocuronium Bromide Injection,Injection,Current,Delay in shipping of the drug,2023-02-15,2026-12-08,
+R1341,65219-080-05,Gadoterate Meglumine Injection,Injection,To Be Discontinued,,2026-06-30,2026-06-30,2026-06-30
+R1342,65219-080-05,Gadoterate Meglumine Injection,Injection,To Be Discontinued,,2026-05-21,2026-05-21,2026-05-21
+R1343,65219-082-10,Gadoterate Meglumine Injection,Injection,To Be Discontinued,,2026-06-30,2026-06-30,2026-06-30
+R1344,65219-082-10,Gadoterate Meglumine Injection,Injection,To Be Discontinued,,2026-05-21,2026-05-21,2026-05-21
+R1345,65219-084-15,Gadoterate Meglumine Injection,Injection,To Be Discontinued,,2026-06-30,2026-06-30,2026-06-30
+R1346,65219-084-15,Gadoterate Meglumine Injection,Injection,To Be Discontinued,,2026-05-21,2026-05-21,2026-05-21
+R1347,65219-086-20,Gadoterate Meglumine Injection,Injection,To Be Discontinued,,2026-06-30,2026-06-30,2026-06-30
+R1348,65219-086-20,Gadoterate Meglumine Injection,Injection,To Be Discontinued,,2026-05-21,2026-05-21,2026-05-21
+R1349,65219-258-10,"Potassium Chloride, Sodium Chloride, Calcium Chloride, and Magnesium Chloride Injection, Solution",Injection,To Be Discontinued,,2026-08-31,2026-08-31,2026-08-31
+R1350,65219-281-02,Gadobutrol Injection,Injection,To Be Discontinued,,2026-06-30,2026-06-30,2026-06-30
+R1351,65219-281-07,Gadobutrol Injection,Injection,To Be Discontinued,,2026-06-30,2026-06-30,2026-06-30
+R1352,65219-281-10,Gadobutrol Injection,Injection,To Be Discontinued,,2026-06-30,2026-06-30,2026-06-30
+R1353,65219-281-15,Gadobutrol Injection,Injection,To Be Discontinued,,2026-06-30,2026-06-30,2026-06-30
+R1354,65219-284-12,Plerixafor Injection,Injection,To Be Discontinued,,2026-03-13,2026-03-13,2026-03-13
+R1355,65219-368-02,Lorazepam Injection,Injection,Current,Demand increase for the drug,2018-05-03,2026-12-08,
+R1356,65219-434-20,Piperacillin and Tazobactam Injection,Injection,To Be Discontinued,,2026-01-20,2026-01-20,2026-01-20
+R1357,65219-442-05,Rocuronium Bromide Injection,Injection,Current,Delay in shipping of the drug,2023-02-15,2026-12-08,
+R1358,65219-444-10,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-08,
+R1359,65219-445-10,Etomidate Injection,Injection,Current,,2022-10-05,2026-06-16,
+R1360,65219-447-20,Etomidate Injection,Injection,Current,,2022-10-05,2026-06-16,
+R1361,65219-456-60,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-08,
+R1362,65219-458-30,Dextrose Monohydrate 5% Injection,Injection,Current,Demand increase for the drug,2022-02-14,2026-12-08,
+R1363,65219-460-20,Dextrose Monohydrate 5% Injection,Injection,Current,Demand increase for the drug,2022-02-14,2026-12-08,
+R1364,65219-462-10,Dextrose Monohydrate 5% Injection,Injection,Current,Demand increase for the drug,2022-02-14,2026-12-08,
+R1365,65219-464-50,Dextrose Monohydrate 5% Injection,Injection,Current,,2022-02-14,2026-12-08,
+R1366,65219-570-04,Bumetanide Injection,Injection,Resolved,,2018-01-31,2026-09-30,
+R1367,65219-572-10,Bumetanide Injection,Injection,Resolved,,2018-01-31,2026-09-30,
+R1368,65219-632-10,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1369,65219-632-20,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-12-08,
+R1370,65219-801-01,Glycopyrrolate Injection,Injection,To Be Discontinued,,2026-07-30,2026-07-30,2026-07-30
+R1371,65282-1605-1,Lidocaine Hydrochloride Injection,Injection,Current,Other,2018-06-14,2026-10-08,
+R1372,65649-311-12,Chlorothiazide Oral Suspension,Oral Suspension,To Be Discontinued,,2026-02-10,2026-02-10,2026-02-10
+R1373,65649-400-01,"Polyethylene glycol 3350, Sodium Ascorbate, Sodium Sulfate Anhydrous, Ascorbic Acid, Sodium Chloride, and Potassium Chloride Oral Solution",Oral Solution,To Be Discontinued,,2026-08-13,2026-08-13,2026-08-13
+R1374,65862-161-90,Quinapril/Hydrochlorothiazide Tablet,Tablet,Current,Discontinuation of the manufacture of the drug,2023-01-19,2026-11-04,
+R1375,65862-162-90,Quinapril/Hydrochlorothiazide Tablet,Tablet,Current,Discontinuation of the manufacture of the drug,2023-01-19,2026-11-04,
+R1376,65862-163-90,Quinapril/Hydrochlorothiazide Tablet,Tablet,Current,Discontinuation of the manufacture of the drug,2023-01-19,2026-11-04,
+R1377,65862-617-90,Quinapril Hydrochloride Tablet,Tablet,Current,Discontinuation of the manufacture of the drug,2023-01-19,2026-11-04,
+R1378,65862-618-90,Quinapril Hydrochloride Tablet,Tablet,Current,Discontinuation of the manufacture of the drug,2023-01-19,2026-11-04,
+R1379,65862-618-90,Quinapril Hydrochloride Tablet,Tablet,Current,Discontinuation of the manufacture of the drug,2023-01-19,2026-11-04,
+R1380,65862-620-90,Quinapril Hydrochloride Tablet,Tablet,Current,Discontinuation of the manufacture of the drug,2023-01-19,2026-11-04,
+R1381,66220-160-10,Conivaptan Hydrochloride Injection,Injection,Current,Delay in shipping of the drug,2022-03-14,2026-12-03,
+R1382,66302-467-60,Tadalafil Tablet,Tablet,To Be Discontinued,,2026-11-05,2026-11-05,2026-11-05
+R1383,66758-087-70,Ciprofloxacin Hydrochloride and Hydrocortisone Otic Suspension/Drops,,To Be Discontinued,,2026-10-30,2026-10-30,2026-10-30
+R1384,66758-211-31,"Fluvastatin Sodium Tablet, Extended Release",Tablet,To Be Discontinued,,2026-01-27,2026-01-27,2026-01-27
+R1385,66794-160-02,Morphine Sulfate Injection,Injection,Current,Demand increase for the drug,2017-10-31,2026-12-11,
+R1386,66794-162-02,Morphine Sulfate Injection,Injection,Current,Demand increase for the drug,2017-10-31,2026-12-11,
+R1387,66794-228-41,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-11,
+R1388,66794-229-41,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-11,
+R1389,66794-230-42,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-10,
+R1390,67457-228-05,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-04,
+R1391,67457-228-10,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-12-04,
+R1392,67457-251-02,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-04,
+R1393,67457-386-81,Mycophenolate Mofetil Injectable,,To Be Discontinued,,2026-11-24,2026-11-24,2026-11-24
+R1394,67457-420-10,Dexamethasone Sodium Phosphate Injection,Injection,Current,,2019-02-08,2026-12-04,
+R1395,67457-421-30,Dexamethasone Sodium Phosphate Injection,Injection,Current,,2019-02-08,2026-12-04,
+R1396,67457-422-54,Dexamethasone Sodium Phosphate Injection,Injection,Current,,2019-02-08,2026-12-04,
+R1397,67457-423-12,Dexamethasone Sodium Phosphate Injection,Injection,Current,,2019-02-08,2026-12-04,
+R1398,67457-445-60,Rifampin Injection,Injection,Current,Demand increase for the drug,2021-02-17,2026-12-04,
+R1399,67457-902-10,Etomidate Injection,Injection,Current,,2022-10-05,2026-12-04,
+R1400,67457-903-20,Etomidate Injection,Injection,Current,,2022-10-05,2026-12-04,
+R1401,67457-924-50,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-04,
+R1402,67457-925-10,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-12-04,
+R1403,67457-957-99,Iron Sucrose Injection,Injection,To Be Discontinued,,2026-05-21,2026-05-21,2026-05-21
+R1404,67979-001-01,Valrubicin Solution,Solution,To Be Discontinued,,2026-11-13,2026-11-13,2026-11-13
+R1405,68001-313-56,Azacitidine Injection,Injection,Current,Other,2020-12-22,2026-12-01,
+R1406,68001-573-41,Decitabine Injection,Injection,To Be Discontinued,,2026-02-20,2026-02-20,2026-02-20
+R1407,68025-084-30,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-02,
+R1408,68025-088-30,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-02,
+R1409,68025-089-30,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-02,
+R1410,68025-095-10,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Discontinuation of the manufacture of the drug,2023-07-26,2026-12-02,
+R1411,68025-095-30,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-02,
+R1412,68025-096-10,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-02,
+R1413,68025-096-30,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-02,
+R1414,68025-097-10,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Discontinuation of the manufacture of the drug,2023-07-26,2026-12-02,
+R1415,68025-097-30,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-02,
+R1416,68025-098-10,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,Discontinuation of the manufacture of the drug,2023-07-26,2026-12-02,
+R1417,68025-098-30,"Methylphenidate Hydrochloride Tablet, Extended Release",Tablet,Current,,2023-07-26,2026-12-02,
+R1418,68118-100-01,"Streptozocin Powder, For Solution","Powder, For Solution",Current,,2022-07-12,2026-09-16,
+R1419,68180-554-09,Quinapril Hydrochloride Tablet,Tablet,Current,Requirements related to complying with good manufacturing practices,2023-01-19,2026-10-13,
+R1420,68180-556-09,Quinapril Hydrochloride Tablet,Tablet,Current,Requirements related to complying with good manufacturing practices,2023-01-19,2026-10-13,
+R1421,68180-557-09,Quinapril Hydrochloride Tablet,Tablet,Current,Requirements related to complying with good manufacturing practices,2023-01-19,2026-10-13,
+R1422,68180-558-09,Quinapril Hydrochloride Tablet,Tablet,Current,Requirements related to complying with good manufacturing practices,2023-01-19,2026-10-13,
+R1423,68180-658-06,Rifampin Capsule,Capsule,Current,,2021-12-22,2026-10-13,
+R1424,68180-659-06,Rifampin Capsule,Capsule,Current,,2021-12-22,2026-10-13,
+R1425,68180-659-07,Rifampin Capsule,Capsule,Current,,2021-12-22,2026-10-13,
+R1426,68968-0205-3,Dextroamphetamine Transdermal System,Transdermal System,Current,Shortage of an active ingredient,2026-12-15,2026-12-15,
+R1427,68968-0210-3,Dextroamphetamine Transdermal System,Transdermal System,Current,Shortage of an active ingredient,2026-12-15,2026-12-15,
+R1428,68968-0215-3,Dextroamphetamine Transdermal System,Transdermal System,Current,Shortage of an active ingredient,2026-12-15,2026-12-15,
+R1429,68968-0220-3,Dextroamphetamine Transdermal System,Transdermal System,Current,Shortage of an active ingredient,2026-12-15,2026-12-15,
+R1430,69238-1247-3,"Donepezil Hydrochloride; Memantine Hydrochloride Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2026-06-15,2026-06-15,2026-06-15
+R1431,69238-1248-3,"Donepezil Hydrochloride; Memantine Hydrochloride Capsule, Extended Release","Capsule, Extended Release",To Be Discontinued,,2026-06-15,2026-06-15,2026-06-15
+R1432,69238-1627-6,Dapsone Gel,Gel,To Be Discontinued,,2026-03-27,2026-03-27,2026-03-27
+R1433,69238-2391-1,Sodium Oxybate Solution,Solution,To Be Discontinued,,2025-12-29,2025-12-29,2025-12-29
+R1434,69238-2512-9,Nitrofurantoin Oral Suspension,Oral Suspension,To Be Discontinued,,2026-04-10,2026-04-10,2026-04-10
+R1435,69339-364-05,Carboplatin Injection,Injection,Current,,2023-04-28,2026-10-20,
+R1436,69339-365-15,Carboplatin Injection,Injection,Current,,2023-04-28,2026-10-20,
+R1437,69339-366-45,Carboplatin Injection,Injection,Current,,2023-04-28,2026-10-20,
+R1438,69339-367-60,Carboplatin Injection,Injection,Current,,2023-04-28,2026-10-20,
+R1439,69489-721-05,Sulconazole Nitrate Solution,Solution,To Be Discontinued,,2026-05-08,2026-05-08,2026-05-08
+R1440,69489-721-30,Sulconazole Nitrate Solution,Solution,To Be Discontinued,,2026-05-08,2026-05-08,2026-05-08
+R1441,69784-200-96,Cromolyn Sodium Concentrate,Concentrate,Current,Other,2023-11-03,2026-12-03,
+R1442,69918-501-05,Desmopressin Acetate Spray,Spray,Current,Requirements related to complying with good manufacturing practices,2021-03-12,2026-05-01,
+R1443,69945-094-20,Technetium TC-99M Pyrophosphate Kit Injection,Injection,Current,Shortage of an active ingredient,2023-12-27,2026-12-01,
+R1444,70010-111-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R1445,70010-112-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Other,2022-10-12,2026-12-01,
+R1446,70010-113-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R1447,70010-114-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Other,2022-10-12,2026-12-01,
+R1448,70010-115-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R1449,70010-116-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R1450,70010-117-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,,2022-10-12,2026-12-01,
+R1451,70069-021-25,Dexamethasone Sodium Phosphate Injection,Injection,Current,,2019-02-08,2026-10-27,
+R1452,70069-025-10,Dexamethasone Sodium Phosphate Injection,Injection,Current,,2019-02-08,2026-10-27,
+R1453,70069-047-25,Sodium Acetate Injection,Injection,Current,,2016-02-03,2026-10-27,
+R1454,70069-048-20,Sodium Acetate Injection,Injection,Current,,2016-02-03,2026-10-27,
+R1455,70069-061-10,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-10-27,
+R1456,70069-061-25,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-10-27,
+R1457,70069-062-10,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-10-27,
+R1458,70069-062-25,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-10-27,
+R1459,70069-063-25,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-10-27,
+R1460,70069-064-01,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-10-27,
+R1461,70069-064-10,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-10-27,
+R1462,70069-064-25,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-10-27,
+R1463,70069-067-10,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-10-27,
+R1464,70069-067-25,Ropivacaine Hydrochloride Injection,Injection,Current,,2018-03-23,2026-10-27,
+R1465,70069-481-10,Atropine Sulfate Injection,Injection,Current,,2012-01-01,2026-10-27,
+R1466,70069-631-25,Atropine Sulfate Injection,Injection,Current,,2012-01-01,2026-10-27,
+R1467,70069-641-25,Atropine Sulfate Injection,Injection,Current,,2012-01-01,2026-10-27,
+R1468,70069-752-01,Bupivacaine Hydrochloride Injection,Injection,Current,Other,2018-02-20,2026-10-27,
+R1469,70069-752-10,Bupivacaine Hydrochloride Injection,Injection,Current,Other,2018-02-20,2026-10-27,
+R1470,70069-752-25,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-10-27,
+R1471,70069-753-01,Bupivacaine Hydrochloride Injection,Injection,Current,Other,2018-02-20,2026-10-27,
+R1472,70069-753-10,Bupivacaine Hydrochloride Injection,Injection,Current,Other,2018-02-20,2026-10-27,
+R1473,70069-753-25,Bupivacaine Hydrochloride Injection,Injection,Current,Other,2018-02-20,2026-10-27,
+R1474,70069-758-04,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-10-27,
+R1475,70069-759-04,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-10-27,
+R1476,70121-1388-1,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-10-05,
+R1477,70121-1388-8,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-10-06,
+R1478,70121-1389-1,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-10-05,
+R1479,70121-1389-7,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-10-06,
+R1480,70121-1573-1,Methylprednisolone Acetate Injection,Injection,Current,Other,2021-12-15,2026-10-06,
+R1481,70121-1573-5,Methylprednisolone Acetate Injection,Injection,Current,,2021-12-15,2026-10-06,
+R1482,70121-1574-1,Methylprednisolone Acetate Injection,Injection,Current,,2021-12-15,2026-10-06,
+R1483,70121-1574-5,Methylprednisolone Acetate Injection,Injection,Current,,2021-12-15,2026-10-06,
+R1484,70121-2537-6,Leuprolide Acetate Injection,Injection,To Be Discontinued,,2026-10-20,2026-10-20,2026-10-20
+R1485,70370-5025-1,Crinecerfont Capsule,Capsule,To Be Discontinued,,2026-04-28,2026-04-28,2026-04-28
+R1486,70436-203-80,Dobutamine Hydrochloride Injection,Injection,Current,,2017-11-06,2026-12-02,
+R1487,70726-0303-1,Riluzole Oral Suspension,Oral Suspension,Resolved,,2024-01-26,2026-12-11,
+R1488,71225-126-05,Dexmedetomidine Hydrochloride Injection,Injection,To Be Discontinued,,2026-06-05,2026-06-05,2026-06-05
+R1489,71225-126-06,Dexmedetomidine Hydrochloride Injection,Injection,To Be Discontinued,,2026-06-05,2026-06-05,2026-06-05
+R1490,71288-115-30,Azacitidine Injection,Injection,Current,,2020-12-18,2026-08-27,
+R1491,71288-203-05,Furosemide Injection,Injection,Current,,2020-04-07,2026-08-27,
+R1492,71288-203-11,Furosemide Injection,Injection,Current,,2020-04-07,2026-08-27,
+R1493,71288-205-03,Furosemide Injection,Injection,Current,,2020-04-07,2026-08-27,
+R1494,71288-505-03,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2021-04-10,2026-08-27,
+R1495,71288-563-84,Liraglutide Injection,Injection,Current,,2023-07-18,2026-08-27,
+R1496,71288-563-85,Liraglutide Injection,Injection,Current,,2023-07-18,2026-08-27,
+R1497,71288-700-06,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-08-27,
+R1498,71288-718-11,Rocuronium Bromide Injection,Injection,Current,,2023-02-15,2026-08-27,
+R1499,71288-722-32,Bupivacaine Hydrochloride Injection,Injection,Current,Discontinuation of the manufacture of the drug,2018-02-20,2026-05-05,
+R1500,71288-722-32,Bupivacaine Hydrochloride Injection,Injection,To Be Discontinued,,2026-05-05,2026-05-05,2026-05-05
+R1501,71288-723-52,Bupivacaine Hydrochloride Injection,Injection,Current,Discontinuation of the manufacture of the drug,2018-02-20,2026-05-05,
+R1502,71288-723-52,Bupivacaine Hydrochloride Injection,Injection,To Be Discontinued,,2026-05-05,2026-05-05,2026-05-05
+R1503,71288-725-32,Bupivacaine Hydrochloride Injection,Injection,Current,Discontinuation of the manufacture of the drug,2018-02-20,2026-05-05,
+R1504,71288-725-32,Bupivacaine Hydrochloride Injection,Injection,To Be Discontinued,,2026-05-05,2026-05-05,2026-05-05
+R1505,71288-726-52,Bupivacaine Hydrochloride Injection,Injection,Current,Discontinuation of the manufacture of the drug,2018-02-20,2026-05-05,
+R1506,71288-726-52,Bupivacaine Hydrochloride Injection,Injection,To Be Discontinued,,2026-05-05,2026-05-05,2026-05-05
+R1507,71288-728-32,Bupivacaine Hydrochloride Injection,Injection,Current,Discontinuation of the manufacture of the drug,2018-02-20,2026-05-05,
+R1508,71288-728-32,Bupivacaine Hydrochloride Injection,Injection,To Be Discontinued,,2026-05-05,2026-05-05,2026-05-05
+R1509,71357-002-10,Sodium Acetate Injection,Injection,Current,,2016-02-03,2026-12-01,
+R1510,71357-007-10,Sodium Acetate Injection,Injection,Current,,2016-03-23,2026-12-01,
+R1511,71357-008-10,Sodium Acetate Injection,Injection,Current,,2016-03-23,2026-12-01,
+R1512,71357-009-10,Sodium Acetate Injection,Injection,Current,Other,2016-02-03,2026-12-01,
+R1513,72078-034-01,Remifentanil Hydrochloride Injection,Injection,Current,,2022-06-28,2026-12-04,
+R1514,72078-035-02,Remifentanil Hydrochloride Injection,Injection,Current,,2022-06-28,2026-12-04,
+R1515,72078-036-05,Remifentanil Hydrochloride Injection,Injection,Current,,2022-06-28,2026-12-04,
+R1516,72143-321-30,Sulconazole Nitrate Solution,Solution,To Be Discontinued,,2026-05-08,2026-05-08,2026-05-08
+R1517,72205-101-01,Bumetanide Injection,Injection,Resolved,,2017-12-13,2026-09-30,
+R1518,72205-101-07,Bumetanide Injection,Injection,Resolved,,2017-12-13,2026-09-30,
+R1519,72205-102-01,Bumetanide Injection,Injection,Resolved,,2017-12-13,2026-09-30,
+R1520,72205-102-07,Bumetanide Injection,Injection,Resolved,,2017-12-13,2026-09-30,
+R1521,72205-132-91,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-09-16,
+R1522,72205-133-91,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-09-16,
+R1523,72205-134-91,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-09-16,
+R1524,72205-135-91,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-09-16,
+R1525,72205-136-91,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-09-16,
+R1526,72205-137-91,"Lisdexamfetamine Dimesylate Tablet, Chewable","Tablet, Chewable",Current,,2023-07-14,2026-09-16,
+R1527,72266-118-25,Ketorolac Tromethamine Injection,Injection,Current,,2018-06-06,2026-12-10,
+R1528,72266-119-25,Ketorolac Tromethamine Injection,Injection,Current,,2018-06-06,2026-12-10,
+R1529,72266-146-10,Etomidate Injection,Injection,Current,,2022-10-05,2026-12-10,
+R1530,72266-147-10,Etomidate Injection,Injection,Current,,2022-10-05,2026-12-10,
+R1531,72266-263-10,Bupivacaine Hydrochloride Injection,Injection,Current,,2018-02-20,2026-09-18,
+R1532,72336-032-01,Isocarboxazid Tablet,Tablet,Current,Other,2026-04-16,2026-08-06,
+R1533,72485-201-01,Azacitidine Injection,Injection,Current,Other,2020-12-18,2026-06-08,
+R1534,72485-508-10,Etomidate Injection,Injection,Current,,2022-10-05,2026-06-16,
+R1535,72485-509-10,Etomidate Injection,Injection,Current,,2022-10-05,2026-06-16,
+R1536,72516-011-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-12-01,
+R1537,72516-012-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-12-01,
+R1538,72516-013-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-12-01,
+R1539,72516-014-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-12-01,
+R1540,72516-016-01,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Tablet,Current,Shortage of an active ingredient,2022-10-12,2026-12-01,
+R1541,72572-029-10,Vancomycin Hydrochloride Injection,Injection,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R1542,72572-074-24,Clindamycin Phosphate Injection,Injection,Current,,2023-03-21,2026-12-11,
+R1543,72572-076-24,Clindamycin Phosphate Injection,Injection,Current,,2023-03-21,2026-12-11,
+R1544,72572-105-01,Vancomycin Hydrochloride Injection,Injection,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R1545,72572-127-10,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-10-15,
+R1546,72572-128-08,Dexmedetomidine Hydrochloride Injection,Injection,Current,,2020-04-10,2026-10-15,
+R1547,72572-160-10,Etomidate Injection,Injection,Current,,2022-10-05,2026-12-14,
+R1548,72572-161-10,Etomidate Injection,Injection,Current,,2022-10-05,2026-12-14,
+R1549,72572-207-01,Vancomycin Hydrochloride Injection,Injection,To Be Discontinued,,2026-12-03,2026-12-03,2026-12-03
+R1550,72607-100-00,Tazemetostat Hydrobromide Tablet,Tablet,To Be Discontinued,,2026-03-27,2026-03-27,2026-03-27
+R1551,72888-152-00,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1552,72888-152-01,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1553,72888-152-05,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1554,72888-152-30,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1555,72888-153-00,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1556,72888-153-01,Clonazepam Tablet,Tablet,Resolved,,2023-03-27,2026-11-04,
+R1557,72888-153-05,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1558,72888-153-30,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1559,72888-154-01,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1560,72888-154-05,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1561,72888-154-30,Clonazepam Tablet,Tablet,Resolved,,2023-03-10,2026-11-04,
+R1562,73293-0001-2,Lidocaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-07-14,2026-11-02,
+R1563,73293-0002-2,Bupivacaine Hydrochloride Injection,Injection,Current,Demand increase for the drug,2018-02-20,2026-11-02,
+R1564,75987-050-06,Glycerol Phenylbutyrate Oral Liquid,,To Be Discontinued,,2026-09-01,2026-09-01,2026-09-01
+R1565,75987-050-07,Glycerol Phenylbutyrate Oral Liquid,,To Be Discontinued,,2026-09-01,2026-09-01,2026-09-01
+R1566,76045-004-11,Morphine Sulfate Injection,Injection,Current,Other,2017-10-31,2026-12-08,
+R1567,76045-005-11,Morphine Sulfate Injection,Injection,Current,Other,2017-10-31,2026-12-08,
+R1568,76045-009-06,Hydromorphone Hydrochloride Injection,Injection,Current,Other,2017-10-31,2026-12-08,
+R1569,76045-009-11,Hydromorphone Hydrochloride Injection,Injection,Current,Other,2017-10-31,2026-12-08,
+R1570,76045-010-11,Hydromorphone Hydrochloride Injection,Injection,Current,Other,2017-11-01,2026-12-08,
+R1571,76045-0210-10,Dexamethasone Sodium Phosphate Injection,Injection,Current,,2019-02-08,2026-12-08,
+R1572,76045-0212-10,Dexamethasone Sodium Phosphate Injection,Injection,Current,Demand increase for the drug,2019-02-08,2026-12-08,
+R1573,76045-104-10,Ketorolac Tromethamine Injection,Injection,Current,Other,2018-03-23,2026-12-08,
+R1574,76045-105-20,Ketorolac Tromethamine Injection,Injection,Current,Other,2018-03-23,2026-12-08,
+R1575,76045-107-10,Ketorolac Tromethamine Injection,Injection,Current,Other,2018-03-23,2026-12-08,
+R1576,76045-121-11,Hydromorphone Hydrochloride Injection,Injection,Current,,2017-11-01,2026-12-08,
+R1577,76045-210-10,Dexamethasone Sodium Phosphate Injection,Injection,Current,,2019-02-08,2026-12-08,
+R1578,76045-211-20,Midazolam Hydrochloride Injection,Injection,Current,Demand increase for the drug,2020-04-02,2026-12-08,
+R1579,76045-212-10,Dexamethasone Sodium Phosphate Injection,Injection,Current,Demand increase for the drug,2019-02-08,2026-12-08,
+R1580,76204-025-96,Cromolyn Sodium Concentrate,Concentrate,Current,Other,2023-11-03,2026-12-03,
+R1581,76204-027-01,Albuterol Sulfate Solution,Solution,Resolved,,2022-10-25,2026-08-27,
+R1582,76329-1912-1,Morphine Sulfate Injection,Injection,Current,,2018-12-06,2026-11-06,
+R1583,76329-3302-1,Dextrose Monohydrate 50% Injection,Injection,Current,Demand increase for the drug,2022-01-13,2026-11-06,
+R1584,76329-3340-1,Atropine Sulfate Injection,Injection,Current,,2020-01-01,2026-11-06,
+R1585,76329-3352-1,Sodium Bicarbonate Injection,Injection,Current,Demand increase for the drug,2017-03-01,2026-11-06,
+R1586,76329-3390-1,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-11-06,
+R1587,76329-8261-1,Lorazepam Injection,Injection,Current,,2018-05-03,2026-11-06,
+R1588,81298-7620-3,Sodium Bicarbonate Injection,Injection,Current,,2017-03-01,2026-12-03,
+R1589,81665-104-96,Cromolyn Sodium Concentrate,Concentrate,Current,,2023-11-03,2026-12-03,
+R1590,82154-0449-1,Peginterferon alfa-2a Injection,Injection,Resolved,,2025-01-24,2026-08-27,
+R1591,82154-0451-4,Peginterferon alfa-2a Injection,Injection,Resolved,,2025-01-24,2026-08-27,
+R1592,82667-800-01,Triamcinolone Acetonide Injection,Injection,Resolved,,2021-09-27,2026-07-31,
+R1593,83301-0080-2,Bumetanide Injection,Injection,Resolved,,2017-12-13,2026-09-30,
+R1594,83301-0081-2,Bumetanide Injection,Injection,Resolved,,2017-12-13,2026-09-30,
+R1595,83634-600-02,Dexmedetomidine Hydrochloride Injection,Injection,Current,Discontinuation of the manufacture of the drug,2020-04-10,2026-10-14,
+R1596,83634-600-02,Dexmedetomidine Hydrochloride Injection,Injection,To Be Discontinued,,2026-10-14,2026-10-14,2026-10-14
+R1597,83634-651-10,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R1598,83634-651-20,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R1599,83634-651-50,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R1600,83634-653-02,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R1601,83634-653-05,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R1602,83634-653-30,Lidocaine Hydrochloride Injection,Injection,Current,,2012-02-22,2026-12-07,
+R1603,83831-141-08,Carboplatin Injection,Injection,Current,,2023-04-28,2026-11-16,
+R1604,83831-142-50,Carboplatin Injection,Injection,Current,,2023-04-28,2026-11-16,
+R1605,84383-110-01,Penicillin G Benzathine Injection,Injection,Current,,2023-04-26,2026-12-16,

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/provenance.schema.json",
+  "activities": [
+    {
+      "id": "act-retrieve-01",
+      "activity_type": "retrieval",
+      "run_id": "openFDA drug enforcement",
+      "started_at": "2026-12-17T07:09:44+00:00",
+      "ended_at": "2026-12-17T07:09:44+00:00",
+      "code": {
+        "script_id": "lusmid_realdata/make_real.py",
+        "script_version": "2e662bef599c"
+      },
+      "parameters": {
+        "endpoint": "https://api.fda.gov/drug/enforcement.json",
+        "search": "reason_for_recall:\"cGMP\" AND report_date:[20260101 TO 20261217]",
+        "times": "one recorded time for start and end"
+      },
+      "agents": [
+        {
+          "id": "lusmid-realdata-script",
+          "kind": "system",
+          "role": "downloader"
+        }
+      ],
+      "used": [
+        {
+          "entity": "openfda-drug-enforcement",
+          "source_system_id": "openfda:drug-enforcement",
+          "extraction_method": "report_export",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 190
+        }
+      ],
+      "generated": [
+        {
+          "entity": "src/openfda_cgmp_2026.json",
+          "sha256": "d3cba9bcb2027abb02d22f605ff19b35bb492666cecd7f39c51a65124599c445",
+          "row_count": 190
+        }
+      ]
+    },
+    {
+      "id": "act-clean-01",
+      "activity_type": "curation",
+      "run_id": "make_real.py fda",
+      "started_at": "2026-12-17T08:00:00+00:00",
+      "ended_at": "2026-12-17T08:00:00+00:00",
+      "code": {
+        "script_id": "lusmid_realdata/make_real.py",
+        "script_version": "2e662bef599c"
+      },
+      "parameters": {
+        "columns": "nine columns kept; firm names, addresses and product texts left out",
+        "dates": "YYYYMMDD to YYYY-MM-DD",
+        "order": "sorted by recall number"
+      },
+      "agents": [
+        {
+          "id": "lusmid-realdata-script",
+          "kind": "system",
+          "role": "packager"
+        }
+      ],
+      "used": [
+        {
+          "entity": "src/openfda_cgmp_2026.json",
+          "sha256": "d3cba9bcb2027abb02d22f605ff19b35bb492666cecd7f39c51a65124599c445"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "data/fda_cgmp_recalls.csv",
+          "sha256": "c53602c167847a1e289350649727ae5f7df8d6d6f30d118d526c37a8c127d8e4",
+          "row_count": 190
+        }
+      ]
+    }
+  ],
+  "transfer": {
+    "method": "openFDA API, then one script",
+    "source_count": 190,
+    "package_count": 190,
+    "excluded_count": 0,
+    "control_totals": {
+      "kind": "row_count",
+      "before": 190,
+      "after": 190
+    },
+    "audit_trail_ref": "ref-openfda"
+  }
+}

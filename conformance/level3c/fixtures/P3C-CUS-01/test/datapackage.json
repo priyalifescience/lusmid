@@ -1,0 +1,425 @@
+{
+  "$schema": "https://w3id.org/lusmid/profiles/0.1/datapackage.json",
+  "name": "lusmid-l3-test-fictional-dissolution-risk-sealed-test",
+  "title": "Fictional tablet batch features for a dissolution-risk model (LUSMID Level 3 test package) (sealed test package)",
+  "description": "Fictional research package for the LUSMID Level 3 self-check tests. Synthetic.",
+  "homepage": "https://example.org/lusmid-tests/fictional-dissolution-risk",
+  "contributors": [
+    {
+      "title": "LUSMID test suite (fictional publisher)",
+      "roles": [
+        "creator"
+      ]
+    }
+  ],
+  "lusmid": {
+    "spec": "https://w3id.org/lusmid/spec/0.1",
+    "level_claimed": "3+C",
+    "profiles": [],
+    "record_class": "research",
+    "access": "public",
+    "personal_data": "none",
+    "licences": [
+      {
+        "name": "CC-BY-4.0"
+      }
+    ],
+    "dataset_version": "1.0.0+data.2026-10-11",
+    "frozen": true,
+    "regulatory_baseline": "xw-2026.12-a22draft2025-07",
+    "created_at": "2026-12-08T09:00:00+00:00",
+    "synthetic_example": true,
+    "dataset_role": "test",
+    "external_anchor": {
+      "kind": "doi_record",
+      "doi": "10.0000/lusmid-test.fictional-diss-risk.v1",
+      "uri": "https://example.org/lusmid-tests/doi/fictional-diss-risk-v1"
+    },
+    "package_hash": "3a63ca740c13c206f27b5b88c2613c809c084a09a0f915d51afc193848fd6b3b"
+  },
+  "resources": [
+    {
+      "name": "batch_features",
+      "path": "data/batch_features.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "Fictional tablet batches, one row per batch",
+      "schema": {
+        "fields": [
+          {
+            "name": "batch_id",
+            "type": "string",
+            "description": "Fictional batch identifier",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "product_id",
+            "type": "string",
+            "description": "Fictional product code",
+            "lusmid:origin": "raw",
+            "categories": [
+              "FX-P1",
+              "FX-P2"
+            ],
+            "lusmid:subgroup": "product"
+          },
+          {
+            "name": "line_id",
+            "type": "string",
+            "description": "Fictional compression line",
+            "lusmid:origin": "raw",
+            "categories": [
+              "L1",
+              "L2"
+            ],
+            "lusmid:subgroup": "line"
+          },
+          {
+            "name": "granulation_temp",
+            "type": "number",
+            "description": "Granulation temperature",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "Cel"
+          },
+          {
+            "name": "dryer_inlet_temp",
+            "type": "number",
+            "description": "Dryer inlet air temperature",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "Cel"
+          },
+          {
+            "name": "tablet_hardness",
+            "type": "number",
+            "description": "Mean tablet hardness",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "api_moisture",
+            "type": "number",
+            "description": "API moisture content",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "granulation_temp_z",
+            "type": "number",
+            "description": "Granulation temperature, z-score fitted on train",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-normalise-01",
+            "lusmid:unit": "1"
+          },
+          {
+            "name": "diss_at_risk",
+            "type": "boolean",
+            "description": "Label: dissolution at risk (from fictional dissolution results)",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          },
+          {
+            "name": "label_batch_id",
+            "type": "string",
+            "description": "Verification batch of the label (evidence/labels.json)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "review_status",
+            "type": "string",
+            "description": "Review state (code list codelists/review_status.csv, R6-06a)",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "codelists/review_status.csv"
+          },
+          {
+            "name": "is_synthetic",
+            "type": "boolean",
+            "description": "Always true: every record is fictional (R6-34)",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          }
+        ],
+        "primaryKey": [
+          "batch_id"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "review_status"
+            ],
+            "reference": {
+              "resource": "review_status",
+              "fields": [
+                "code"
+              ]
+            }
+          }
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 1423,
+      "hash": "sha256:d44dbe19c3af2bd3b0435ed5748a34ab1152e70d31380fc9f638d5dcf6880084"
+    },
+    {
+      "name": "review_status",
+      "path": "codelists/review_status.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "codelist",
+      "description": "Code list of review states",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Review state code",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Meaning",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "final",
+            "type": "boolean",
+            "description": "True when the state is final (R6-06a)",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Code list version",
+            "lusmid:origin": "raw"
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "bytes": 154,
+      "hash": "sha256:2979df262e91383a95b673c6293059381837580a1dd589b6c3b7e769f5b56b6f"
+    },
+    {
+      "name": "refs",
+      "path": "evidence/refs.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Pointers used in this package (fictional)",
+      "bytes": 9262,
+      "hash": "sha256:d204e2f5cfb52acfd1fca9283756f4e3241444bb44fba0908faa096467da909f"
+    },
+    {
+      "name": "provenance",
+      "path": "provenance.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Provenance of every resource (clause 9)",
+      "bytes": 6118,
+      "hash": "sha256:bda9b1db1edfaf97b93be9204c9715c3aeeab1fde4abb01eeb3df03c66d270af"
+    },
+    {
+      "name": "quality",
+      "path": "quality.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Quality claims and coverage (clause 10, R6-30)",
+      "bytes": 2872,
+      "hash": "sha256:d049336ebf72e02a5aa427704783a75b91c2c305633d7e7a8005caf7a7d4c7f3"
+    },
+    {
+      "name": "intended_use",
+      "path": "evidence/intended_use.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Intended use (R6-25)",
+      "bytes": 1876,
+      "hash": "sha256:bde6e8353983c3cafcb7d9d2b25457c43e97a5ca69d957049624431e97c99b5a"
+    },
+    {
+      "name": "split",
+      "path": "evidence/split.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Split design (R6-28)",
+      "bytes": 507,
+      "hash": "sha256:214347b47430fa1c17cdaaa3896695ed3411a6bcde87b0f71be9125b159726c1"
+    },
+    {
+      "name": "splits",
+      "path": "evidence/splits.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Split assignment per record (R6-27)",
+      "bytes": 751,
+      "hash": "sha256:8cad65a07510115b0bdd60bd24f6a6bb6d1fda16551e634d45c4e2619295e7da"
+    },
+    {
+      "name": "labels",
+      "path": "evidence/labels.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Label procedure and verification (R6-33)",
+      "bytes": 1122,
+      "hash": "sha256:487702cb02ef66b8969ba1064124ebcb40a97eab6ec964b623fdab49b68cfa0e"
+    },
+    {
+      "name": "preprocessing",
+      "path": "evidence/preprocessing.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Pre-specified pre-processing (R6-35)",
+      "bytes": 656,
+      "hash": "sha256:e9c613c8a4335a4be23738c53c31e855e15218289598259633fe34670f1f705d"
+    },
+    {
+      "name": "monitoring_baseline",
+      "path": "evidence/monitoring_baseline.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Drift baseline (R6-36)",
+      "bytes": 2502,
+      "hash": "sha256:61cf2df76795498bc058bdb4009d4d57ad3d23c97c3ea2ff8126b4395f5cb613"
+    },
+    {
+      "name": "model_bindings",
+      "path": "evidence/model_bindings.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Model bindings (R6-37)",
+      "bytes": 248,
+      "hash": "sha256:58983c9ff7dc8b316708fd2b59fc1c178ad7cab4bb99e9018f3160ddde4ebb39"
+    },
+    {
+      "name": "test_events",
+      "path": "evidence/test_events.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Test-split uses (R6-45a)",
+      "bytes": 102,
+      "hash": "sha256:638a2d12de4d9bf39738c6f034a8c709bd6b7c0a465bc140a03662e74914295e"
+    },
+    {
+      "name": "use_gate",
+      "path": "evidence/use_gate.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Use gate answers (R6-52)",
+      "bytes": 11391,
+      "hash": "sha256:1096db7da9c6c347fd8dc25e0493feae83473ff5295ea9554cb987d14b4f081e"
+    },
+    {
+      "name": "test_usage_log",
+      "path": "evidence/test_usage_log.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Test-split usage log exported from the controlled repository (R6-45; fictional)",
+      "bytes": 170,
+      "hash": "sha256:f5a77f66ff28156958688ddd5b392bbc4a5219fe7166a73515483728845f0c47"
+    },
+    {
+      "name": "predictions",
+      "path": "evidence/predictions.parquet",
+      "lusmid:role": "evidence",
+      "mediatype": "application/vnd.apache.parquet",
+      "description": "Predictions on every test record (R6-47; fictional)",
+      "bytes": 2872,
+      "hash": "sha256:ab91664c8c9f731b5c2532eed2a4adda222188ebedaf1b30e37ad440b59967ef"
+    },
+    {
+      "name": "readme",
+      "path": "README.md",
+      "lusmid:role": "card",
+      "mediatype": "text/markdown",
+      "bytes": 2038,
+      "hash": "sha256:ac721c8c20e8c28f959a2c7e8dc78539d8057418497a8dc6eb0a05b8dcda9237"
+    },
+    {
+      "name": "dcat",
+      "path": "dcat.jsonld",
+      "lusmid:role": "view",
+      "mediatype": "application/ld+json",
+      "description": "DCAT-AP 3.0.1 view generated by lusmid build (5.8.3)",
+      "bytes": 11426,
+      "hash": "sha256:e5bcea1ada7f23f0c60de3a42b0f3f623b515d4896b70a89482f84e7c0ecb36e"
+    },
+    {
+      "name": "dictionary",
+      "path": "dictionary.csv",
+      "lusmid:role": "view",
+      "mediatype": "text/csv",
+      "description": "Data dictionary generated from the Table Schemas (R5-31)",
+      "bytes": 1608,
+      "hash": "sha256:a3ce2ede7d49b5aec17eca707c7752852668ae0d391d268b3bb4eb211d448306"
+    },
+    {
+      "name": "croissant-json",
+      "path": "croissant.json",
+      "lusmid:role": "view",
+      "mediatype": "application/json",
+      "bytes": 14323,
+      "hash": "sha256:db087e9b2b124b6a86e0cb8b0dccdd46a26fdbddb41c23fa788a8b106dd7a6ce"
+    }
+  ],
+  "keywords": [
+    "fictional",
+    "tablet",
+    "dissolution",
+    "lusmid test"
+  ],
+  "lusmid:dcat": {
+    "theme": [
+      {
+        "code": "HEAL",
+        "label": "Health"
+      }
+    ],
+    "spatial": [
+      {
+        "iri": "https://example.org/lusmid-tests/place/fictional-region-x",
+        "bbox": "POLYGON((0 0, 1 0, 1 1, 0 1, 0 0))",
+        "centroid": "POINT(0.5 0.5)"
+      }
+    ],
+    "temporal": {
+      "start": "2026-10-06",
+      "end": "2026-10-11"
+    },
+    "publisher_type": "NonProfitOrganisation",
+    "contact_point": {
+      "name": "LUSMID test suite contact (fictional)",
+      "url": "https://example.org/lusmid-tests/contact"
+    },
+    "availability": "STABLE",
+    "licence_types": {
+      "CC-BY-4.0": "Attribution"
+    }
+  }
+}

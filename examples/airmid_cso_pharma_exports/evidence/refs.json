@@ -1,0 +1,15 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/refs.schema.json",
+  "refs": [
+    {
+      "ref_id": "ref-airmid-catalog-v1",
+      "kind": "run_record",
+      "system": "airmid:release-v1",
+      "document_id": "catalog.json",
+      "version": "v1",
+      "sha256": "b835faa870528e345d0b7f8a5950092b760e99ccc647c6fa1f38e642798cea2c",
+      "retrieved_at": "2026-12-09T09:00:00+00:00",
+      "attested_by": "LUSMID example maintainers (Priya Life Science); person ID not recorded in the Airmid v1 release"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/refs.schema.json",
+  "refs": [
+    {
+      "ref_id": "ref-openfda",
+      "kind": "run_record",
+      "system": "openfda:drug-enforcement",
+      "document_id": "openfda_cgmp_2026.json",
+      "version": "2026-12-09",
+      "sha256": "d3cba9bcb2027abb02d22f605ff19b35bb492666cecd7f39c51a65124599c445",
+      "retrieved_at": "2026-12-17T07:09:44+00:00",
+      "attested_by": "Download script of the LUSMID real-data test"
+    }
+  ]
+}

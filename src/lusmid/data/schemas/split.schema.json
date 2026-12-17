@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/lusmid/schemas/0.1/split.schema.json",
+  "title": "LUSMID 0.1 evidence/split.json (DRAFT, IRI proposed only)",
+  "description": "Spec text 0.9, R6-28 and R6-29 (6.13.3); checks P3-SPL-02, P3-SPL-03. Build decisions (build/spec_issues_P31.md): `split_at` is 'the split timestamp'; `tables` names the table resources that were split (their rows are the records in evidence/splits.csv); `dataset_hash` is the sha256 over the split tables in the form of the transfer control total (sorted '<sha256>  <path>' lines, see provenance transfer.control_totals), so it can be recomputed; `overlaps` lists justified overlaps for P3-SPL-02 (R6-28 allows them when declared).",
+  "type": "object",
+  "required": ["$schema", "method", "split_unit", "split_at", "seed", "code_hash", "selection_rationale", "dataset_hash",
+               "tables"],
+  "properties": {
+    "$schema": { "const": "https://w3id.org/lusmid/schemas/0.1/split.schema.json" },
+    "method": { "enum": ["split_before_training", "captured_after_training"] },
+    "split_unit": { "enum": ["record", "batch", "lot", "product", "site", "physical_object"] },
+    "split_at": { "$ref": "#/$defs/dateTime" },
+    "seed": { "type": ["integer", "string"] },
+    "code_hash": { "type": "string", "pattern": "^[0-9a-f]{7,64}$" },
+    "selection_rationale": { "type": "string", "minLength": 1 },
+    "dataset_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "tables": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+    "model_id": { "type": "string", "minLength": 1, "description": "for captured_after_training: the model whose training the test data postdates" },
+    "model_version": { "type": "string", "minLength": 1 },
+    "review_justification_ref": { "type": "string", "minLength": 1, "description": "R6-06a: the recorded SME justification that covers test records without final review status (P3-SPL-05). Build decision (spec_issues_P31.md P31-9)." },
+    "overlaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["kind", "id", "justification_ref"],
+        "properties": {
+          "kind": { "enum": ["record_id", "split_unit_id", "physical_object_id"] },
+          "id": { "type": "string", "minLength": 1 },
+          "justification_ref": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "dateTime": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$" }
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "dcatap": "http://data.europa.eu/r5r/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "adms": "http://www.w3.org/ns/adms#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/"
+  },
+  "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/",
+  "@type": "dcat:Dataset",
+  "dct:title": "Fictional tablet batch features for a dissolution-risk model (LUSMID Level 3 test package) (development package)",
+  "dct:description": "Fictional research package for the LUSMID Level 3 self-check tests. Synthetic.",
+  "dct:identifier": "lusmid-l3-test-fictional-dissolution-risk-development",
+  "dcat:version": "1.0.0+data.2026-10-11",
+  "dct:issued": {
+    "@value": "2026-12-08T09:00:00+00:00",
+    "@type": "xsd:dateTime"
+  },
+  "dct:conformsTo": [
+    {
+      "@id": "https://w3id.org/lusmid/spec/0.1",
+      "@type": "dct:Standard"
+    }
+  ],
+  "dct:accessRights": {
+    "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC",
+    "@type": "dct:RightsStatement"
+  },
+  "dcat:landingPage": {
+    "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk",
+    "@type": "foaf:Document"
+  },
+  "dcat:keyword": [
+    "fictional",
+    "tablet",
+    "dissolution",
+    "lusmid test"
+  ],
+  "dct:publisher": {
+    "@type": "foaf:Agent",
+    "foaf:name": "LUSMID test suite (fictional publisher)",
+    "dct:type": {
+      "@id": "http://purl.org/adms/publishertype/NonProfitOrganisation",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "NonProfitOrganisation"
+    }
+  },
+  "dcat:contactPoint": {
+    "@type": "vcard:Kind",
+    "vcard:fn": "LUSMID test suite contact (fictional)",
+    "vcard:hasURL": {
+      "@id": "https://example.org/lusmid-tests/contact"
+    }
+  },
+  "dcat:theme": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/HEAL",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "Health"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "https://example.org/lusmid-tests/place/fictional-region-x",
+      "@type": "dct:Location",
+      "dcat:bbox": {
+        "@value": "POLYGON((0 0, 1 0, 1 1, 0 1, 0 0))",
+        "@type": "http://www.opengis.net/ont/geosparql#wktLiteral"
+      },
+      "dcat:centroid": {
+        "@value": "POINT(0.5 0.5)",
+        "@type": "http://www.opengis.net/ont/geosparql#wktLiteral"
+      }
+    }
+  ],
+  "dct:temporal": {
+    "@type": "dct:PeriodOfTime",
+    "dcat:startDate": {
+      "@value": "2026-10-06",
+      "@type": "xsd:date"
+    },
+    "dcat:endDate": {
+      "@value": "2026-10-11",
+      "@type": "xsd:date"
+    }
+  },
+  "adms:identifier": {
+    "@type": "adms:Identifier",
+    "skos:notation": "10.0000/lusmid-test.fictional-diss-risk.v1"
+  },
+  "dcat:distribution": [
+    {
+      "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/#distribution-batch_features",
+      "@type": "dcat:Distribution",
+      "dct:title": "batch_features",
+      "dcat:accessURL": {
+        "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/"
+      },
+      "lusmid:path": "data/batch_features.csv",
+      "dct:description": "Fictional tablet batches, one row per batch",
+      "dct:license": {
+        "@id": "http://publications.europa.eu/resource/authority/licence/CC_BY_4_0",
+        "@type": "dct:LicenseDocument",
+        "dct:identifier": "CC-BY-4.0",
+        "dct:type": {
+          "@id": "http://purl.org/adms/licencetype/Attribution",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "Attribution"
+        }
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/datapackage.json#/resources/0/schema",
+          "@type": "dct:Standard"
+        }
+      ],
+      "dcat:byteSize": {
+        "@value": "2640",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "575e7fe00508aa83085d807765e9707dad1282b3fe411bcb0c9598eb458978b9",
+          "@type": "xsd:hexBinary"
+        }
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/csv",
+        "@type": "dct:MediaType"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV",
+        "@type": "dct:MediaTypeOrExtent"
+      },
+      "dcatap:availability": {
+        "@id": "http://publications.europa.eu/resource/authority/planned-availability/STABLE",
+        "@type": "skos:Concept",
+        "skos:prefLabel": "STABLE"
+      }
+    },
+    {
+      "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/#distribution-review_status",
+      "@type": "dcat:Distribution",
+      "dct:title": "review_status",
+      "dcat:accessURL": {
+        "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/"
+      },
+      "lusmid:path": "codelists/review_status.csv",
+      "dct:description": "Code list of review states",
+      "dct:license": {
+        "@id": "http://publications.europa.eu/resource/authority/licence/CC_BY_4_0",
+        "@type": "dct:LicenseDocument",
+        "dct:identifier": "CC-BY-4.0",
+        "dct:type": {
+          "@id": "http://purl.org/adms/licencetype/Attribution",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "Attribution"
+        }
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/datapackage.json#/resources/1/schema",
+          "@type": "dct:Standard"
+        }
+      ],
+      "dcat:byteSize": {
+        "@value": "154",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "2979df262e91383a95b673c6293059381837580a1dd589b6c3b7e769f5b56b6f",
+          "@type": "xsd:hexBinary"
+        }
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/csv",
+        "@type": "dct:MediaType"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV",
+        "@type": "dct:MediaTypeOrExtent"
+      },
+      "dcatap:availability": {
+        "@id": "http://publications.europa.eu/resource/authority/planned-availability/STABLE",
+        "@type": "skos:Concept",
+        "skos:prefLabel": "STABLE"
+      }
+    }
+  ],
+  "dqv:hasQualityMeasurement": [
+    {
+      "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/#quality-q-l3-01",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/#metric-uniqueness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence/uniqueness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "uniqueness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "coherence"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-l3-01",
+      "lusmid:dimension": "coherence",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:uniqueness",
+      "dqv:computedOn": {
+        "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/#distribution-batch_features"
+      },
+      "lusmid:field": "batch_id",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-08T16:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "data_engineer"
+    },
+    {
+      "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/#quality-q-l3-02",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-l3-02",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/#distribution-batch_features"
+      },
+      "lusmid:field": "tablet_hardness",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-08T16:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "data_engineer"
+    },
+    {
+      "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/#quality-q-l3-03",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/#metric-code_validity",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence/conformance",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "conformance",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "coherence"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-l3-03",
+      "lusmid:dimension": "coherence",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:code_validity",
+      "dqv:computedOn": {
+        "@id": "https://example.org/lusmid-tests/fictional-dissolution-risk/#distribution-batch_features"
+      },
+      "lusmid:field": "product_id",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-08T16:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "data_engineer"
+    }
+  ],
+  "lusmid:packageHash": "44ece0f85b1a52810e24488cae835cd7d91b5f9c0833ad494789b33d3307f42e"
+}

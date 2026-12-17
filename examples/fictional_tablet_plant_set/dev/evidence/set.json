@@ -1,0 +1,34 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/set.schema.json",
+  "development_package": {
+    "name": "lusmid-example-fictional-tablet-plant-critical-use-development"
+  },
+  "sealed_test_package": {
+    "name": "lusmid-example-fictional-tablet-plant-critical-use-sealed-test",
+    "canonical_hash": "f85fcf4ab5ebcf1b67231353a1253c4f55ef922408634b3b7f8117c71af15daf",
+    "test_records": 16,
+    "dataset_version": "0.3.0+data.2026-12-08"
+  },
+  "split_json_sha256": "b28dee80290a048b4f0e17c34dc24d127ddf64ac096cfc800ab65e9bdd5b1b60",
+  "split_tables": {
+    "full": [
+      {
+        "path": "data/dissolution_model_features.csv",
+        "sha256": "3d30d631f72b1dab26056f6eed2d4f1f44bfe50021d0748c2c560b6212aac4dd"
+      }
+    ],
+    "development": [
+      {
+        "path": "data/dissolution_model_features.csv",
+        "sha256": "7f64a19bf8867a46714e9849fc6404234e5de32afaa782ed109a37054cf79da8"
+      }
+    ],
+    "sealed_test": [
+      {
+        "path": "data/dissolution_model_features.csv",
+        "sha256": "8243f89dce1def7fd9c0afff072af41d819b3e9c7e76ba176fe833d34424331d"
+      }
+    ]
+  },
+  "sealed_with": "lusmid seal 0.1.0.dev0"
+}

@@ -1,0 +1,7 @@
+table,field,position,title,description,type,format,unit,currency,constraints,categories,missing_meaning,vocabulary,origin,alcoa_role,subgroup,personal
+exports,row_id,1,,Row identifier,string,,,,,,,,raw,,,
+exports,period,2,,Reference month,yearmonth,,,,,,,,raw,,,
+exports,destination_code,3,,Fictional destination code,string,,,,,"[""XA"",""XB""]",,,raw,,,
+exports,value_eur_thousand,4,,"Export value, thousand euro",number,,{thousand_EUR},,,,,,raw,,,
+exports,value_eur_million,5,,"Export value, million euro",number,,{million_EUR},,,,,,derived,,,
+exports,is_synthetic,6,,Always true: every record is fictional (R6-34),boolean,,,,,,,,raw,,,

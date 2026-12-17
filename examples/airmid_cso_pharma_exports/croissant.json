@@ -1,0 +1,170 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileProperty": "cr:fileProperty",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0",
+    "https://w3id.org/lusmid/spec/0.1"
+  ],
+  "name": "Irish exports of medicinal and pharmaceutical products by country (CSO TSM10, Airmid Éireann)",
+  "description": "Monthly Irish exports of SITC 54 medicinal and pharmaceutical products by destination, euro thousand. Source: Central Statistics Office, Ireland (table TSM10), CC BY 4.0. Collected by Airmid Éireann.",
+  "url": "https://priyalifescience.com/airmed",
+  "creator": {
+    "@type": "sc:Organization",
+    "name": "Priya Life Science (Airmid Éireann); Sreepriya, Founder & Editor"
+  },
+  "datePublished": "2026-12-09T09:00:00+00:00",
+  "version": "0.2.0+data.2026-10-13",
+  "license": "https://spdx.org/licenses/CC-BY-4.0.html",
+  "isLiveDataset": false,
+  "citeAs": "Irish exports of medicinal and pharmaceutical products by country (CSO TSM10, Airmid Éireann), version 0.2.0+data.2026-10-13",
+  "lusmid:packageHash": "5cefeb2086ac908a7f47b85aae5cb2b8b7313fad1cb04df9116e405cbdd8dbd6",
+  "rai:dataLimitations": "statements about a single company's exports (the data are national totals); price or volume conclusions (values are nominal euro); citing the latest months as final figures",
+  "rai:dataBiases": "Values are nominal euro, not adjusted for prices. CSO revises recent months, so the latest months may change in later releases. Destinations below CSO's publication threshold are grouped under ZZWORX27, so small markets are hidden. Not for: statements about a single company's exports (the data are national totals) price or volume conclusions (values are nominal euro) citing the latest months as final figures",
+  "rai:personalSensitiveInformation": "lusmid personal_data = none. No content is synthetic and there is no personal data.",
+  "rai:dataUseCases": "Trend and destination analysis of Irish pharma exports, teaching, and testing tools that read LUSMID packages.",
+  "rai:dataSocialImpact": "Airmid Éireann collects Irish pharma open data so that analysts, students and journalists can use it without scraping. This dataset answers one question: where do Irish pharmaceutical exports go, month by month? Here it also serves as the public example of a LUSMID Level 2 package of public reference data. It is not a GMP record.",
+  "rai:hasSyntheticData": false,
+  "prov:wasDerivedFrom": "Retrieved by the Airmid collector (airmed 0.2.0) from the CSO public API (ws.cso.ie, PxStat JSON-RPC, table TSM10) on 13 October 2026 at 05:47 UTC, as recorded in the Airmid v1 catalogue. All months and destinations that CSO published in table TSM10 were kept. provenance.json records the retrieval and the copy into this package; facts the Airmid v1 release does not record (such as a run ID or a hash of the raw API response) are stated as not recorded there.",
+  "prov:wasGeneratedBy": "The Airmid collector reshaped the CSO table to one row per month and destination and wrote the values as CSO gave them; no values were changed and no rows were removed, so there is no exclusions file. For this example the CSV was copied byte for byte; LUSMID added only the descriptor, this card, the provenance and quality records and the generated views.",
+  "lusmid:syntheticDataStatus": "none",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-cso_pharma_exports",
+      "name": "data/cso_pharma_exports.csv",
+      "contentUrl": "data/cso_pharma_exports.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "2a0a0bf2126378fffabac149fe7b283e19f4a701ffa1166cb599bfa3b491f320"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "cso_pharma_exports",
+      "name": "cso_pharma_exports",
+      "description": "One row per month and destination",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "cso_pharma_exports/month",
+          "name": "month",
+          "description": "Month (YYYY-MM)",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file-cso_pharma_exports"
+            },
+            "extract": {
+              "column": "month"
+            },
+            "format": "%Y-%m"
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "cso_pharma_exports/country_code",
+          "name": "country_code",
+          "description": "CSO country or territory code",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-cso_pharma_exports"
+            },
+            "extract": {
+              "column": "country_code"
+            }
+          },
+          "lusmid:vocabulary": "CSO TSM10 destination codes"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "cso_pharma_exports/country",
+          "name": "country",
+          "description": "Destination country or territory, as named by CSO",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-cso_pharma_exports"
+            },
+            "extract": {
+              "column": "country"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "cso_pharma_exports/exports_eur_thousand",
+          "name": "exports_eur_thousand",
+          "description": "Value of exports of SITC 54 medicinal and pharmaceutical products, euro thousand; empty = not published",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-cso_pharma_exports"
+            },
+            "extract": {
+              "column": "exports_eur_thousand"
+            }
+          },
+          "lusmid:currency": "EUR"
+        }
+      ],
+      "key": [
+        {
+          "@id": "cso_pharma_exports/month"
+        },
+        {
+          "@id": "cso_pharma_exports/country_code"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/quality.schema.json",
+  "claims": [
+    {
+      "id": "q-source_time",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "tablet_press",
+        "field": "source_time"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-17T08:00:00+00:00",
+      "checked_by_role": "script",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-batch",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "tablet_press",
+        "field": "batch"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-17T08:00:00+00:00",
+      "checked_by_role": "script",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-main_comp",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "tablet_press",
+        "field": "main_comp"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-17T08:00:00+00:00",
+      "checked_by_role": "script",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    }
+  ]
+}

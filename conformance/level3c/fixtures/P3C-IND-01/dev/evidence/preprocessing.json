@@ -1,0 +1,22 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/preprocessing.schema.json",
+  "specified_at": "2026-10-09T14:00:00+00:00",
+  "rationale": "Granulation temperature is centred on the training data so the model sees the same scale as in routine use; parameters are fitted on train only",
+  "steps": [
+    {
+      "id": "pre-01",
+      "kind": "normalisation",
+      "parameters": {
+        "method": "z-score",
+        "fitted_on": "train",
+        "mean": 57.833333,
+        "sd": 1.634693
+      },
+      "code_hash": "7c1e2d3f4a5b",
+      "activity": "act-normalise-01",
+      "fields": [
+        "batch_features.granulation_temp_z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "description": "Required CSV columns of LUSMID Level 2 evidence tables (spec text 0.9). Files are RFC 4180, UTF-8, header row. Extra columns are allowed after the required ones (build decision). Used by lusmid.level2 readers.",
+  "exclusions.csv": {
+    "clause": "9.5 R9-05",
+    "columns": ["record_id", "exclusion_scope", "reason_code", "justification", "decided_by", "decided_at", "retained_in",
+                "table"],
+    "values": {
+      "table": "name of the table resource the record belongs to; 'present in the package' is checked within that table (owner decision 4a, 9 Dec 2026, correction H3)",
+      "exclusion_scope": ["package", "split", "analysis"],
+      "decided_at": "RFC 3339 date-time with offset",
+      "retained_in": "ref_id of a pointer in evidence/refs.json, or 'sha256:<hex>' of the retained raw set"
+    }
+  },
+  "evidence/retention_inputs.csv": {
+    "clause": "6.9 R6-15",
+    "columns": ["batch_id", "expiry_date", "qp_certification_date", "last_trial_end_date", "note"],
+    "values": {"expiry_date": "RFC 3339 full-date or empty", "qp_certification_date": "RFC 3339 full-date or empty",
+               "last_trial_end_date": "RFC 3339 full-date or empty"}
+  },
+  "qms_index.csv": {
+    "clause": "13.4 R13-10",
+    "columns": ["ref_id", "system", "document_id", "version", "status", "effective_from", "effective_to", "approved_at",
+                "sha256", "bound_sha256"]
+  },
+  "evidence/splits.csv": {"clause": "6.13.3 R6-27", "columns": ["record_id", "split", "split_unit_id", "physical_object_id", "reason"], "values": {"split": ["train", "tune", "test", "unused", "excluded"], "reason": "required when split is unused or excluded", "table": "required when the package has more than one data table (P3-SPL-01); name of the table resource the record belongs to (spec E.4 proposal, applied like owner decision 4a for exclusions.csv; build/spec_issues_P31.md)", "split_unit_id": "the record's unit at split.json split_unit", "physical_object_id": "may be empty when the record has no physical object"}},
+  "evidence/model_bindings.csv": {"clause": "6.13.10 R6-37", "columns": ["model_id", "model_version", "dataset_version", "package_hash", "splits_used", "training_started_at", "training_ended_at", "bound_at"], "values": {"package_hash": "canonical hash of the bound dataset version, 'anchor:<lakehouse anchor resource>', or 'self' for this package's own dataset_version: a package cannot carry its own hash (R5-08; build/spec_issues_P31.md)", "splits_used": "';'-joined split names, e.g. 'train;tune'", "training_started_at": "RFC 3339 date-time with offset", "training_ended_at": "RFC 3339 date-time with offset", "bound_at": "RFC 3339 date-time with offset"}},
+  "evidence/test_events.csv": {"clause": "6.13.10 R6-45a", "columns": ["model_id", "model_version", "purpose"], "values": {"used_at": "RFC 3339 date-time with offset of the test use; required, or first_acceptance_test_at in its place (R6-45a; every check that reads the file accepts either, CODE01-B CC-36)", "first_acceptance_test_at": "accepted in place of used_at (R6-45a)", "purpose": "acceptance_test, or another use of the test split (build decision)"}},
+  "evidence/hitl_log.parquet": {"clause": "6.13.11 R6-38", "columns": ["event_id", "record_id", "ai_output", "human_decision", "human_change", "reviewer", "decided_at"], "types": {"event_id": "string", "record_id": "string", "ai_output": "string", "human_decision": "string", "human_change": "string", "reviewer": "string", "decided_at": "datetime"}, "may_be_empty": ["human_change"], "values": {"human_change": "what the person changed; empty when the AI output was accepted unchanged", "reviewer": "pseudonymous individual ID (owner decision 5)", "decided_at": "RFC 3339 date-time with offset"}},
+  "evidence/test_usage_log.csv": {"clause": "6.14.3 R6-45", "columns": ["used_at", "purpose", "model_id", "model_version", "user_id", "run_ref"], "values": {"used_at": "RFC 3339 date-time with offset of the use", "purpose": "acceptance_test, or another use of the test split (as test_events.csv)", "user_id": "pseudonymous individual ID (owner decision 5)", "run_ref": "identifier of the run in the controlled repository", "outcome": "required; checked by P3C-DEV-01 (R6-45, R6-48): pass or fail of the run", "deviation_ref": "optional: QMS deviation pointer (kind deviation, listed in evidence/refs.json) of a failed run (R6-48)"}, "module": "C: exported from the controlled repository; the authoritative copy is a test-run output of the sealed test package, the development package carries a byte-identical copy (build/spec_issues_P42.md)"},
+  "evidence/predictions.parquet": {"clause": "6.14.5 R6-47", "columns": ["record_id", "model_id", "model_version", "prediction", "confidence", "threshold", "decision", "attribution_ref"], "types": {"record_id": "string", "table": "string", "model_id": "string", "model_version": "string", "prediction": "string_or_number", "confidence": "number", "threshold": "number", "decision": "string", "attribution_ref": "string", "justification_ref": "string", "deviation_ref": "string"}, "may_be_empty": ["table", "justification_ref", "deviation_ref"], "values": {"model_id": "the model of the pair (model_id, model_version) (R6-47; CODE01-B CC-25)","record_id": "test record ID (the table's record key, R6-27)", "decision": "the decision taken from the prediction, including undecided; 'unused' marks a test record left unused (build decision)", "attribution_ref": "pointer (listed in evidence/refs.json) to the SHAP, LIME, heat-map or other attribution artefact", "table": "optional: table resource of the record, required when the sealed package has more than one split table (as splits.csv)", "justification_ref": "optional: pointer justifying a test record left unused (decision 'unused', R6-48)", "deviation_ref": "optional: QMS deviation pointer for a failure on this record (R6-48)"}, "module": "C: test-run output of the sealed test package (it carries test record IDs)"}
+}

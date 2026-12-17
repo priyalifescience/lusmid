@@ -1,0 +1,14 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/retention.schema.json",
+  "entries": [
+    {
+      "retention_class": "batch_record_commercial",
+      "product_type": "commercial",
+      "basis": "Chapter 4 consultation draft s.4.77 (draft value): longer of expiry + 1 year and QP certification + 5 years",
+      "retain_until": "2031-11-24",
+      "read_only": true,
+      "location_class": "eqms_read_only_archive",
+      "last_restore_test": "2026-11-02"
+    }
+  ]
+}

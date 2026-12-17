@@ -1,0 +1,61 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/intended_use.schema.json",
+  "context_of_use": "Order the QC review queue of fictional tablet batches; a QC reviewer decides every batch",
+  "question_of_interest": "Which batches may fail dissolution and should be reviewed first?",
+  "decision_supported": "Review order only; release and rejection stay with the QC reviewer",
+  "criticality": "non_critical",
+  "criticality_ref": "ref-qa-scope-01",
+  "risk_assessment_ref": "ref-risk-01",
+  "model_components": [
+    {
+      "model_family": "ml_classical",
+      "model_class": "static_deterministic",
+      "role": "decision"
+    }
+  ],
+  "sample_space": {
+    "common": [
+      "API moisture 1.2 to 2.1 %",
+      "tablet hardness 95 to 120 N"
+    ],
+    "rare": [
+      "API moisture above 2.5 %"
+    ],
+    "limitations": [
+      "two products and two lines only"
+    ],
+    "erroneous_or_biased": [
+      "hardness tester drift above 2 N"
+    ]
+  },
+  "subgroups": [
+    {
+      "id": "product",
+      "definition": "Fictional product code",
+      "min_test_n": 6,
+      "rationale_ref": "ref-sme-memo-01"
+    },
+    {
+      "id": "line",
+      "definition": "Fictional compression line",
+      "min_test_n": 6,
+      "rationale_ref": "ref-sme-memo-01"
+    }
+  ],
+  "human_in_the_loop": {
+    "declared": true,
+    "description": "A QC reviewer sees the model's flag and decides every batch",
+    "operator_monitoring_ref": "ref-hitl-sop-01"
+  },
+  "input_features": [
+    "granulation_temp",
+    "dryer_inlet_temp",
+    "tablet_hardness",
+    "api_moisture"
+  ],
+  "sme_approver": "U-6RB31N",
+  "approved_at": "2026-10-21T09:00:00+00:00",
+  "master": {
+    "ref_id": "ref-iu-master-01"
+  }
+}

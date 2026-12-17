@@ -1,0 +1,10 @@
+table,field,position,title,description,type,format,unit,currency,constraints,categories,missing_meaning,vocabulary,origin,alcoa_role,subgroup,personal
+fda_cgmp_recalls,recall_number,1,,"FDA recall number, one per recalled product",string,,,,,,,FDA recall numbers,raw,,,
+fda_cgmp_recalls,event_id,2,,FDA recall event. One event can cover several products,string,,,,,,,FDA recall event numbers,raw,,,
+fda_cgmp_recalls,classification,3,,"FDA hazard class: Class I is the most serious, Class III the least",string,,,,"{""enum"":[""Class I"",""Class II""]}",,,,raw,,,
+fda_cgmp_recalls,status,4,,Status of the recall on the day of retrieval,string,,,,"{""enum"":[""Ongoing""]}",,,,raw,,,
+fda_cgmp_recalls,recall_initiation_date,5,,Date the firm began the recall,date,,,,,,,,raw,,,
+fda_cgmp_recalls,center_classification_date,6,,Date FDA classified the recall,date,,,,,,,,raw,,,
+fda_cgmp_recalls,report_date,7,,Date of the FDA enforcement report,date,,,,,,,,raw,,,
+fda_cgmp_recalls,firm_country,8,,"Country of the recalling firm, as written by FDA",string,,,,,,,,raw,,,
+fda_cgmp_recalls,reason_for_recall,9,,"Reason for the recall, in the words of FDA. Repeated spaces removed",string,,,,,,,,raw,,,

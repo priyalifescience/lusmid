@@ -1,0 +1,61 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/intended_use.schema.json",
+  "context_of_use": "Order the QC batch-review queue of the fictional tablet plant; a QC reviewer reviews and decides every batch",
+  "question_of_interest": "Which batches may show low dissolution at 30 minutes and should be reviewed first?",
+  "decision_supported": "Review order only; batch disposition stays with the QC reviewer and QA",
+  "criticality": "non_critical",
+  "criticality_ref": "ref-ai-crit-01",
+  "risk_assessment_ref": "ref-ai-risk-01",
+  "model_components": [
+    {
+      "model_family": "ml_classical",
+      "model_class": "static_deterministic",
+      "role": "decision"
+    }
+  ],
+  "sample_space": {
+    "common": [
+      "water content 0.8 to 2.6 %",
+      "dryer inlet 59 to 61 Cel"
+    ],
+    "rare": [
+      "water content above 3.0 %"
+    ],
+    "limitations": [
+      "two products and two lines; January to April 2026 only"
+    ],
+    "erroneous_or_biased": [
+      "a dryer temperature probe out of calibration"
+    ]
+  },
+  "subgroups": [
+    {
+      "id": "product",
+      "definition": "Product code (codelists/products.csv)",
+      "min_test_n": 6,
+      "rationale_ref": "ref-sme-memo-01"
+    },
+    {
+      "id": "line",
+      "definition": "Line identifier",
+      "min_test_n": 6,
+      "rationale_ref": "ref-sme-memo-01"
+    }
+  ],
+  "human_in_the_loop": {
+    "declared": true,
+    "description": "The QC reviewer sees the flag next to the batch and decides the review order and the outcome",
+    "operator_monitoring_ref": "ref-hitl-sop-01"
+  },
+  "input_features": [
+    "gran_temp_actual",
+    "dry_temp_actual",
+    "water_pct",
+    "yield_pct"
+  ],
+  "sme_approver": "U-0RT4HJ",
+  "approved_at": "2026-12-01T09:00:00+00:00",
+  "master": {
+    "ref_id": "ref-iu-master-01"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/quality.schema.json",
+  "claims": [
+    {
+      "id": "q-l3-01",
+      "dimension": "coherence",
+      "sub_dimension": "uniqueness",
+      "scope": {
+        "table": "batch_features",
+        "field": "batch_id"
+      },
+      "measure": "uniqueness",
+      "method_ref": "lusmid-validate:uniqueness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-l3-02",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "batch_features",
+        "field": "tablet_hardness"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-l3-03",
+      "dimension": "coherence",
+      "sub_dimension": "conformance",
+      "scope": {
+        "table": "batch_features",
+        "field": "product_id"
+      },
+      "measure": "code_validity",
+      "method_ref": "lusmid-validate:code_validity",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    }
+  ],
+  "coverage": {
+    "by_split": {
+      "test": 16
+    },
+    "by_subgroup": [
+      {
+        "subgroup": "product",
+        "value": "FX-P1",
+        "split": "test",
+        "n": 8
+      },
+      {
+        "subgroup": "product",
+        "value": "FX-P2",
+        "split": "test",
+        "n": 8
+      },
+      {
+        "subgroup": "line",
+        "value": "L1",
+        "split": "test",
+        "n": 8
+      },
+      {
+        "subgroup": "line",
+        "value": "L2",
+        "split": "test",
+        "n": 8
+      }
+    ],
+    "rare_variations": [
+      {
+        "variation": "API moisture above 2.5 %",
+        "n_by_split": {
+          "test": 4
+        }
+      }
+    ],
+    "class_balance": [
+      {
+        "field": "batch_features.diss_at_risk",
+        "split": "test",
+        "counts": {
+          "true": 4,
+          "false": 12
+        }
+      }
+    ],
+    "sample_size_rationale": "Each product and each line has 8 test batches against the SME target of 6 (FX-SME-MEMO-0004); the fictional set is small by design",
+    "rationale_ref": "ref-sme-memo-01"
+  }
+}

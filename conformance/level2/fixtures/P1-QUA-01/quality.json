@@ -1,0 +1,115 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/quality.schema.json",
+  "claims": [
+    {
+      "id": "q-qc-01",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "qc_results",
+        "field": "result_value"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-qc-02",
+      "dimension": "coherence",
+      "sub_dimension": "uniqueness",
+      "scope": {
+        "table": "qc_results",
+        "field": "result_id"
+      },
+      "measure": "uniqueness",
+      "method_ref": "lusmid-validate:uniqueness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-qc-03",
+      "dimension": "coherence",
+      "sub_dimension": "conformance",
+      "scope": {
+        "table": "qc_results",
+        "field": "result_value"
+      },
+      "measure": "type_conformance",
+      "method_ref": "lusmid-validate:type_conformance",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-qc-04",
+      "dimension": "coherence",
+      "sub_dimension": "conformance",
+      "scope": {
+        "table": "qc_results",
+        "field": "review_status"
+      },
+      "measure": "code_validity",
+      "method_ref": "lusmid-validate:code_validity",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-qc-05",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "qc_results",
+        "field": "investigation_ref"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 0.1429,
+      "target": "sparse by design: only non-reportable results carry an investigation",
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-dev-redact-01",
+      "dimension": "reliability",
+      "sub_dimension": "accuracy",
+      "scope": {
+        "table": "deviations",
+        "field": "description"
+      },
+      "measure": "false_redaction_rate",
+      "method_ref": "second-person review of every redacted description against the source record (fictional)",
+      "result": 0.0,
+      "target": "no equipment or material name lost (false-redaction rate 0 on the verified sample)",
+      "evidence": "ref-sdv-01",
+      "checked_at": "2026-12-08T15:30:00+00:00"
+    }
+  ]
+}

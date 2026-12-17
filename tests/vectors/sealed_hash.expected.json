@@ -1,0 +1,8 @@
+{
+  "vector": "sealed_hash",
+  "kind": "sealed_hash",
+  "note": "R5-08, R4-19: the sealed hash leaves out the test-run outputs evidence/test_usage_log.csv and evidence/predictions.parquet",
+  "input": "sealed_hash.input.json",
+  "canonical": "sealed_hash.canonical.json",
+  "sha256": "8e6833315147858945d240f9cec7476c1c419e93e2ff30680baf23aa975c0662"
+}

@@ -1,0 +1,315 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "dcatap": "http://data.europa.eu/r5r/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "adms": "http://www.w3.org/ns/adms#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/"
+  },
+  "@id": "https://example.org/lusmid-tests/fictional-exports/",
+  "@type": "dcat:Dataset",
+  "dct:title": "Fictional monthly exports (LUSMID Level 2 test package)",
+  "dct:description": "Fictional public_reference package for the LUSMID Level 2 self-check tests. Synthetic.",
+  "dct:identifier": "lusmid-l2-test-fictional-exports",
+  "dcat:version": "1.0.0+data.2026-12-08",
+  "dct:issued": {
+    "@value": "2026-12-09T09:00:00+00:00",
+    "@type": "xsd:dateTime"
+  },
+  "dct:conformsTo": [
+    {
+      "@id": "https://w3id.org/lusmid/spec/0.1",
+      "@type": "dct:Standard"
+    }
+  ],
+  "dct:accessRights": {
+    "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC",
+    "@type": "dct:RightsStatement"
+  },
+  "dcat:landingPage": {
+    "@id": "https://example.org/lusmid-tests/fictional-exports",
+    "@type": "foaf:Document"
+  },
+  "dcat:keyword": [
+    "fictional",
+    "exports",
+    "lusmid test"
+  ],
+  "dct:publisher": {
+    "@type": "foaf:Agent",
+    "foaf:name": "LUSMID test suite (fictional publisher)",
+    "dct:type": {
+      "@id": "http://purl.org/adms/publishertype/NonProfitOrganisation",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "NonProfitOrganisation"
+    }
+  },
+  "dcat:contactPoint": {
+    "@type": "vcard:Kind",
+    "vcard:fn": "LUSMID test suite contact (fictional)",
+    "vcard:hasURL": {
+      "@id": "https://example.org/lusmid-tests/contact"
+    }
+  },
+  "dcat:theme": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/ECON",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "Economy and finance"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "https://example.org/lusmid-tests/place/fictional-region-x",
+      "@type": "dct:Location",
+      "dcat:bbox": {
+        "@value": "POLYGON((0 0, 1 0, 1 1, 0 1, 0 0))",
+        "@type": "http://www.opengis.net/ont/geosparql#wktLiteral"
+      },
+      "dcat:centroid": {
+        "@value": "POINT(0.5 0.5)",
+        "@type": "http://www.opengis.net/ont/geosparql#wktLiteral"
+      }
+    }
+  ],
+  "dct:temporal": {
+    "@type": "dct:PeriodOfTime",
+    "dcat:startDate": {
+      "@value": "2026-01-01",
+      "@type": "xsd:date"
+    },
+    "dcat:endDate": {
+      "@value": "2026-03-31",
+      "@type": "xsd:date"
+    }
+  },
+  "adms:identifier": {
+    "@type": "adms:Identifier",
+    "skos:notation": "10.0000/lusmid-test.fictional-exports.v1"
+  },
+  "dcat:distribution": [
+    {
+      "@id": "https://example.org/lusmid-tests/fictional-exports/#distribution-exports",
+      "@type": "dcat:Distribution",
+      "dct:title": "exports",
+      "dcat:accessURL": {
+        "@id": "https://example.org/lusmid-tests/fictional-exports/"
+      },
+      "lusmid:path": "data/exports.csv",
+      "dct:description": "Fictional monthly exports, one row per month and destination",
+      "dct:license": {
+        "@id": "http://publications.europa.eu/resource/authority/licence/CC_BY_4_0",
+        "@type": "dct:LicenseDocument",
+        "dct:identifier": "CC-BY-4.0",
+        "dct:type": {
+          "@id": "http://purl.org/adms/licencetype/Attribution",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "Attribution"
+        }
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://example.org/lusmid-tests/fictional-exports/datapackage.json#/resources/0/schema",
+          "@type": "dct:Standard"
+        }
+      ],
+      "dcat:byteSize": {
+        "@value": "319",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "5633a8840a5b5ad6fd922d5f1dd16b44bb8e2518db2a29dc42e55adf2e72c2f3",
+          "@type": "xsd:hexBinary"
+        }
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/csv",
+        "@type": "dct:MediaType"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV",
+        "@type": "dct:MediaTypeOrExtent"
+      },
+      "dcatap:availability": {
+        "@id": "http://publications.europa.eu/resource/authority/planned-availability/STABLE",
+        "@type": "skos:Concept",
+        "skos:prefLabel": "STABLE"
+      }
+    }
+  ],
+  "dqv:hasQualityMeasurement": [
+    {
+      "@id": "https://example.org/lusmid-tests/fictional-exports/#quality-q-pub-01",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/lusmid-tests/fictional-exports/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-pub-01",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://example.org/lusmid-tests/fictional-exports/#distribution-exports"
+      },
+      "lusmid:field": "value_eur_thousand",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-08T16:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "data_engineer"
+    },
+    {
+      "@id": "https://example.org/lusmid-tests/fictional-exports/#quality-q-pub-02",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/lusmid-tests/fictional-exports/#metric-uniqueness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence/uniqueness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "uniqueness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "coherence"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-pub-02",
+      "lusmid:dimension": "coherence",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:uniqueness",
+      "dqv:computedOn": {
+        "@id": "https://example.org/lusmid-tests/fictional-exports/#distribution-exports"
+      },
+      "lusmid:field": "row_id",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-08T16:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "data_engineer"
+    },
+    {
+      "@id": "https://example.org/lusmid-tests/fictional-exports/#quality-q-pub-03",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/lusmid-tests/fictional-exports/#metric-type_conformance",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence/conformance",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "conformance",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "coherence"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-pub-03",
+      "lusmid:dimension": "coherence",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:type_conformance",
+      "dqv:computedOn": {
+        "@id": "https://example.org/lusmid-tests/fictional-exports/#distribution-exports"
+      },
+      "lusmid:field": "value_eur_thousand",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-08T16:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "data_engineer"
+    },
+    {
+      "@id": "https://example.org/lusmid-tests/fictional-exports/#quality-q-pub-04",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/lusmid-tests/fictional-exports/#metric-code_validity",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence/conformance",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "conformance",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "coherence"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-pub-04",
+      "lusmid:dimension": "coherence",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:code_validity",
+      "dqv:computedOn": {
+        "@id": "https://example.org/lusmid-tests/fictional-exports/#distribution-exports"
+      },
+      "lusmid:field": "destination_code",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-08T16:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "data_engineer"
+    }
+  ],
+  "lusmid:packageHash": "14c637e67b43b70f66eca2bdf0d6ad1e886620a085d1a1ff657aa94ab82fc22e"
+}

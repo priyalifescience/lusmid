@@ -1,0 +1,293 @@
+{
+  "$schema": "https://w3id.org/lusmid/profiles/0.1/datapackage.json",
+  "name": "lusmid-real-tablet-press-10s",
+  "title": "Tablet press data every 10 seconds for 22 real batches",
+  "description": "Compression force, speed, fill depth and other press values, recorded every 10 seconds for 22 real batches of one film-coated tablet. Published by Janja Žagar and Jurij Mihelič, anonymised, CC BY 4.0. No value was changed.",
+  "homepage": "https://priyalifescience.com/lusmid",
+  "keywords": [
+    "tablet press",
+    "time series",
+    "compression",
+    "open data"
+  ],
+  "contributors": [
+    {
+      "title": "Janja Žagar",
+      "roles": [
+        "creator"
+      ]
+    },
+    {
+      "title": "Jurij Mihelič",
+      "roles": [
+        "creator"
+      ]
+    },
+    {
+      "title": "Priya Life Science",
+      "roles": [
+        "publisher"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Žagar J, Mihelič J. Process time series. figshare, 2021",
+      "path": "https://doi.org/10.6084/m9.figshare.16676320.v1"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "lusmid:dcat": {
+    "theme": [
+      {
+        "code": "HEAL",
+        "label": "Health"
+      }
+    ],
+    "contact_point": {
+      "name": "Priya Life Science",
+      "email": "info@priyalifescience.com",
+      "url": "https://priyalifescience.com/lusmid"
+    },
+    "licence_types": {
+      "CC-BY-4.0": "Attribution"
+    },
+    "publisher_type": {
+      "code": "PrivateIndividual(s)",
+      "label": "Private individual(s)"
+    },
+    "publisher_description": "Independent data and news website on the pharma and life-science industry in Ireland, run by its founder",
+    "temporal": {
+      "start": "2019-01-17",
+      "end": "2019-08-26"
+    },
+    "availability": "EXPERIMENTAL"
+  },
+  "lusmid": {
+    "spec": "https://w3id.org/lusmid/spec/0.1",
+    "level_claimed": "2",
+    "profiles": [
+      "lusmid:public-reference/0.1"
+    ],
+    "record_class": "public_reference",
+    "access": "public",
+    "personal_data": "none",
+    "licences": [
+      {
+        "name": "CC-BY-4.0"
+      }
+    ],
+    "dataset_version": "0.1.0",
+    "frozen": true,
+    "regulatory_baseline": "xw-2026.12-a22draft2025-07",
+    "created_at": "2026-12-17T08:00:00+00:00",
+    "package_hash": "db864061a50319c2461771267a6d006646271950acf978e093e1191aabcc6cba"
+  },
+  "resources": [
+    {
+      "name": "tablet_press",
+      "path": "data/tablet_press.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "One row per batch and 10-second reading",
+      "schema": {
+        "fields": [
+          {
+            "name": "source_time",
+            "type": "string",
+            "description": "Time of the reading as written in the source, without a time zone. The authors do not state the zone. Europe/Ljubljana is our assumption, from the address of the authors",
+            "lusmid:origin": "raw",
+            "lusmid:timezoneAssumed": "Europe/Ljubljana"
+          },
+          {
+            "name": "read_at",
+            "type": "datetime",
+            "description": "The same time with an offset, calculated with the assumed time zone Europe/Ljubljana",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-clean-01"
+          },
+          {
+            "name": "campaign",
+            "type": "string",
+            "description": "Campaign: a group of batches made one after the other",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "batch",
+            "type": "string",
+            "description": "Batch number (anonymised by the authors)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product code",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "tbl_speed",
+            "type": "number",
+            "description": "Tablet press speed. The paper says tablets per hour, but the values do not fit that unit, so no unit is stated",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "1"
+          },
+          {
+            "name": "fom",
+            "type": "number",
+            "description": "Filling device speed, rotations per minute",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "/min"
+          },
+          {
+            "name": "main_comp",
+            "type": "number",
+            "description": "Main compression force, mean value",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "kN"
+          },
+          {
+            "name": "tbl_fill",
+            "type": "number",
+            "description": "Tablet fill depth",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          },
+          {
+            "name": "SREL",
+            "type": "number",
+            "description": "Relative deviation of the main compression force, calculated by the press",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "pre_comp",
+            "type": "number",
+            "description": "Pre-compression force, mean value",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "kN"
+          },
+          {
+            "name": "produced",
+            "type": "number",
+            "description": "Good tablets up to this moment",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "{tablet}"
+          },
+          {
+            "name": "waste",
+            "type": "number",
+            "description": "Rejected tablets up to this moment",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "{tablet}"
+          },
+          {
+            "name": "cyl_main",
+            "type": "number",
+            "description": "Cylindrical height at main compression",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          },
+          {
+            "name": "cyl_pre",
+            "type": "number",
+            "description": "Cylindrical height at pre-compression",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "mm"
+          },
+          {
+            "name": "stiffness",
+            "type": "number",
+            "description": "Bottom punch stiffness",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          },
+          {
+            "name": "ejection",
+            "type": "number",
+            "description": "Largest tablet ejection force",
+            "lusmid:origin": "raw",
+            "lusmid:unit": "N"
+          }
+        ],
+        "primaryKey": [
+          "batch",
+          "source_time"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "bytes": 2973044,
+      "hash": "sha256:fe3b9a960ec8aa0aeee284e4539fed2769073114f02904088dfb1eae3fb7871c"
+    },
+    {
+      "name": "refs",
+      "path": "evidence/refs.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Pointer to the download record",
+      "bytes": 481,
+      "hash": "sha256:9919b7331b2b931faa15507d9efc0f704feafeac2d4ae534d47030df919130e5"
+    },
+    {
+      "name": "provenance",
+      "path": "provenance.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Where the data came from and what was changed",
+      "bytes": 2900,
+      "hash": "sha256:e17efedbeefb60a6cf8ced11f09fc2746edb96339b211342ecc1a628800d9736"
+    },
+    {
+      "name": "quality",
+      "path": "quality.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Quality claims, recomputed by the self-check",
+      "bytes": 1781,
+      "hash": "sha256:38429a19d55911c4f76e9fe5af39f3578d09daeb963355a6b49677adbd915f71"
+    },
+    {
+      "name": "dcat",
+      "path": "dcat.jsonld",
+      "lusmid:role": "view",
+      "mediatype": "application/ld+json",
+      "description": "DCAT-AP 3.0.1 view generated by lusmid build",
+      "bytes": 8879,
+      "hash": "sha256:8f186d9c0278d1d1137aa596061fdbce0124e5c5a9e80c28f282f1a470727ca2"
+    },
+    {
+      "name": "readme",
+      "path": "README.md",
+      "lusmid:role": "card",
+      "mediatype": "text/markdown",
+      "bytes": 2447,
+      "hash": "sha256:a8d5866c33f6b9b5988ff91883b397548d081399ac6514b08ebc0adbc8aee3ee"
+    },
+    {
+      "name": "dictionary",
+      "path": "dictionary.csv",
+      "lusmid:role": "view",
+      "mediatype": "text/csv",
+      "description": "Data dictionary generated from the Table Schemas (R5-31)",
+      "bytes": 1872,
+      "hash": "sha256:b4f2864d55f0e3eb2b173c516610e4408a8121c9186983d6d879a442fdb40b7f"
+    },
+    {
+      "name": "croissant-json",
+      "path": "croissant.json",
+      "lusmid:role": "view",
+      "mediatype": "application/json",
+      "bytes": 12408,
+      "hash": "sha256:2c149a39093a72cbcc986da2c11a1ea0d2e86bb10171ea8ed49ec6003335be1a"
+    }
+  ]
+}

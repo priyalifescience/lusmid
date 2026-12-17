@@ -1,0 +1,33 @@
+{
+  "$comment": "LUSMID 0.1 allowed media types (check P1-FMT-01). The specification names the formats (L1-1: Parquet recommended, CSV, JSON/JSONL, images and spectra in original capture format) but gives no list; this list is the build's proposal (SPEC_ISSUES item 7). 'table' types may hold a table; 'capture' types are allowed only under a FileSet folder or as evidence, never as the only copy of a table. DRAFT.",
+  "version": "0.1.0-draft",
+  "by_extension": {
+    ".parquet": {"mediatype": "application/vnd.apache.parquet", "class": "table"},
+    ".csv": {"mediatype": "text/csv", "class": "table"},
+    ".json": {"mediatype": "application/json", "class": "structured"},
+    ".jsonl": {"mediatype": "application/jsonl", "class": "structured"},
+    ".jsonld": {"mediatype": "application/ld+json", "class": "structured"},
+    ".yaml": {"mediatype": "application/yaml", "class": "structured"},
+    ".yml": {"mediatype": "application/yaml", "class": "structured"},
+    ".md": {"mediatype": "text/markdown", "class": "text"},
+    ".txt": {"mediatype": "text/plain", "class": "text"},
+    ".svg": {"mediatype": "image/svg+xml", "class": "text"},
+    ".html": {"mediatype": "text/html", "class": "text"},
+    ".png": {"mediatype": "image/png", "class": "capture"},
+    ".jpg": {"mediatype": "image/jpeg", "class": "capture"},
+    ".jpeg": {"mediatype": "image/jpeg", "class": "capture"},
+    ".tif": {"mediatype": "image/tiff", "class": "capture"},
+    ".tiff": {"mediatype": "image/tiff", "class": "capture"},
+    ".dcm": {"mediatype": "application/dicom", "class": "capture"},
+    ".jdx": {"mediatype": "chemical/x-jcamp-dx", "class": "capture"},
+    ".dx": {"mediatype": "chemical/x-jcamp-dx", "class": "capture"},
+    ".spc": {"mediatype": "application/octet-stream", "class": "capture"},
+    ".mzml": {"mediatype": "application/xml", "class": "capture"},
+    ".pdf": {"mediatype": "application/pdf", "class": "document"}
+  },
+  "exact_names": {
+    "SHA256SUMS": {"mediatype": "text/plain", "class": "text"},
+    "conformance_report.json.sha256": {"mediatype": "text/plain", "class": "text"}
+  },
+  "$comment_document": "PDF is allowed only as a document (for example a cited procedure or a scanned original under a FileSet); a table supplied only as PDF or image fails P1-FMT-01 (L1-1)."
+}

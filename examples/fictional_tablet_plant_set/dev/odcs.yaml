@@ -1,0 +1,507 @@
+apiVersion: v3.2.0
+kind: DataContract
+id: lusmid-example-fictional-tablet-plant-critical-use-development
+name: 'Fictional tablet plant, fictional critical AI use: model features (LUSMID module C example) (development package)'
+version: 0.3.0+data.2026-12-08
+description:
+  purpose: 'To show what a LUSMID package set for a critical AI use looks like (module C, Level 3+C), and to test the self-check tool on it. The fictional AI use (evidence/intendeduse.json, critical): the fictional dissolution-risk model FX-DISS-RISK 1.0.0 decides which low-risk fictional batches may skip the dissolution test at release. Its decision is applied without a person reviewing each batch, so it has a direct impact on product quality. The model is built in-house: the regulated user is its own supplier. This package is one member of a set made by lusmid seal. The development package (role development) holds the training and tuning batches and the module C records; the sealed test package (role test) holds the test batches, the test-run log and the predictions, and stays in the fictional custody repository. Both members carry this card.'
+  usage: 'Learning the LUSMID module C format, testing tools that read LUSMID package sets, and showing how a site could keep the test data of a critical AI use apart from development. Level 3 and 3+C are provisional in LUSMID 0.1: the self-check gives advice only and never confirms more than Level 2.'
+  limitations: 'Not for: any real GMP decision, such as batch release or skipping a release test; training, tuning or testing a real model, or as test evidence for one (Annex 22 draft s.5.6); showing that any real custody repository or test plan is adequate'
+  customProperties:
+  - property: lusmid:description
+    value: 'FICTIONAL gmp_record example package for the LUSMID self-check tool: per-batch model features derived from the fictional tablet plant example, for a fictional critical AI use; the input of `lusmid seal` (module C). Every record is synthetic; it can never be GMP evidence.'
+    vendor: lusmid
+servers:
+- id: mes:MES-01
+  server: mes:MES-01
+  type: custom
+  description: System of record (LUSMID R5-22); no connection details are given
+  customProperties:
+  - property: lusmid:systemOfRecord
+    value: mes:MES-01
+    vendor: lusmid
+  - property: lusmid:tables
+    value:
+    - dissolution_model_features
+    vendor: lusmid
+  - property: lusmid:systemOfRecordRefs
+    value:
+    - ref-val-mes-01
+    vendor: lusmid
+- id: lims:LIMS-01
+  server: lims:LIMS-01
+  type: custom
+  description: System of record (LUSMID R5-22); no connection details are given
+  customProperties:
+  - property: lusmid:systemOfRecord
+    value: lims:LIMS-01
+    vendor: lusmid
+- id: historian:HIST-01
+  server: historian:HIST-01
+  type: custom
+  description: System of record (LUSMID R5-22); no connection details are given
+  customProperties:
+  - property: lusmid:systemOfRecord
+    value: historian:HIST-01
+    vendor: lusmid
+- id: eqms:QMS-01
+  server: eqms:QMS-01
+  type: custom
+  description: System of record (LUSMID R5-22); no connection details are given
+  customProperties:
+  - property: lusmid:systemOfRecord
+    value: eqms:QMS-01
+    vendor: lusmid
+context:
+  instructions: 'Learning the LUSMID module C format, testing tools that read LUSMID package sets, and showing how a site could keep the test data of a critical AI use apart from development. Level 3 and 3+C are provisional in LUSMID 0.1: the self-check gives advice only and never confirms more than Level 2. Data criticality: high (lusmid.governance.data_criticality).'
+  constraints:
+  - id: lusmid-not-for-1
+    constraint: 'Not for: any real GMP decision, such as batch release or skipping a release test'
+    customProperties:
+    - property: lusmid:source
+      value: README.md, Uses, Not for
+      vendor: lusmid
+  - id: lusmid-not-for-2
+    constraint: 'Not for: training, tuning or testing a real model, or as test evidence for one (Annex 22 draft s.5.6)'
+    customProperties:
+    - property: lusmid:source
+      value: README.md, Uses, Not for
+      vendor: lusmid
+  - id: lusmid-not-for-3
+    constraint: 'Not for: showing that any real custody repository or test plan is adequate'
+    customProperties:
+    - property: lusmid:source
+      value: README.md, Uses, Not for
+      vendor: lusmid
+  - id: lusmid-residency
+    constraint: 'Process and store only in: IE (lusmid.residency)'
+    customProperties:
+    - property: lusmid:residency
+      value:
+      - IE
+      vendor: lusmid
+  - id: lusmid-external-llm
+    constraint: 'No external LLM processing: do not send these data to an AI service outside the company''s control (lusmid.external_llm_allowed = false)'
+    customProperties:
+    - property: lusmid:externalLlmAllowed
+      value: false
+      vendor: lusmid
+schema:
+- name: dissolution_model_features
+  physicalName: data/dissolution_model_features.csv
+  physicalType: file
+  logicalType: object
+  description: Fictional per-batch model features and label for the dissolution-risk use (Level 3)
+  properties:
+  - name: batch_id
+    logicalType: string
+    physicalType: string
+    description: Batch identifier (batch_records.batch_id)
+    primaryKey: true
+    primaryKeyPosition: 1
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: product_code
+    logicalType: string
+    physicalType: string
+    description: Product code
+    customProperties:
+    - property: lusmid:vocabulary
+      value: codelists/products.csv
+      vendor: lusmid
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+    - property: lusmid:subgroup
+      value: product
+      vendor: lusmid
+  - name: line_id
+    logicalType: string
+    physicalType: string
+    description: Line identifier
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+    - property: lusmid:subgroup
+      value: line
+      vendor: lusmid
+  - name: gran_temp_actual
+    logicalType: number
+    physicalType: number
+    description: Wet-mix temperature at the end of the phase
+    customProperties:
+    - property: lusmid:unit
+      value: Cel
+      vendor: lusmid
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-features-01
+      vendor: lusmid
+  - name: dry_temp_actual
+    logicalType: number
+    physicalType: number
+    description: Dryer inlet temperature at the end of the phase
+    customProperties:
+    - property: lusmid:unit
+      value: Cel
+      vendor: lusmid
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-features-01
+      vendor: lusmid
+  - name: water_pct
+    logicalType: number
+    physicalType: number
+    description: Water content release result
+    customProperties:
+    - property: lusmid:unit
+      value: '%'
+      vendor: lusmid
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-features-01
+      vendor: lusmid
+    quality:
+    - id: q-feat-01
+      type: library
+      name: completeness
+      description: 'completeness: target 1.0, declared result 1.0 (quality.json claim q-feat-01, lusmid-validate:completeness)'
+      dimension: completeness
+      customProperties:
+      - property: lusmid:claimId
+        value: q-feat-01
+        vendor: lusmid
+      - property: lusmid:emaDqfDimension
+        value: extensiveness
+        vendor: lusmid
+      - property: lusmid:emaDqfSubDimension
+        value: completeness
+        vendor: lusmid
+      - property: lusmid:methodRef
+        value: lusmid-validate:completeness
+        vendor: lusmid
+      - property: lusmid:target
+        value: 1.0
+        vendor: lusmid
+      - property: lusmid:result
+        value: 1.0
+        vendor: lusmid
+      - property: lusmid:tolerance
+        value: 0.0005
+        vendor: lusmid
+      - property: lusmid:checkedAt
+        value: '2026-12-08T16:00:00+00:00'
+        vendor: lusmid
+      - property: lusmid:checkedByRole
+        value: data_engineer
+        vendor: lusmid
+      - property: lusmid:evidence
+        value: conformance_report.json#P1-QUA-02
+        vendor: lusmid
+      - property: lusmid:scope
+        value:
+          table: dissolution_model_features
+          field: water_pct
+        vendor: lusmid
+      metric: missingValues
+      arguments:
+        missingValues:
+        - ''
+      unit: percent
+      mustBeLessOrEqualTo: 0.0
+  - name: yield_pct
+    logicalType: number
+    physicalType: number
+    description: Batch yield
+    customProperties:
+    - property: lusmid:unit
+      value: '%'
+      vendor: lusmid
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-features-01
+      vendor: lusmid
+  - name: gran_temp_z
+    logicalType: number
+    physicalType: number
+    description: Wet-mix temperature, z-score fitted on train
+    customProperties:
+    - property: lusmid:unit
+      value: '1'
+      vendor: lusmid
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-normalise-01
+      vendor: lusmid
+  - name: diss_at_risk
+    logicalType: boolean
+    physicalType: boolean
+    description: 'Label: DISS30 result below 87.0 % (fictional SME choice)'
+    customProperties:
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-features-01
+      vendor: lusmid
+  - name: label_batch_id
+    logicalType: string
+    physicalType: string
+    description: Label verification batch (evidence/labels.json)
+    customProperties:
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-features-01
+      vendor: lusmid
+  - name: review_status
+    logicalType: string
+    physicalType: string
+    description: Review state of the source batch record
+    customProperties:
+    - property: lusmid:vocabulary
+      value: codelists/review_status.csv
+      vendor: lusmid
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-features-01
+      vendor: lusmid
+  - name: recorded_at
+    logicalType: timestamp
+    physicalType: datetime
+    description: When the feature row was written
+    customProperties:
+    - property: lusmid:origin
+      value: derived
+      vendor: lusmid
+    - property: lusmid:derivedBy
+      value: act-normalise-01
+      vendor: lusmid
+  - name: is_synthetic
+    logicalType: boolean
+    physicalType: boolean
+    description: 'Always true: every record is fictional (R6-34)'
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  customProperties:
+  - property: lusmid:role
+    value: data
+    vendor: lusmid
+  - property: lusmid:recordStatus
+    value: derived_extract
+    vendor: lusmid
+  - property: lusmid:systemOfRecord
+    value:
+      ref_id: ref-val-mes-01
+    vendor: lusmid
+  - property: lusmid:originalMedium
+    value: electronic
+    vendor: lusmid
+  - property: lusmid:alcoaMap
+    value:
+      record_id: batch_id
+      actor:
+        constant: S-ETL001
+        actor_kind: system
+        evidence:
+          ref_id: ref-val-etl-01
+      actor_role:
+        constant: feature_pipeline
+      recorded_at: recorded_at
+      source_system_id:
+        constant: mes:MES-01
+      batch_or_material_id: batch_id
+      review_status: review_status
+    vendor: lusmid
+  - property: lusmid:reviewState
+    value: all_final
+    vendor: lusmid
+  - property: lusmid:manualEntry
+    value: false
+    vendor: lusmid
+  - property: lusmid:foreignKeys
+    value:
+    - fields:
+      - product_code
+      reference:
+        resource: products
+        fields:
+        - code
+    - fields:
+      - review_status
+      reference:
+        resource: review_status
+        fields:
+        - code
+    vendor: lusmid
+- name: products
+  physicalName: codelists/products.csv
+  physicalType: file
+  logicalType: object
+  description: Code list of fictional products
+  properties:
+  - name: code
+    logicalType: string
+    physicalType: string
+    description: Code
+    primaryKey: true
+    primaryKeyPosition: 1
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: label
+    logicalType: string
+    physicalType: string
+    description: Label
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: version
+    logicalType: string
+    physicalType: string
+    description: Code list version
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  customProperties:
+  - property: lusmid:role
+    value: codelist
+    vendor: lusmid
+- name: review_status
+  physicalName: codelists/review_status.csv
+  physicalType: file
+  logicalType: object
+  description: Code list of review states (fictional site)
+  properties:
+  - name: code
+    logicalType: string
+    physicalType: string
+    description: Code
+    primaryKey: true
+    primaryKeyPosition: 1
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: label
+    logicalType: string
+    physicalType: string
+    description: Label
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: final
+    logicalType: boolean
+    physicalType: boolean
+    description: Final review status
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  - name: version
+    logicalType: string
+    physicalType: string
+    description: Code list version
+    customProperties:
+    - property: lusmid:origin
+      value: raw
+      vendor: lusmid
+  customProperties:
+  - property: lusmid:role
+    value: codelist
+    vendor: lusmid
+team:
+  name: lusmid-example-fictional-tablet-plant-critical-use-development governance roles
+  members:
+  - username: U-6WB3NF
+    role: qc_data_owner
+    description: lusmid governance.data_owner
+  - username: U-0RT4HJ
+    role: process_sme
+    description: lusmid governance.process_sme
+  - username: U-5KD20M
+    role: qa_approver
+    description: lusmid governance.qa_approver
+roles:
+- role: qc_data_owner
+  description: LUSMID governance role (data_owner); access is granted in the site's own systems
+- role: process_sme
+  description: LUSMID governance role (process_sme); access is granted in the site's own systems
+- role: qa_approver
+  description: LUSMID governance role (qa_approver); access is granted in the site's own systems
+authoritativeDefinitions:
+- url: https://w3id.org/lusmid/spec/0.1
+  type: specification
+  description: LUSMID specification; odcs.yaml follows clause 5.8.2
+customProperties:
+- property: lusmid:packageHash
+  value: 0e2faae301b3788b6f867d8718fb3b824bee7a9db6fbb028ba341732d7d42e24
+  vendor: lusmid
+  description: canonical hash of datapackage.json (R5-08, R5-14)
+- property: lusmid:spec
+  value: https://w3id.org/lusmid/spec/0.1
+  vendor: lusmid
+- property: lusmid:levelClaimed
+  value: 3+C
+  vendor: lusmid
+- property: lusmid:profiles
+  value:
+  - lusmid:gmp-record/0.1
+  vendor: lusmid
+- property: lusmid:recordClass
+  value: gmp_record
+  vendor: lusmid
+- property: lusmid:access
+  value: restricted
+  vendor: lusmid
+- property: lusmid:personalData
+  value: pseudonymised
+  vendor: lusmid
+- property: lusmid:datasetVersion
+  value: 0.3.0+data.2026-12-08
+  vendor: lusmid
+- property: lusmid:frozen
+  value: true
+  vendor: lusmid
+- property: lusmid:createdAt
+  value: '2026-12-09T09:00:00+00:00'
+  vendor: lusmid
+- property: lusmid:regulatoryBaseline
+  value: xw-2026.12-a22draft2025-07
+  vendor: lusmid
+- property: lusmid:licences
+  value:
+  - name: CC0-1.0
+  vendor: lusmid
+- property: lusmid:residency
+  value:
+  - IE
+  vendor: lusmid
+- property: lusmid:externalLlmAllowed
+  value: false
+  vendor: lusmid
+- property: lusmid:gmpScopeDecision
+  value: in_gmp
+  vendor: lusmid

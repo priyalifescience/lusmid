@@ -1,0 +1,2 @@
+ref_id,system,document_id,version,status,effective_from,effective_to,approved_at,sha256,bound_sha256
+ref-scope-01,eqms:QMS-01,QA-SCOPE-0001,1,effective,2026-01-02,,2026-01-02T10:00:00+00:00,be9145cc478dd6db8205b563e5aa502860e1b2df4458896e8ec1048da2736e88,

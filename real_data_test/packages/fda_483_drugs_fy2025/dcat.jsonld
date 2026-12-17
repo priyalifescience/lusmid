@@ -1,0 +1,341 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "dcatap": "http://data.europa.eu/r5r/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "adms": "http://www.w3.org/ns/adms#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/"
+  },
+  "@id": "https://priyalifescience.com/lusmid/",
+  "@type": "dcat:Dataset",
+  "dct:title": "FDA inspection findings for drugs, fiscal year 2025",
+  "dct:description": "How often FDA investigators cited each rule on Form 483 for drugs, in inspections that ended from 1 October 2024 to 30 September 2025. Source: US FDA, public domain.",
+  "dct:identifier": "lusmid-real-fda-483-drugs-fy2025",
+  "dcat:version": "0.1.0",
+  "dct:issued": {
+    "@value": "2026-12-17T08:00:00+00:00",
+    "@type": "xsd:dateTime"
+  },
+  "dct:conformsTo": [
+    {
+      "@id": "https://w3id.org/lusmid/spec/0.1",
+      "@type": "dct:Standard"
+    }
+  ],
+  "dct:accessRights": {
+    "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC",
+    "@type": "dct:RightsStatement"
+  },
+  "dcat:landingPage": {
+    "@id": "https://priyalifescience.com/lusmid",
+    "@type": "foaf:Document"
+  },
+  "dcat:keyword": [
+    "GMP",
+    "FDA 483",
+    "inspection",
+    "open data"
+  ],
+  "dct:publisher": {
+    "@type": "foaf:Agent",
+    "foaf:name": "Priya Life Science",
+    "dct:type": {
+      "@id": "http://purl.org/adms/publishertype/PrivateIndividual(s)",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "Private individual(s)"
+    },
+    "dct:description": "Independent data and news website on the pharma and life-science industry in Ireland, run by its founder"
+  },
+  "dcat:contactPoint": {
+    "@type": "vcard:Kind",
+    "vcard:fn": "Priya Life Science",
+    "vcard:hasEmail": {
+      "@id": "mailto:info@priyalifescience.com"
+    },
+    "vcard:hasURL": {
+      "@id": "https://priyalifescience.com/lusmid"
+    }
+  },
+  "dcat:theme": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/HEAL",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "Health"
+    }
+  ],
+  "dct:temporal": {
+    "@type": "dct:PeriodOfTime",
+    "dcat:startDate": {
+      "@value": "2024-10-01",
+      "@type": "xsd:date"
+    },
+    "dcat:endDate": {
+      "@value": "2025-09-30",
+      "@type": "xsd:date"
+    }
+  },
+  "dcat:distribution": [
+    {
+      "@id": "https://priyalifescience.com/lusmid/#distribution-fda_483_drugs",
+      "@type": "dcat:Distribution",
+      "dct:title": "fda_483_drugs",
+      "dcat:accessURL": {
+        "@id": "https://priyalifescience.com/lusmid/"
+      },
+      "lusmid:path": "data/fda_483_drugs.csv",
+      "dct:description": "One row per citation text",
+      "dct:license": {
+        "@id": "https://www.fda.gov/about-fda/about-website/website-policies",
+        "@type": "dct:LicenseDocument",
+        "dct:type": {
+          "@id": "http://purl.org/adms/licencetype/PublicDomain",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "PublicDomain"
+        }
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://priyalifescience.com/lusmid/datapackage.json#/resources/0/schema",
+          "@type": "dct:Standard"
+        }
+      ],
+      "dcat:byteSize": {
+        "@value": "82161",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "dbe7b513c6f62f1e83a462776f2744ea2b952379003c121b67883503d57ad5c7",
+          "@type": "xsd:hexBinary"
+        }
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/csv",
+        "@type": "dct:MediaType"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV",
+        "@type": "dct:MediaTypeOrExtent"
+      },
+      "dcatap:availability": {
+        "@id": "http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL",
+        "@type": "skos:Concept",
+        "skos:prefLabel": "EXPERIMENTAL"
+      }
+    }
+  ],
+  "dqv:hasQualityMeasurement": [
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-cite_id",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-cite_id",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-fda_483_drugs"
+      },
+      "lusmid:field": "cite_id",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-cfr_reference",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-cfr_reference",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-fda_483_drugs"
+      },
+      "lusmid:field": "cfr_reference",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-short_description",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-short_description",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-fda_483_drugs"
+      },
+      "lusmid:field": "short_description",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-long_description",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-long_description",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-fda_483_drugs"
+      },
+      "lusmid:field": "long_description",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-frequency",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-frequency",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-fda_483_drugs"
+      },
+      "lusmid:field": "frequency",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    }
+  ],
+  "lusmid:packageHash": "040be5ade82405b1670608b6308104fc49d30124bb1e48523cb2f272e859e849"
+}

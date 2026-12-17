@@ -1,0 +1,489 @@
+{
+  "suite_version": "0.1.0-draft",
+  "note": "FICTIONAL Level 2 fixtures. Run each fixture with its options (paths relative to this file). good_gmp and good_public confirm Level 2; each other fixture fails (or, for a W check, warns on) exactly its check and no other check. Broken gmp_record copies are pre-release: P2-REL-01 is not-run 'pre-release' (non-blocking) and P2-ANC-01 advisory there.",
+  "fixtures": [
+    {
+      "fixture": "good_gmp",
+      "check": null,
+      "broken": null,
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [],
+      "expect_warn": [],
+      "level_confirmed": 2
+    },
+    {
+      "fixture": "good_gmp",
+      "check": null,
+      "broken": null,
+      "options": {
+        "qms_index": "qms_index.csv",
+        "verify_release": true
+      },
+      "expect_fail": [],
+      "expect_warn": [],
+      "level_confirmed": 2
+    },
+    {
+      "fixture": "good_public",
+      "check": null,
+      "broken": null,
+      "options": {},
+      "expect_fail": [],
+      "expect_warn": [],
+      "level_confirmed": 2
+    },
+    {
+      "fixture": "P1-PRV-01",
+      "check": "P1-PRV-01",
+      "broken": "an activity ends before it starts",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-PRV-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-LIN-01",
+      "check": "P1-LIN-01",
+      "broken": "a derived field names an activity that is not in provenance.json",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-LIN-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-LIN-02",
+      "check": "P1-LIN-02",
+      "broken": "an activity's code reference is a bare commit (no change_control pointer)",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-LIN-02"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-XFR-01",
+      "check": "P1-XFR-01",
+      "broken": "source_count is one more than package_count + package-scope exclusions",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-XFR-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-EXC-01",
+      "check": "P1-EXC-01",
+      "broken": "an exclusion row has an empty justification",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-EXC-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-QUA-01",
+      "check": "P1-QUA-01",
+      "broken": "a quality claim has no checker (checked_by_role)",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-QUA-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-QUA-02",
+      "check": "P1-QUA-02",
+      "broken": "a completeness claim of 0.8571 where the table gives 1.0",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-QUA-02"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-VER-01",
+      "check": "P1-VER-01",
+      "broken": "a column removed with a MINOR version step (1.0.0 -> 1.1.0)",
+      "options": {
+        "previous": "previous/lusmid-l2-test-fictional-exports-1.0.0"
+      },
+      "expect_fail": [
+        "P1-VER-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-DIC-01",
+      "check": "P1-DIC-01",
+      "broken": "dictionary.csv missing",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-DIC-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-CAT-01",
+      "check": "P1-CAT-01",
+      "broken": "the dcat.jsonld distribution has no dcat:accessURL (mandatory)",
+      "options": {},
+      "expect_fail": [
+        "P1-CAT-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-ODCS-01",
+      "check": "P1-ODCS-01",
+      "broken": "odcs.yaml customProperties carry vendor 'example-vendor', not 'lusmid'",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-ODCS-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-ODCS-02",
+      "check": "P1-ODCS-02",
+      "broken": "odcs.yaml servers hold a user:password@ URI",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-ODCS-02",
+        "P1-SEC-02"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 0,
+      "allowed_co_failures": {
+        "checks": [
+          "P1-SEC-02"
+        ],
+        "reason": "the password in the URI is a credential for P1-SEC-02 too"
+      }
+    },
+    {
+      "fixture": "P1-REF-01",
+      "check": "P1-REF-01",
+      "broken": "a pointer attested by 'QA-TEAM' (not an individual pseudonymous ID)",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-REF-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-REF-02",
+      "check": "P1-REF-02",
+      "broken": "the QMS index meta file names exported_by 'QA-TEAM' (not an individual)",
+      "options": {
+        "qms_index": "qms/P1-REF-02_qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-REF-02"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-REF-03",
+      "check": "P1-REF-03",
+      "broken": "an activity started before the SOP it cites became effective",
+      "options": {
+        "qms_index": "qms/P1-REF-03_qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-REF-03"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P1-SNAP-01",
+      "check": "P1-SNAP-01",
+      "broken": "pushdown sampling declared without a method (R5-36)",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P1-SNAP-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-MAN-01",
+      "check": "P2-MAN-01",
+      "broken": "manual transcription feeds a critical field with no second-person verification pointer",
+      "options": {
+        "qms_index": "qms_index.csv",
+        "strict": true
+      },
+      "expect_fail": [],
+      "expect_warn": [
+        "P2-MAN-01"
+      ],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-ALC-01",
+      "check": "P2-ALC-01",
+      "broken": "the qc_results alcoaMap lacks instrument_or_equipment_id",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P2-ALC-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-ALC-02",
+      "check": "P2-ALC-02",
+      "broken": "actor_role maps to the actor column",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P2-ALC-02"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-ALC-03",
+      "check": "P2-ALC-03",
+      "broken": "a recorded_at later than the package creation time",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P2-ALC-03"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-ALC-04",
+      "check": "P2-ALC-04",
+      "broken": "a not-final review status in a table declared all_final",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P2-ALC-04"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-ALC-05",
+      "check": "P2-ALC-05",
+      "broken": "a system actor without a validation_report or sop pointer",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P2-ALC-05"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-GOV-01",
+      "check": "P2-GOV-01",
+      "broken": "the data-risk class has no rationale",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P2-GOV-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-GOV-02",
+      "check": "P2-GOV-02",
+      "broken": "outside_gmp, and the card's Not for list names no GMP decision",
+      "options": {
+        "qms_index": "qms_index.csv",
+        "strict": true
+      },
+      "expect_fail": [],
+      "expect_warn": [
+        "P2-GOV-02"
+      ],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-AUD-01",
+      "check": "P2-AUD-01",
+      "broken": "one source system has no electronic-copy confirmation (R6-11 d)",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P2-AUD-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-RET-01",
+      "check": "P2-RET-01",
+      "broken": "retention read_only is false",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P2-RET-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-HYB-01",
+      "check": "P2-HYB-01",
+      "broken": "a hybrid table with no capture-procedure or verification pointer",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P2-HYB-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-SDV-01",
+      "check": "P2-SDV-01",
+      "broken": "the source verifier is the data engineer who ran the extraction",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P2-SDV-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-TXT-01",
+      "check": "P2-TXT-01",
+      "broken": "no redaction step in evidence/preprocessing.json",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P2-TXT-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-REL-01",
+      "check": "P2-REL-01",
+      "broken": "release_ref.json cites a report content hash that is not the pre-release report's",
+      "options": {
+        "qms_index": "qms_index.csv",
+        "verify_release": true
+      },
+      "expect_fail": [
+        "P2-REL-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P2-ANC-01",
+      "check": "P2-ANC-01",
+      "broken": "an unreleased frozen gmp_record package (outside_gmp) in a release-verification run",
+      "options": {
+        "qms_index": "qms_index.csv",
+        "verify_release": true
+      },
+      "expect_fail": [
+        "P2-ANC-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P4-QC-01",
+      "check": "P4-QC-01",
+      "broken": "an invalidated result whose investigation pointer is not in evidence/refs.json",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P4-QC-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P4-QC-02",
+      "check": "P4-QC-02",
+      "broken": "specification_id is neither a column nor mapped",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P4-QC-02"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    },
+    {
+      "fixture": "P4-BAT-01",
+      "check": "P4-BAT-01",
+      "broken": "a time-series table declares no lusmid:retrievalMode",
+      "options": {
+        "qms_index": "qms_index.csv"
+      },
+      "expect_fail": [
+        "P4-BAT-01"
+      ],
+      "expect_warn": [],
+      "level_confirmed": 1
+    }
+  ]
+}

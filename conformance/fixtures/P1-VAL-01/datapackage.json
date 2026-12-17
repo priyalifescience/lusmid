@@ -1,0 +1,472 @@
+{
+  "$schema": "https://w3id.org/lusmid/profiles/0.1/datapackage.json",
+  "name": "lusmid-example-fictional-tablet-plant",
+  "title": "Fictional tablet plant: batch, QC and deviation records (LUSMID example)",
+  "description": "FICTIONAL gmp_record example package for the LUSMID self-check tool. Every record is synthetic; it can never be GMP evidence.",
+  "homepage": "https://priyalifescience.com/lusmid/examples/fictional-tablet-plant",
+  "contributors": [
+    {
+      "title": "Priya Life Science (LUSMID maintainers)",
+      "roles": [
+        "creator"
+      ]
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "lusmid": {
+    "spec": "https://w3id.org/lusmid/spec/0.1",
+    "level_claimed": "1",
+    "profiles": [
+      "lusmid:gmp-record/0.1"
+    ],
+    "record_class": "gmp_record",
+    "access": "public",
+    "personal_data": "none",
+    "licences": [
+      {
+        "name": "CC0-1.0"
+      }
+    ],
+    "dataset_version": "0.1.0+data.2026-12-09",
+    "frozen": true,
+    "regulatory_baseline": "xw-2026.12-a22draft2025-07",
+    "created_at": "2026-12-09T09:00:00+00:00",
+    "actor_id_pattern": "^U-[A-Z0-9]{6}$",
+    "synthetic_example": true,
+    "governance": {
+      "gmp_scope_decision": {
+        "decision": "in_gmp",
+        "approval": {
+          "ref_id": "ref-scope-01",
+          "sha256": "be9145cc478dd6db8205b563e5aa502860e1b2df4458896e8ec1048da2736e88"
+        }
+      }
+    },
+    "package_hash": "1b2cb102e4b69dbbf61cf59e6346f58452a81c62e23b276ac760179d6531aaab"
+  },
+  "resources": [
+    {
+      "name": "batch_records",
+      "path": "data/batch_records.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "Fictional batch records, one row per batch",
+      "schema": {
+        "fields": [
+          {
+            "name": "batch_id",
+            "type": "string",
+            "description": "Batch identifier"
+          },
+          {
+            "name": "product_code",
+            "type": "string",
+            "description": "Product code",
+            "lusmid:vocabulary": "codelists/products.csv"
+          },
+          {
+            "name": "line_id",
+            "type": "string",
+            "description": "Packing line identifier"
+          },
+          {
+            "name": "started_at",
+            "type": "datetime",
+            "description": "Start of compression"
+          },
+          {
+            "name": "ended_at",
+            "type": "datetime",
+            "description": "End of compression"
+          },
+          {
+            "name": "theoretical_tablets",
+            "type": "integer",
+            "description": "Theoretical batch size",
+            "lusmid:unit": "{count}"
+          },
+          {
+            "name": "yield_pct",
+            "type": "number",
+            "description": "Batch yield against the theoretical size",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "tablets_made",
+            "type": "integer",
+            "description": "Tablets made",
+            "lusmid:unit": "{count}"
+          },
+          {
+            "name": "operator",
+            "type": "string",
+            "description": "Pseudonymous ID of the person (fictional)"
+          },
+          {
+            "name": "recorded_at",
+            "type": "datetime",
+            "description": "When the batch record was completed"
+          },
+          {
+            "name": "is_synthetic",
+            "type": "boolean",
+            "description": "Always true: every record is fictional (R6-34)",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          }
+        ],
+        "primaryKey": [
+          "batch_id"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "lusmid:recordStatus": "derived_extract",
+        "lusmid:originalMedium": "electronic",
+        "lusmid:systemOfRecord": {
+          "ref_id": "ref-mes-01"
+        },
+        "foreignKeys": [
+          {
+            "fields": [
+              "product_code"
+            ],
+            "reference": {
+              "resource": "products",
+              "fields": [
+                "code"
+              ]
+            }
+          }
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 8128,
+      "hash": "sha256:f7c7212f0c5860d630ed0a01b1aa6809ccd98bcee116b3c9a60e137a9f588103"
+    },
+    {
+      "name": "qc_results",
+      "path": "data/qc_results.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "Fictional release test results, one row per result",
+      "schema": {
+        "fields": [
+          {
+            "name": "result_id",
+            "type": "string",
+            "description": "Result identifier"
+          },
+          {
+            "name": "batch_id",
+            "type": "string",
+            "description": "Batch tested"
+          },
+          {
+            "name": "test_code",
+            "type": "string",
+            "description": "Test code",
+            "lusmid:vocabulary": "codelists/qc_tests.csv"
+          },
+          {
+            "name": "analyst",
+            "type": "string",
+            "description": "Pseudonymous ID of the person (fictional)"
+          },
+          {
+            "name": "tested_at",
+            "type": "datetime",
+            "description": "When the result was entered"
+          },
+          {
+            "name": "result_pct",
+            "type": "number",
+            "description": "Reported result",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "limit_min_pct",
+            "type": "number",
+            "description": "Lower limit; empty when the limit is one-sided",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "limit_max_pct",
+            "type": "number",
+            "description": "Upper limit; empty when the limit is one-sided",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "within_limits",
+            "type": "boolean",
+            "description": "Result within its limits",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          },
+          {
+            "name": "is_synthetic",
+            "type": "boolean",
+            "description": "Always true: every record is fictional (R6-34)",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          }
+        ],
+        "primaryKey": [
+          "result_id"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "lusmid:recordStatus": "derived_extract",
+        "lusmid:originalMedium": "electronic",
+        "lusmid:systemOfRecord": {
+          "ref_id": "ref-lims-01"
+        },
+        "foreignKeys": [
+          {
+            "fields": [
+              "batch_id"
+            ],
+            "reference": {
+              "resource": "batch_records",
+              "fields": [
+                "batch_id"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "test_code"
+            ],
+            "reference": {
+              "resource": "qc_tests",
+              "fields": [
+                "code"
+              ]
+            }
+          }
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 15147,
+      "hash": "sha256:0266276b071ba72001d9a345a960ce5a5ff8170f39bf0489dd134db8aac9716c"
+    },
+    {
+      "name": "deviations",
+      "path": "data/deviations.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "Fictional deviations, one row per deviation",
+      "schema": {
+        "fields": [
+          {
+            "name": "deviation_id",
+            "type": "string",
+            "description": "Deviation identifier"
+          },
+          {
+            "name": "batch_id",
+            "type": "string",
+            "description": "Batch concerned"
+          },
+          {
+            "name": "opened_at",
+            "type": "datetime",
+            "description": "When the deviation was opened"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Deviation category",
+            "categories": [
+              "equipment",
+              "process",
+              "documentation",
+              "environment"
+            ]
+          },
+          {
+            "name": "summary",
+            "type": "string",
+            "description": "Short description, no names"
+          },
+          {
+            "name": "raised_by",
+            "type": "string",
+            "description": "Pseudonymous ID of the person (fictional)"
+          },
+          {
+            "name": "closed_at",
+            "type": "datetime",
+            "description": "When the deviation was closed; empty while open"
+          },
+          {
+            "name": "is_synthetic",
+            "type": "boolean",
+            "description": "Always true: every record is fictional (R6-34)",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          }
+        ],
+        "primaryKey": [
+          "deviation_id"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "lusmid:recordStatus": "derived_extract",
+        "lusmid:originalMedium": "electronic",
+        "lusmid:systemOfRecord": {
+          "ref_id": "ref-qms-01"
+        },
+        "foreignKeys": [
+          {
+            "fields": [
+              "batch_id"
+            ],
+            "reference": {
+              "resource": "batch_records",
+              "fields": [
+                "batch_id"
+              ]
+            }
+          }
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 677,
+      "hash": "sha256:a3f47b7e68af13effd7d148c279b43cd2b97bf7846ab0b29bd962840812400f8"
+    },
+    {
+      "name": "products",
+      "path": "codelists/products.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "codelist",
+      "description": "Code list of fictional products",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Product code"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Product name (fictional)"
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Code list version"
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 114,
+      "hash": "sha256:a654c52907696b4e9def8b3a6751dd7db69d2ce097da05ce23a6b2aed61dae59"
+    },
+    {
+      "name": "qc_tests",
+      "path": "codelists/qc_tests.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "codelist",
+      "description": "Code list of release tests",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Test code"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Test name"
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Code list version"
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 170,
+      "hash": "sha256:dac59d9aaa4175093577e8a280db63cb7512013eaacfb36c97fcb78f40404342"
+    },
+    {
+      "name": "refs",
+      "path": "evidence/refs.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "QMS pointers used in this package (fictional)",
+      "bytes": 1222,
+      "hash": "sha256:f7b3aab6d7956aa97e499a7f6334d0b830c7df77672a579c612309e0859d4e0e"
+    },
+    {
+      "name": "readme",
+      "path": "README.md",
+      "lusmid:role": "card",
+      "mediatype": "text/markdown",
+      "bytes": 3121,
+      "hash": "sha256:eae2bf6f5ec3ab1b6d56c1c9c2505f9129202f79abf1b4eed48c957561cf55b0"
+    },
+    {
+      "name": "croissant-json",
+      "path": "croissant.json",
+      "lusmid:role": "view",
+      "mediatype": "application/json",
+      "bytes": 21196,
+      "hash": "sha256:4461e27bc3bc355d2a93ee15aa9b00098c979dacb0ab631fd6ae34393eee2f35"
+    }
+  ]
+}

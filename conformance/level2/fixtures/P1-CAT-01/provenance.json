@@ -1,0 +1,92 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/provenance.schema.json",
+  "activities": [
+    {
+      "id": "act-retrieve-01",
+      "activity_type": "retrieval",
+      "run_id": "run-2026-12-08-01",
+      "started_at": "2026-12-08T10:00:00+00:00",
+      "ended_at": "2026-12-08T10:02:10+00:00",
+      "code": {
+        "repo_commit": "3f2a9c1d0b7e4a5f6c8d9e0a1b2c3d4e5f6a7b8c"
+      },
+      "parameters": {
+        "table": "FX-EXPORTS",
+        "months": "2026-01..2026-03"
+      },
+      "agents": [
+        {
+          "id": "svc-collector-01",
+          "kind": "system",
+          "role": "collector"
+        }
+      ],
+      "used": [
+        {
+          "entity": "src-fictional-stats-table",
+          "source_system_id": "opendata:FICTIONAL-STATS-01",
+          "extraction_method": "report_export",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 7
+        }
+      ],
+      "generated": [
+        {
+          "entity": "raw/exports_raw.csv",
+          "sha256": "efadc39799aac10ff47dfb3eaa9e5bc2cc4797aa0e202c6c7d50140782fdc7d9",
+          "row_count": 7
+        }
+      ]
+    },
+    {
+      "id": "act-derive-01",
+      "activity_type": "derivation",
+      "run_id": "run-2026-12-08-02",
+      "started_at": "2026-12-08T10:05:00+00:00",
+      "ended_at": "2026-12-08T10:05:03+00:00",
+      "code": {
+        "repo_commit": "3f2a9c1d0b7e4a5f6c8d9e0a1b2c3d4e5f6a7b8c"
+      },
+      "parameters": {
+        "dedupe_on": [
+          "period",
+          "destination_code"
+        ],
+        "divide_by": 1000
+      },
+      "agents": [
+        {
+          "id": "svc-collector-01",
+          "kind": "system",
+          "role": "collector"
+        }
+      ],
+      "used": [
+        {
+          "entity": "raw/exports_raw.csv",
+          "sha256": "efadc39799aac10ff47dfb3eaa9e5bc2cc4797aa0e202c6c7d50140782fdc7d9"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "data/exports.csv",
+          "sha256": "5633a8840a5b5ad6fd922d5f1dd16b44bb8e2518db2a29dc42e55adf2e72c2f3",
+          "row_count": 6
+        }
+      ]
+    }
+  ],
+  "transfer": {
+    "method": "report_export",
+    "source_count": 7,
+    "package_count": 6,
+    "excluded_count": 1,
+    "control_totals": {
+      "before": "efadc39799aac10ff47dfb3eaa9e5bc2cc4797aa0e202c6c7d50140782fdc7d9",
+      "after": "907f13455c5be97463dcf95e9650058f9ae7bec8f3c4831057623d84ce8755ea",
+      "kind": "sha256"
+    },
+    "audit_trail_ref": "ref-pub-log-01"
+  }
+}

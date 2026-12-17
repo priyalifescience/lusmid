@@ -1,0 +1,3 @@
+deviation_id,batch_id,opened_at,category,description,redaction_status,raised_by,raised_by_role,closed_at,review_status,reviewed_by,reviewed_at,is_synthetic
+DEV-2026-101,FX-L2-B001,2026-11-02T12:05:00+00:00,equipment,Dryer inlet temperature alarm acknowledged 12 minutes late by [PSEUDONYM U-2PL6QE]; batch held for review.,pseudonymised,U-2PL6QE,operator,2026-11-09T10:00:00+00:00,approved,U-5KD20M,2026-11-09T10:30:00+00:00,true
+DEV-2026-102,FX-L2-B002,2026-11-04T15:20:00+00:00,documentation,Label reconciliation differed by two labels; the recount matched the issued quantity.,not_needed,U-8ZN1VB,operator,,reviewed,U-6WB3NF,2026-11-05T09:00:00+00:00,true

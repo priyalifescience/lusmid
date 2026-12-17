@@ -1,0 +1,15 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/qms_index_meta.schema.json",
+  "source_system": "eqms:QMS-01",
+  "exported_at": "2026-12-09T08:30:00+00:00",
+  "exported_by": "U-5KD20M",
+  "export_interface_ref": {
+    "ref_id": "ref-qms-export-if-01",
+    "kind": "validation_report",
+    "system": "eqms:QMS-01",
+    "document_id": "VAL-QMS-EXPORT-0002",
+    "version": "1",
+    "retrieved_at": "2026-12-09T08:00:00+00:00",
+    "attested_by": "U-5KD20M"
+  }
+}

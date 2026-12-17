@@ -1,0 +1,34 @@
+{
+  "$schema": "https://w3id.org/lusmid/profiles/0.1/datapackage.json",
+  "name": "vector-basic",
+  "lusmid": {
+    "spec": "https://w3id.org/lusmid/spec/0.1",
+    "level_claimed": "1",
+    "frozen": true,
+    "package_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "dataset_version": "1.0.0"
+  },
+  "resources": [
+    {
+      "name": "data",
+      "path": "data/a.csv",
+      "bytes": 10,
+      "hash": "sha256:abababababababababababababababababababababababababababababababab",
+      "lusmid:role": "data"
+    },
+    {
+      "name": "croissant",
+      "path": "croissant.json",
+      "bytes": 10,
+      "hash": "sha256:abababababababababababababababababababababababababababababababab",
+      "lusmid:role": "view"
+    },
+    {
+      "name": "card",
+      "path": "README.md",
+      "bytes": 10,
+      "hash": "sha256:abababababababababababababababababababababababababababababababab",
+      "lusmid:role": "card"
+    }
+  ]
+}

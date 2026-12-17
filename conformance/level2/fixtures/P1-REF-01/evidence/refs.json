@@ -1,0 +1,259 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/refs.schema.json",
+  "refs": [
+    {
+      "ref_id": "ref-scope-01",
+      "kind": "approval",
+      "system": "eqms:QMS-01",
+      "document_id": "QA-SCOPE-0101",
+      "version": "1",
+      "approved_at": "2026-10-01T10:00:00+00:00",
+      "sha256": "5886fcb41928fcd4952b8d376c40ced6e8e44f96081d8a3a3d35eef1119899b1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-crit-01",
+      "kind": "approval",
+      "system": "eqms:QMS-01",
+      "document_id": "QA-CRIT-0101",
+      "version": "1",
+      "approved_at": "2026-10-01T11:00:00+00:00",
+      "sha256": "b17464f03ed8d96178a7c3bbd68ab7ffd080002c5d44806fc1a863f61cb657ea",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-risk-01",
+      "kind": "approval",
+      "system": "eqms:QMS-01",
+      "document_id": "QA-RISK-0101",
+      "version": "1",
+      "approved_at": "2026-10-01T11:30:00+00:00",
+      "sha256": "f03d2fbf2ac4131a26d97606d33cb7acd174b9072cbface5af076e201d375501",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-val-lims-01",
+      "kind": "validation_report",
+      "system": "eqms:QMS-01",
+      "document_id": "VAL-LIMS-0002",
+      "version": "2",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-val-mes-01",
+      "kind": "validation_report",
+      "system": "eqms:QMS-01",
+      "document_id": "VAL-MES-0001",
+      "version": "3",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-val-qms-01",
+      "kind": "validation_report",
+      "system": "eqms:QMS-01",
+      "document_id": "VAL-QMS-0001",
+      "version": "4",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-val-hist-01",
+      "kind": "validation_report",
+      "system": "eqms:QMS-01",
+      "document_id": "VAL-HIST-0001",
+      "version": "2",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-val-hist-auto-01",
+      "kind": "validation_report",
+      "system": "eqms:QMS-01",
+      "document_id": "VAL-HIST-0003",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-cc-etl-01",
+      "kind": "change_control",
+      "system": "eqms:QMS-01",
+      "document_id": "CC-2026-0412",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-sop-extract-01",
+      "kind": "sop",
+      "system": "eqms:QMS-01",
+      "document_id": "SOP-DATA-0007",
+      "version": "2",
+      "effective_from": "2026-01-01",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-idmap-01",
+      "kind": "verification_record",
+      "system": "eqms:QMS-01",
+      "document_id": "IDMAP-PSEUDO-0001",
+      "version": "12",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-xfer-at-01",
+      "kind": "audit_trail_export",
+      "system": "eqms:QMS-01",
+      "document_id": "ATX-XFER-2026-12-08",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-sdv-01",
+      "kind": "verification_record",
+      "system": "eqms:QMS-01",
+      "document_id": "SDV-2026-12-08",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-inv-01",
+      "kind": "deviation",
+      "system": "eqms:QMS-01",
+      "document_id": "INV-2026-0311",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "QA-TEAM"
+    },
+    {
+      "ref_id": "ref-atr-xfer-01",
+      "kind": "verification_record",
+      "system": "eqms:QMS-01",
+      "document_id": "ATR-XFER-2026-12-08",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-sop-atr-lims",
+      "kind": "sop",
+      "system": "eqms:QMS-01",
+      "document_id": "SOP-ATR-LIMS",
+      "version": "3",
+      "effective_from": "2026-01-01",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-atr-routine-lims",
+      "kind": "verification_record",
+      "system": "eqms:QMS-01",
+      "document_id": "ATR-ROUTINE-LIMS-2026-11",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-at-copy-lims",
+      "kind": "audit_trail_export",
+      "system": "eqms:QMS-01",
+      "document_id": "ATX-COPY-LIMS",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-sop-atr-mes",
+      "kind": "sop",
+      "system": "eqms:QMS-01",
+      "document_id": "SOP-ATR-MES",
+      "version": "3",
+      "effective_from": "2026-01-01",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-atr-routine-mes",
+      "kind": "verification_record",
+      "system": "eqms:QMS-01",
+      "document_id": "ATR-ROUTINE-MES-2026-11",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-at-copy-mes",
+      "kind": "audit_trail_export",
+      "system": "eqms:QMS-01",
+      "document_id": "ATX-COPY-MES",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-sop-atr-qms",
+      "kind": "sop",
+      "system": "eqms:QMS-01",
+      "document_id": "SOP-ATR-QMS",
+      "version": "3",
+      "effective_from": "2026-01-01",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-atr-routine-qms",
+      "kind": "verification_record",
+      "system": "eqms:QMS-01",
+      "document_id": "ATR-ROUTINE-QMS-2026-11",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-at-copy-qms",
+      "kind": "audit_trail_export",
+      "system": "eqms:QMS-01",
+      "document_id": "ATX-COPY-QMS",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-sop-atr-hist",
+      "kind": "sop",
+      "system": "eqms:QMS-01",
+      "document_id": "SOP-ATR-HIST",
+      "version": "3",
+      "effective_from": "2026-01-01",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-atr-routine-hist",
+      "kind": "verification_record",
+      "system": "eqms:QMS-01",
+      "document_id": "ATR-ROUTINE-HIST-2026-11",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    },
+    {
+      "ref_id": "ref-at-copy-hist",
+      "kind": "audit_trail_export",
+      "system": "eqms:QMS-01",
+      "document_id": "ATX-COPY-HIST",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-5KD20M"
+    }
+  ]
+}

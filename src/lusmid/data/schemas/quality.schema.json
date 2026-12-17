@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/lusmid/schemas/0.1/quality.schema.json",
+  "title": "LUSMID 0.1 quality.json (DRAFT, IRI proposed only)",
+  "description": "Spec text 0.9, clause 10 (R10-01 to R10-03). A list of claims; no overall score. Recomputable claims use method_ref 'lusmid-validate:<measure>' with measure completeness, uniqueness, type_conformance or code_validity, and a result between 0 and 1 (build decision, spec issue). P1-QUA-02 also recomputes claims of these four measures that use another method_ref (named in `measure`, or by sub_dimension completeness or uniqueness); they then need a numeric result and a tolerance (spec_issues_P28_frame.md P28F-5). An empty claims list fails P1-QUA-01 (L2-4). Used by P1-QUA-01, P1-QUA-02.",
+  "type": "object",
+  "required": ["$schema", "claims"],
+  "properties": {
+    "$schema": { "const": "https://w3id.org/lusmid/schemas/0.1/quality.schema.json" },
+    "package_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$",
+                      "description": "Optional. quality.json is itself hashed into the package, so it cannot carry the final package hash (spec issue)." },
+    "claims": { "type": "array", "items": { "$ref": "#/$defs/claim" } },
+    "coverage": {"type": "object", "description": "Level 3 (R6-30, R10-03), checked by P3-COV-01. Build decisions (build/spec_issues_P31.md): by_split counts records per split; by_subgroup one row per subgroup value and split, train and tune included; rare_variations one row per rare variation named in intended_use.json sample_space.rare, with counts per split; class_balance per label field and split; sample_size_rationale against the SME's target (min_test_n).", "required": ["by_split", "by_subgroup", "rare_variations", "class_balance", "sample_size_rationale"], "properties": {"by_split": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}}, "by_subgroup": {"type": "array", "items": {"type": "object", "required": ["subgroup", "value", "split", "n"], "properties": {"subgroup": {"type": "string"}, "value": {"type": "string"}, "split": {"enum": ["train", "tune", "test"]}, "n": {"type": "integer", "minimum": 0}}}}, "rare_variations": {"type": "array", "items": {"type": "object", "required": ["variation", "n_by_split"], "properties": {"variation": {"type": "string"}, "n_by_split": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}}, "note": {"type": "string"}}}}, "class_balance": {"type": "array", "items": {"type": "object", "required": ["field", "split", "counts"], "properties": {"field": {"type": "string"}, "split": {"enum": ["train", "tune", "test"]}, "counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}}}}}, "sample_size_rationale": {"type": "string", "minLength": 1}, "rationale_ref": {"type": "string", "minLength": 1}}}
+  },
+  "$defs": {
+    "dateTime": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$" },
+    "claim": {
+      "type": "object",
+      "required": ["id", "dimension", "scope", "measure", "method_ref", "result", "target", "evidence", "checked_at",
+                   "checked_by_role"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "dimension": { "enum": ["reliability", "extensiveness", "coherence", "timeliness", "relevance"] },
+        "sub_dimension": { "enum": ["accuracy", "precision", "plausibility", "traceability", "completeness", "coverage",
+                                    "conformance", "uniqueness", "currency"] },
+        "iso_iec_5259_2_ref": { "type": "string" },
+        "scope": {
+          "type": "object", "minProperties": 1,
+          "properties": { "table": { "type": "string" }, "field": { "type": "string" },
+                          "subgroup": { "type": "string" }, "split": { "type": "string" } }
+        },
+        "measure": { "type": "string", "minLength": 1 },
+        "method_ref": { "type": "string", "minLength": 1 },
+        "result": {},
+        "target": {},
+        "tolerance": { "type": "number", "minimum": 0 },
+        "evidence": { "type": "string", "minLength": 1 },
+        "checked_at": { "$ref": "#/$defs/dateTime" },
+        "checked_by_role": { "type": "string", "minLength": 1 },
+        "tool": { "type": "string", "minLength": 1 },
+        "tool_version": { "type": "string", "minLength": 1 }
+      },
+      "allOf": [
+        { "if": { "properties": { "method_ref": { "pattern": "^lusmid-validate:" } }, "required": ["method_ref"] },
+          "then": { "required": ["tolerance", "tool", "tool_version"], "properties": { "result": { "type": "number" } } } },
+        { "if": { "required": ["tool"] }, "then": { "required": ["tool_version"] } }
+      ]
+    }
+  }
+}

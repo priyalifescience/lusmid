@@ -1,0 +1,5 @@
+deviation_id,batch_id,opened_at,category,summary,redaction_status,raised_by,raised_by_role,closed_at,review_status,reviewed_by,reviewed_at,is_synthetic
+DEV-2026-001,FX-B0008,2026-01-16T00:21:00+00:00,equipment,Tablet press stopped for 40 minutes; [PSEUDONYM U-2PL6QE] restarted it after a bearing check.,pseudonymised,U-5JA3GT,operator,2026-01-23T05:42:00+00:00,approved,U-5KD20M,2026-01-23T06:42:00+00:00,true
+DEV-2026-002,FX-B0020,2026-02-03T01:41:00+00:00,documentation,Line clearance record signed 15 minutes after the start of compression.,not_needed,U-7Q2K9P,qc_analyst,2026-02-10T07:39:00+00:00,approved,U-5KD20M,2026-02-10T08:39:00+00:00,true
+DEV-2026-003,FX-B0042,2026-03-09T12:56:00+00:00,process,Water content above the limit in the release test; drying time reviewed.,not_needed,U-5JA3GT,operator,2026-03-15T06:56:00+00:00,approved,U-5KD20M,2026-03-15T07:56:00+00:00,true
+DEV-2026-004,FX-B0053,2026-03-24T12:44:00+00:00,environment,Room humidity above the alert level for two hours during compression.,not_needed,U-4TR7JS,qc_analyst,,entered,,,true

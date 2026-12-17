@@ -1,0 +1,100 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/quality.schema.json",
+  "claims": [
+    {
+      "id": "q-cite_id",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "fda_483_drugs",
+        "field": "cite_id"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-17T08:00:00+00:00",
+      "checked_by_role": "script",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-cfr_reference",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "fda_483_drugs",
+        "field": "cfr_reference"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-17T08:00:00+00:00",
+      "checked_by_role": "script",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-short_description",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "fda_483_drugs",
+        "field": "short_description"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-17T08:00:00+00:00",
+      "checked_by_role": "script",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-long_description",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "fda_483_drugs",
+        "field": "long_description"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-17T08:00:00+00:00",
+      "checked_by_role": "script",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-frequency",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "fda_483_drugs",
+        "field": "frequency"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-17T08:00:00+00:00",
+      "checked_by_role": "script",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    }
+  ]
+}

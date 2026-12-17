@@ -1,0 +1,5 @@
+[
+  {"id": "q1", "prompt": "Text: The made-up room log shows 21.4 C at 09:00 and 22.0 C at 15:00. Question: What was the temperature at 15:00?"},
+  {"id": "q2", "prompt": "Text: Made-up procedure X-1 says that a second person checks every label. Question: Who approves the batch?"},
+  {"id": "q3", "prompt": "Text: Made-up deviation D-7: the label printer stopped for 12 minutes. No product was affected. Question: Summarise this in one sentence."}
+]

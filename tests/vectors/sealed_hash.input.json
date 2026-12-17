@@ -1,0 +1,38 @@
+{
+  "name": "vector-sealed",
+  "lusmid": {
+    "frozen": true,
+    "dataset_role": "test",
+    "package_hash": "1111111111111111111111111111111111111111111111111111111111111111"
+  },
+  "resources": [
+    {
+      "name": "test",
+      "path": "data/test.csv",
+      "bytes": 10,
+      "hash": "sha256:abababababababababababababababababababababababababababababababab",
+      "lusmid:role": "data"
+    },
+    {
+      "name": "usage",
+      "path": "evidence/test_usage_log.csv",
+      "bytes": 10,
+      "hash": "sha256:abababababababababababababababababababababababababababababababab",
+      "lusmid:role": "evidence"
+    },
+    {
+      "name": "pred",
+      "path": "evidence/predictions.parquet",
+      "bytes": 10,
+      "hash": "sha256:abababababababababababababababababababababababababababababababab",
+      "lusmid:role": "evidence"
+    },
+    {
+      "name": "sums",
+      "path": "SHA256SUMS",
+      "bytes": 10,
+      "hash": "sha256:abababababababababababababababababababababababababababababababab",
+      "lusmid:role": "view"
+    }
+  ]
+}

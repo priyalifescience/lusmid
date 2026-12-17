@@ -1,0 +1,1465 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileProperty": "cr:fileProperty",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0",
+    "https://w3id.org/lusmid/spec/0.1"
+  ],
+  "name": "Laboratory and process data of 1,005 real tablet batches",
+  "description": "Raw material, in-process, compression and final quality results of 1,005 production batches of one cholesterol-lowering film-coated tablet, 2018 to 2021. Published by Janja Žagar and Jurij Mihelič, anonymised, CC BY 4.0. Repackaged without changing any result.",
+  "url": "https://priyalifescience.com/lusmid",
+  "creator": [
+    {
+      "@type": "sc:Organization",
+      "name": "Janja Žagar"
+    },
+    {
+      "@type": "sc:Organization",
+      "name": "Jurij Mihelič"
+    },
+    {
+      "@type": "sc:Organization",
+      "name": "Priya Life Science"
+    }
+  ],
+  "datePublished": "2026-12-17T08:00:00+00:00",
+  "version": "0.1.0",
+  "license": "https://spdx.org/licenses/CC-BY-4.0.html",
+  "isLiveDataset": false,
+  "citeAs": "Laboratory and process data of 1,005 real tablet batches, version 0.1.0",
+  "lusmid:packageHash": "bce39b7d4fd5cb979d2a3d91827b7c2a13fd8d80d70607fd4608527f937a61bd",
+  "rai:dataLimitations": "release of, or decisions about, any batch; judging any named company or medicine; claims that a model trained on it would work at another site",
+  "rai:dataBiases": "One product, one manufacturer and one tablet family. The authors removed some batches and state that all included batches were within specification, so the data holds no failed batches. The paper describes neither of the two diameter columns, and its unit for press speed does not fit the values. Not for: release of, or decisions about, any batch judging any named company or medicine claims that a model trained on it would work at another site",
+  "rai:personalSensitiveInformation": "lusmid personal_data = none. There is no personal data.",
+  "rai:dataUseCases": "Teaching, testing data tools and research on tablet compression.",
+  "rai:dataSocialImpact": "The authors published the data so that others can study how materials and process settings relate to tablet quality. This package tests LUSMID on real manufacturing data. It is not a GMP record of any company.",
+  "rai:hasSyntheticData": false,
+  "prov:wasDerivedFrom": "The authors took the data from the manufacturer's databases for batches made between November 2018 and April 2021. The files were downloaded from figshare on 17 December 2026 and matched the publisher's checksums.",
+  "prov:wasGeneratedBy": "No result was changed. One script made these changes of form: month names in Slovenian, such as avg.20, were written as 2020-08 strengths written as 5MG, 10M, 20M and 40M became numbers in mg 527 cells that held only spaces became empty two column names were corrected, and the semicolon separator became a comma six result columns in the process file were left out because they repeat the laboratory file. 5922 repeated values were equal, 0 were different, and 108 cells held the text #N/A",
+  "lusmid:syntheticDataStatus": "none",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-laboratory",
+      "name": "data/laboratory.csv",
+      "contentUrl": "data/laboratory.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "7e65d089a0b990f0abdfc77b9687a46ec47af5ec9e73ecd79c255097e59236f0"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-process",
+      "name": "data/process.csv",
+      "contentUrl": "data/process.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "789f65f57399b190b7d15b7d1c70111d5fc62149307b0ee5a0a43aef35f08809"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "laboratory",
+      "name": "laboratory",
+      "description": "One row per production batch: materials, in-process and final results",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/batch",
+          "name": "batch",
+          "description": "Batch number (anonymised by the authors)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "batch"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/code",
+          "name": "code",
+          "description": "Product code: groups batches of the same strength and size",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/strength_mg",
+          "name": "strength_mg",
+          "description": "Active ingredient per tablet, written as 5MG, 10M, 20M or 40M in the source",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "strength_mg"
+            }
+          },
+          "lusmid:unit": "mg"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/size_tablets",
+          "name": "size_tablets",
+          "description": "Target number of tablets in the batch",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "size_tablets"
+            }
+          },
+          "lusmid:unit": "{tablet}"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/start_month",
+          "name": "start_month",
+          "description": "Month in which production started, from Slovenian short month names such as avg.20",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "start_month"
+            },
+            "format": "%Y-%m"
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/api_code",
+          "name": "api_code",
+          "description": "Material code of the active ingredient (anonymised by the authors)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "api_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/api_batch",
+          "name": "api_batch",
+          "description": "Batch number of the active ingredient (anonymised)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "api_batch"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/smcc_batch",
+          "name": "smcc_batch",
+          "description": "Batch number of the silicified microcrystalline cellulose (anonymised)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "smcc_batch"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/lactose_batch",
+          "name": "lactose_batch",
+          "description": "Batch number of the lactose (anonymised)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "lactose_batch"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/starch_batch",
+          "name": "starch_batch",
+          "description": "Batch number of the starch (anonymised)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "starch_batch"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/api_water",
+          "name": "api_water",
+          "description": "Water in the active ingredient, loss on drying",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "api_water"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/api_total_impurities",
+          "name": "api_total_impurities",
+          "description": "Total impurities of the active ingredient, HPLC",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "api_total_impurities"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/api_l_impurity",
+          "name": "api_l_impurity",
+          "description": "Impurity L of the active ingredient, HPLC",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "api_l_impurity"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/api_content",
+          "name": "api_content",
+          "description": "Active ingredient content in the raw material",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "api_content"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/api_ps01",
+          "name": "api_ps01",
+          "description": "Active ingredient particle diameter at 10% cumulative volume",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "api_ps01"
+            }
+          },
+          "lusmid:unit": "um"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/api_ps05",
+          "name": "api_ps05",
+          "description": "Active ingredient particle diameter at 50% cumulative volume",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "api_ps05"
+            }
+          },
+          "lusmid:unit": "um"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/api_ps09",
+          "name": "api_ps09",
+          "description": "Active ingredient particle diameter at 90% cumulative volume",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "api_ps09"
+            }
+          },
+          "lusmid:unit": "um"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/lactose_water",
+          "name": "lactose_water",
+          "description": "Water in the lactose, loss on drying",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "lactose_water"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/lactose_sieve0045",
+          "name": "lactose_sieve0045",
+          "description": "Lactose, weighted residual on the 0.045 mm sieve",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "lactose_sieve0045"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/lactose_sieve015",
+          "name": "lactose_sieve015",
+          "description": "Lactose, weighted residual on the 0.15 mm sieve",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "lactose_sieve015"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/lactose_sieve025",
+          "name": "lactose_sieve025",
+          "description": "Lactose, weighted residual on the 0.25 mm sieve",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "lactose_sieve025"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/smcc_water",
+          "name": "smcc_water",
+          "description": "Water in the silicified microcrystalline cellulose",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "smcc_water"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/smcc_td",
+          "name": "smcc_td",
+          "description": "Tap density of the silicified microcrystalline cellulose",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "smcc_td"
+            }
+          },
+          "lusmid:unit": "g/mL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/smcc_bd",
+          "name": "smcc_bd",
+          "description": "Bulk density of the silicified microcrystalline cellulose",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "smcc_bd"
+            }
+          },
+          "lusmid:unit": "g/mL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/smcc_ps01",
+          "name": "smcc_ps01",
+          "description": "Silicified microcrystalline cellulose particle diameter at 10% cumulative volume",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "smcc_ps01"
+            }
+          },
+          "lusmid:unit": "um"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/smcc_ps05",
+          "name": "smcc_ps05",
+          "description": "Silicified microcrystalline cellulose particle diameter at 50% cumulative volume",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "smcc_ps05"
+            }
+          },
+          "lusmid:unit": "um"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/smcc_ps09",
+          "name": "smcc_ps09",
+          "description": "Silicified microcrystalline cellulose particle diameter at 90% cumulative volume",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "smcc_ps09"
+            }
+          },
+          "lusmid:unit": "um"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/starch_ph",
+          "name": "starch_ph",
+          "description": "pH of the starch",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "starch_ph"
+            }
+          },
+          "lusmid:unit": "[pH]"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/starch_water",
+          "name": "starch_water",
+          "description": "Water in the starch, loss on drying",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "starch_water"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/tbl_min_thickness",
+          "name": "tbl_min_thickness",
+          "description": "Smallest tablet core thickness during compression",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "tbl_min_thickness"
+            }
+          },
+          "lusmid:unit": "mm"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/tbl_max_thickness",
+          "name": "tbl_max_thickness",
+          "description": "Largest tablet core thickness during compression",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "tbl_max_thickness"
+            }
+          },
+          "lusmid:unit": "mm"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/fct_min_thickness",
+          "name": "fct_min_thickness",
+          "description": "Smallest film-coated tablet thickness",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "fct_min_thickness"
+            }
+          },
+          "lusmid:unit": "mm"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/fct_max_thickness",
+          "name": "fct_max_thickness",
+          "description": "Largest film-coated tablet thickness",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "fct_max_thickness"
+            }
+          },
+          "lusmid:unit": "mm"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/tbl_min_weight",
+          "name": "tbl_min_weight",
+          "description": "Smallest tablet core weight during compression",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "tbl_min_weight"
+            }
+          },
+          "lusmid:unit": "mg"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/tbl_max_weight",
+          "name": "tbl_max_weight",
+          "description": "Largest tablet core weight during compression",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "tbl_max_weight"
+            }
+          },
+          "lusmid:unit": "mg"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/tbl_rsd_weight",
+          "name": "tbl_rsd_weight",
+          "description": "Relative standard deviation of the tablet core weight",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "tbl_rsd_weight"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/fct_rsd_weight",
+          "name": "fct_rsd_weight",
+          "description": "Relative standard deviation of the film-coated tablet weight",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "fct_rsd_weight"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/tbl_min_hardness",
+          "name": "tbl_min_hardness",
+          "description": "Smallest tablet core hardness",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "tbl_min_hardness"
+            }
+          },
+          "lusmid:unit": "N"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/tbl_max_hardness",
+          "name": "tbl_max_hardness",
+          "description": "Largest tablet core hardness",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "tbl_max_hardness"
+            }
+          },
+          "lusmid:unit": "N"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/tbl_av_hardness",
+          "name": "tbl_av_hardness",
+          "description": "Average tablet core hardness",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "tbl_av_hardness"
+            }
+          },
+          "lusmid:unit": "N"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/fct_min_hardness",
+          "name": "fct_min_hardness",
+          "description": "Smallest film-coated tablet hardness",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "fct_min_hardness"
+            }
+          },
+          "lusmid:unit": "N"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/fct_max_hardness",
+          "name": "fct_max_hardness",
+          "description": "Largest film-coated tablet hardness",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "fct_max_hardness"
+            }
+          },
+          "lusmid:unit": "N"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/fct_av_hardness",
+          "name": "fct_av_hardness",
+          "description": "Average film-coated tablet hardness",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "fct_av_hardness"
+            }
+          },
+          "lusmid:unit": "N"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/tbl_max_diameter",
+          "name": "tbl_max_diameter",
+          "description": "Largest tablet core diameter. The paper does not describe this column; meaning and unit are read from its name and the other size columns",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "tbl_max_diameter"
+            }
+          },
+          "lusmid:unit": "mm"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/fct_max_diameter",
+          "name": "fct_max_diameter",
+          "description": "Largest film-coated tablet diameter. The paper does not describe this column; meaning and unit are read from its name and the other size columns",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "fct_max_diameter"
+            }
+          },
+          "lusmid:unit": "mm"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/tbl_tensile",
+          "name": "tbl_tensile",
+          "description": "Tablet core tensile strength, a hardness value adjusted for size. The paper gives no unit",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "tbl_tensile"
+            }
+          },
+          "lusmid:unit": "1"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/fct_tensile",
+          "name": "fct_tensile",
+          "description": "Film-coated tablet tensile strength, a hardness value adjusted for size. The paper gives no unit",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "fct_tensile"
+            }
+          },
+          "lusmid:unit": "1"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/tbl_yield",
+          "name": "tbl_yield",
+          "description": "Yield of compression against the target quantity",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "tbl_yield"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/batch_yield",
+          "name": "batch_yield",
+          "description": "Yield of the whole batch against the target quantity",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "batch_yield"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/dissolution_av",
+          "name": "dissolution_av",
+          "description": "Active ingredient released from the final tablet in 30 minutes, average",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "dissolution_av"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/dissolution_min",
+          "name": "dissolution_min",
+          "description": "Active ingredient released from the final tablet in 30 minutes, lowest tablet",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "dissolution_min"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/residual_solvent",
+          "name": "residual_solvent",
+          "description": "Residual solvent in the final product, gas chromatography",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "residual_solvent"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/impurities_total",
+          "name": "impurities_total",
+          "description": "Total impurities in the final product, HPLC",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "impurities_total"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/impurity_o",
+          "name": "impurity_o",
+          "description": "Impurity O in the final product, HPLC",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "impurity_o"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "laboratory/impurity_l",
+          "name": "impurity_l",
+          "description": "Impurity L in the final product, HPLC",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-laboratory"
+            },
+            "extract": {
+              "column": "impurity_l"
+            }
+          },
+          "lusmid:unit": "%"
+        }
+      ],
+      "key": {
+        "@id": "laboratory/batch"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "process",
+      "name": "process",
+      "description": "One row per production batch: values calculated by the authors from the tablet press time series",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "process/batch",
+          "name": "batch",
+          "description": "Batch number, the same as in the laboratory table",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "batch"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/code",
+          "name": "code",
+          "description": "Product code",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/tbl_speed_mean",
+          "name": "tbl_speed_mean",
+          "description": "Mean tablet press speed without stops. The paper says tablets per hour, but the values (60 to 272) do not fit that unit, so no unit is stated",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "tbl_speed_mean"
+            }
+          },
+          "lusmid:unit": "1"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/tbl_speed_change",
+          "name": "tbl_speed_change",
+          "description": "Number of press speed changes, adjusted for batch size",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "tbl_speed_change"
+            }
+          },
+          "lusmid:unit": "1"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/tbl_speed_0_duration",
+          "name": "tbl_speed_0_duration",
+          "description": "Time at speed 0, adjusted for batch size, weekends excluded. The paper gives no unit",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "tbl_speed_0_duration"
+            }
+          },
+          "lusmid:unit": "1"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/total_waste",
+          "name": "total_waste",
+          "description": "Rejected tablets per batch, adjusted for batch size",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "total_waste"
+            }
+          },
+          "lusmid:unit": "{tablet}"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/startup_waste",
+          "name": "startup_waste",
+          "description": "Rejected tablets during start-up",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "startup_waste"
+            }
+          },
+          "lusmid:unit": "{tablet}"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/weekend",
+          "name": "weekend",
+          "description": "Batch ran over a weekend",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "weekend"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/fom_mean",
+          "name": "fom_mean",
+          "description": "Mean filling device speed, rotations per minute",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "fom_mean"
+            }
+          },
+          "lusmid:unit": "/min"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/fom_change",
+          "name": "fom_change",
+          "description": "Number of filling device speed changes",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "fom_change"
+            }
+          },
+          "lusmid:unit": "1"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/SREL_startup_mean",
+          "name": "SREL_startup_mean",
+          "description": "Mean relative deviation of the main compression force during start-up",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "SREL_startup_mean"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/SREL_production_mean",
+          "name": "SREL_production_mean",
+          "description": "Mean relative deviation of the main compression force during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "SREL_production_mean"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/SREL_production_max",
+          "name": "SREL_production_max",
+          "description": "Largest relative deviation of the main compression force during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "SREL_production_max"
+            }
+          },
+          "lusmid:unit": "%"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/main_CompForce_mean",
+          "name": "main_CompForce_mean",
+          "description": "Mean main compression force during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "main_CompForce_mean"
+            }
+          },
+          "lusmid:unit": "kN"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/main_CompForce_sd",
+          "name": "main_CompForce_sd",
+          "description": "Standard deviation of the main compression force during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "main_CompForce_sd"
+            }
+          },
+          "lusmid:unit": "kN"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/main_CompForce_median",
+          "name": "main_CompForce_median",
+          "description": "Median main compression force during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "main_CompForce_median"
+            }
+          },
+          "lusmid:unit": "kN"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/pre_CompForce_mean",
+          "name": "pre_CompForce_mean",
+          "description": "Mean pre-compression force during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "pre_CompForce_mean"
+            }
+          },
+          "lusmid:unit": "kN"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/tbl_fill_mean",
+          "name": "tbl_fill_mean",
+          "description": "Mean tablet fill depth during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "tbl_fill_mean"
+            }
+          },
+          "lusmid:unit": "mm"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/tbl_fill_sd",
+          "name": "tbl_fill_sd",
+          "description": "Standard deviation of the fill depth during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "tbl_fill_sd"
+            }
+          },
+          "lusmid:unit": "mm"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/cyl_height_mean",
+          "name": "cyl_height_mean",
+          "description": "Mean cylindrical height during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "cyl_height_mean"
+            }
+          },
+          "lusmid:unit": "mm"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/stiffness_mean",
+          "name": "stiffness_mean",
+          "description": "Mean bottom punch stiffness during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "stiffness_mean"
+            }
+          },
+          "lusmid:unit": "N"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/stiffness_max",
+          "name": "stiffness_max",
+          "description": "Largest bottom punch stiffness during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "stiffness_max"
+            }
+          },
+          "lusmid:unit": "N"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/stiffness_min",
+          "name": "stiffness_min",
+          "description": "Smallest bottom punch stiffness during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "stiffness_min"
+            }
+          },
+          "lusmid:unit": "N"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/ejection_mean",
+          "name": "ejection_mean",
+          "description": "Mean ejection force during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "ejection_mean"
+            }
+          },
+          "lusmid:unit": "N"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/ejection_max",
+          "name": "ejection_max",
+          "description": "Largest ejection force during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "ejection_max"
+            }
+          },
+          "lusmid:unit": "N"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/ejection_min",
+          "name": "ejection_min",
+          "description": "Smallest ejection force during the production phase",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "ejection_min"
+            }
+          },
+          "lusmid:unit": "N"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/Startup_tbl_fill_maxDifference",
+          "name": "Startup_tbl_fill_maxDifference",
+          "description": "Largest difference in fill depth during start-up",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "Startup_tbl_fill_maxDifference"
+            }
+          },
+          "lusmid:unit": "mm"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/Startup_main_CompForce_mean",
+          "name": "Startup_main_CompForce_mean",
+          "description": "Mean main compression force during start-up",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "Startup_main_CompForce_mean"
+            }
+          },
+          "lusmid:unit": "kN"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "process/Startup_tbl_fill_mean",
+          "name": "Startup_tbl_fill_mean",
+          "description": "Mean fill depth during start-up",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file-process"
+            },
+            "extract": {
+              "column": "Startup_tbl_fill_mean"
+            }
+          },
+          "lusmid:unit": "mm"
+        }
+      ],
+      "key": {
+        "@id": "process/batch"
+      }
+    }
+  ]
+}

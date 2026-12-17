@@ -1,0 +1,110 @@
+{
+  "description": "LUSMID 0.1 use gate (6.17): the US GMP texts a site answers for when medicines made under the records are for the US market. Titles as in the eCFR, Title 21, version of 2026-12-11. Medicated feeds (Parts 225 and 226) and other veterinary rules are not in the list. The list names the texts; LUSMID does not interpret them and cannot tell whether a site meets them. DRAFT.",
+  "source": "https://www.ecfr.gov/current/title-21",
+  "checked_on": "2026-12-15",
+  "frames": [
+    [
+      "cfr211-a",
+      "cfr211-b",
+      "cfr211-j"
+    ],
+    [
+      "us-active-ingredients"
+    ],
+    [
+      "cfr212"
+    ],
+    [
+      "cfr213"
+    ],
+    [
+      "cfr1271"
+    ]
+  ],
+  "rules": [
+    {
+      "id": "cfr11",
+      "title": "21 CFR Part 11: Electronic Records; Electronic Signatures",
+      "always_applies": true
+    },
+    {
+      "id": "cfr210",
+      "title": "21 CFR Part 210: Current Good Manufacturing Practice in Manufacturing, Processing, Packing, or Holding of Drugs; General",
+      "always_applies": true
+    },
+    {
+      "id": "cfr211-a",
+      "title": "21 CFR Part 211, Subpart A, General Provisions"
+    },
+    {
+      "id": "cfr211-b",
+      "title": "21 CFR Part 211, Subpart B, Organization and Personnel",
+      "note": "211.22: the quality control unit approves or rejects"
+    },
+    {
+      "id": "cfr211-c",
+      "title": "21 CFR Part 211, Subpart C, Buildings and Facilities"
+    },
+    {
+      "id": "cfr211-d",
+      "title": "21 CFR Part 211, Subpart D, Equipment",
+      "note": "211.68: computers and automated equipment"
+    },
+    {
+      "id": "cfr211-e",
+      "title": "21 CFR Part 211, Subpart E, Control of Components and Drug Product Containers and Closures"
+    },
+    {
+      "id": "cfr211-f",
+      "title": "21 CFR Part 211, Subpart F, Production and Process Controls"
+    },
+    {
+      "id": "cfr211-g",
+      "title": "21 CFR Part 211, Subpart G, Packaging and Labeling Control"
+    },
+    {
+      "id": "cfr211-h",
+      "title": "21 CFR Part 211, Subpart H, Holding and Distribution"
+    },
+    {
+      "id": "cfr211-i",
+      "title": "21 CFR Part 211, Subpart I, Laboratory Controls"
+    },
+    {
+      "id": "cfr211-j",
+      "title": "21 CFR Part 211, Subpart J, Records and Reports",
+      "note": "211.192: the quality control unit reviews production records before release; 211.194: complete laboratory data"
+    },
+    {
+      "id": "cfr211-k",
+      "title": "21 CFR Part 211, Subpart K, Returned and Salvaged Drug Products"
+    },
+    {
+      "id": "us-active-ingredients",
+      "title": "Active ingredients, 21 U.S.C. 351(a)(2)(B): statutory current good manufacturing practice",
+      "note": "Part 211 covers finished pharmaceuticals; FDA guidance for active ingredients is ICH Q7"
+    },
+    {
+      "id": "cfr212",
+      "title": "21 CFR Part 212: Current Good Manufacturing Practice for Positron Emission Tomography Drugs"
+    },
+    {
+      "id": "cfr213",
+      "title": "21 CFR Part 213: Current Good Manufacturing Practice for Medical Gases"
+    },
+    {
+      "id": "cfr4",
+      "title": "21 CFR Part 4: Regulation of Combination Products",
+      "note": "brings in Part 820 (Quality Management System Regulation) for a device part"
+    },
+    {
+      "id": "cfr600-680",
+      "title": "21 CFR Parts 600 to 680: biological products for human use",
+      "note": "includes Part 606, blood and blood components"
+    },
+    {
+      "id": "cfr1271",
+      "title": "21 CFR Part 1271: Human Cells, Tissues, and Cellular and Tissue-Based Products"
+    }
+  ]
+}

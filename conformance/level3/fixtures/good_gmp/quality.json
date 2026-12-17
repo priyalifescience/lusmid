@@ -1,0 +1,369 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/quality.schema.json",
+  "claims": [
+    {
+      "id": "q-qc-01",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "qc_results",
+        "field": "result_pct"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-qc-02",
+      "dimension": "coherence",
+      "sub_dimension": "uniqueness",
+      "scope": {
+        "table": "qc_results",
+        "field": "result_id"
+      },
+      "measure": "uniqueness",
+      "method_ref": "lusmid-validate:uniqueness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-qc-03",
+      "dimension": "coherence",
+      "sub_dimension": "conformance",
+      "scope": {
+        "table": "qc_results",
+        "field": "result_pct"
+      },
+      "measure": "type_conformance",
+      "method_ref": "lusmid-validate:type_conformance",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-qc-04",
+      "dimension": "coherence",
+      "sub_dimension": "conformance",
+      "scope": {
+        "table": "qc_results",
+        "field": "test_code"
+      },
+      "measure": "code_validity",
+      "method_ref": "lusmid-validate:code_validity",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-qc-05",
+      "dimension": "coherence",
+      "sub_dimension": "conformance",
+      "scope": {
+        "table": "qc_results",
+        "field": "review_status"
+      },
+      "measure": "code_validity",
+      "method_ref": "lusmid-validate:code_validity",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-qc-06",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "qc_results",
+        "field": "investigation_ref"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 0.0056,
+      "target": "sparse by design: only the out-of-specification result carries an investigation",
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-bat-01",
+      "dimension": "coherence",
+      "sub_dimension": "uniqueness",
+      "scope": {
+        "table": "batch_records",
+        "field": "batch_id"
+      },
+      "measure": "uniqueness",
+      "method_ref": "lusmid-validate:uniqueness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-bat-02",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "batch_records",
+        "field": "yield_pct"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-bat-03",
+      "dimension": "coherence",
+      "sub_dimension": "conformance",
+      "scope": {
+        "table": "batch_records",
+        "field": "product_code"
+      },
+      "measure": "code_validity",
+      "method_ref": "lusmid-validate:code_validity",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-pp-01",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "batch_phase_parameters",
+        "field": "actual_value"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-pp-02",
+      "dimension": "coherence",
+      "sub_dimension": "conformance",
+      "scope": {
+        "table": "batch_phase_parameters",
+        "field": "actual_value"
+      },
+      "measure": "type_conformance",
+      "method_ref": "lusmid-validate:type_conformance",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-dev-01",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "deviations",
+        "field": "closed_at"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 0.75,
+      "target": "open deviations have no close time",
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-dev-redact-01",
+      "dimension": "reliability",
+      "sub_dimension": "accuracy",
+      "scope": {
+        "table": "deviations",
+        "field": "summary"
+      },
+      "measure": "false_redaction_rate",
+      "method_ref": "second-person review of every deviation text against the source record (fictional)",
+      "result": 0.0,
+      "target": "no equipment or material name lost (false-redaction rate 0 on the verified sample)",
+      "evidence": "ref-sdv-01",
+      "checked_at": "2026-12-08T15:30:00+00:00",
+      "checked_by_role": "qa_reviewer"
+    }
+  ],
+  "coverage": {
+    "by_split": {
+      "train": 36,
+      "tune": 8,
+      "test": 16
+    },
+    "by_subgroup": [
+      {
+        "subgroup": "product",
+        "value": "PRD-A",
+        "split": "train",
+        "n": 24
+      },
+      {
+        "subgroup": "product",
+        "value": "PRD-A",
+        "split": "tune",
+        "n": 6
+      },
+      {
+        "subgroup": "product",
+        "value": "PRD-A",
+        "split": "test",
+        "n": 10
+      },
+      {
+        "subgroup": "product",
+        "value": "PRD-B",
+        "split": "train",
+        "n": 12
+      },
+      {
+        "subgroup": "product",
+        "value": "PRD-B",
+        "split": "tune",
+        "n": 2
+      },
+      {
+        "subgroup": "product",
+        "value": "PRD-B",
+        "split": "test",
+        "n": 6
+      },
+      {
+        "subgroup": "line",
+        "value": "LINE-1",
+        "split": "train",
+        "n": 18
+      },
+      {
+        "subgroup": "line",
+        "value": "LINE-1",
+        "split": "tune",
+        "n": 4
+      },
+      {
+        "subgroup": "line",
+        "value": "LINE-1",
+        "split": "test",
+        "n": 8
+      },
+      {
+        "subgroup": "line",
+        "value": "LINE-2",
+        "split": "train",
+        "n": 18
+      },
+      {
+        "subgroup": "line",
+        "value": "LINE-2",
+        "split": "tune",
+        "n": 4
+      },
+      {
+        "subgroup": "line",
+        "value": "LINE-2",
+        "split": "test",
+        "n": 8
+      }
+    ],
+    "rare_variations": [
+      {
+        "variation": "water content above 3.0 %",
+        "n_by_split": {
+          "train": 0,
+          "tune": 1,
+          "test": 0
+        },
+        "note": "one batch (FX-B0042) in the whole set; too rare to train or test on"
+      }
+    ],
+    "class_balance": [
+      {
+        "field": "dissolution_model_features.diss_at_risk",
+        "split": "train",
+        "counts": {
+          "true": 10,
+          "false": 26
+        }
+      },
+      {
+        "field": "dissolution_model_features.diss_at_risk",
+        "split": "tune",
+        "counts": {
+          "true": 0,
+          "false": 8
+        }
+      },
+      {
+        "field": "dissolution_model_features.diss_at_risk",
+        "split": "test",
+        "counts": {
+          "true": 5,
+          "false": 11
+        }
+      }
+    ],
+    "sample_size_rationale": "Each product and each line has at least 6 test batches, the SME target in SME-MEMO-0004; the fictional set is small by design",
+    "rationale_ref": "ref-sme-memo-01"
+  }
+}

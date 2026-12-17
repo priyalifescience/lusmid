@@ -1,0 +1,15 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/refs.schema.json",
+  "refs": [
+    {
+      "ref_id": "ref-source",
+      "kind": "run_record",
+      "system": "fda:inspection-observations-fy2025",
+      "document_id": "fda_483_fy2025.xlsx",
+      "version": "FY2025",
+      "sha256": "8d3a824502ad3ce9189826115b4bcb19e0a26cc0b422a64fdf1f5c52f06fe86f",
+      "retrieved_at": "2026-12-17T07:29:29+00:00",
+      "attested_by": "Download script of the LUSMID real-data test"
+    }
+  ]
+}

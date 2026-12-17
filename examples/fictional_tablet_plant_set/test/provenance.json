@@ -1,0 +1,564 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/provenance.schema.json",
+  "activities": [
+    {
+      "id": "act-extract-01",
+      "activity_type": "extraction",
+      "run_id": "run-2026-12-08-01",
+      "started_at": "2026-12-08T08:00:00+00:00",
+      "ended_at": "2026-12-08T08:21:37+00:00",
+      "code": {
+        "repo_commit": "4e7a1c9b2d5f8a0c3e6b9d2f5a8c1e4b7d0a3f6c",
+        "change_control_ref": "ref-cc-etl-01"
+      },
+      "parameters": {
+        "window_start": "2026-01-01",
+        "window_end": "2026-04-30",
+        "batches": "all 60 batches of the window"
+      },
+      "agents": [
+        {
+          "id": "S-ETL001",
+          "kind": "system",
+          "role": "extraction_service"
+        },
+        {
+          "id": "U-3HX8TA",
+          "kind": "individual",
+          "role": "data_engineer"
+        }
+      ],
+      "used": [
+        {
+          "entity": "src-lims-results",
+          "source_system_id": "lims:LIMS-01",
+          "validated_state_ref": "ref-val-lims-01",
+          "extraction_method": "validated_interface",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 180
+        },
+        {
+          "entity": "src-mes-batch",
+          "source_system_id": "mes:MES-01",
+          "validated_state_ref": "ref-val-mes-01",
+          "extraction_method": "validated_interface",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 60
+        },
+        {
+          "entity": "src-mes-phase-parameters",
+          "source_system_id": "mes:MES-01",
+          "validated_state_ref": "ref-val-mes-01",
+          "extraction_method": "validated_interface",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 120
+        },
+        {
+          "entity": "src-hist-dryer",
+          "source_system_id": "historian:HIST-01",
+          "validated_state_ref": "ref-val-hist-01",
+          "extraction_method": "validated_interface",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 25
+        },
+        {
+          "entity": "src-qms-deviations",
+          "source_system_id": "eqms:QMS-01",
+          "validated_state_ref": "ref-val-qms-01",
+          "extraction_method": "validated_interface",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 4
+        },
+        {
+          "entity": "src-qms-codelists",
+          "source_system_id": "eqms:QMS-01",
+          "validated_state_ref": "ref-val-qms-01",
+          "extraction_method": "validated_interface",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 8
+        }
+      ],
+      "generated": [
+        {
+          "entity": "extract/qc_results.csv",
+          "sha256": "8966e6f10cf8b96a23e69c03cdb5d53ebaa39ca527c4c9b202456fd10feff058",
+          "row_count": 180
+        },
+        {
+          "entity": "extract/batch_records.csv",
+          "sha256": "c8bbe482e32817ea0a663bfd26e91dbd664b0f75d015d2db55b9847031d8d7c1",
+          "row_count": 60
+        },
+        {
+          "entity": "extract/batch_phase_parameters.csv",
+          "sha256": "418aed034f36c74c7d5511e531e2aac2ff980e94cf047c73eb11353337a67dad",
+          "row_count": 120
+        },
+        {
+          "entity": "extract/process_timeseries.csv",
+          "sha256": "e0a47a2dea732cad16d8eddbd2f496c781a0689a78d573f35f64e1abaaef2592",
+          "row_count": 25
+        },
+        {
+          "entity": "extract/deviations.csv",
+          "sha256": "f00606f3c94d26f46a70a906a210d56ee393b3095d3eeb982aa5ceb110fb74de",
+          "row_count": 4
+        },
+        {
+          "entity": "codelists/products.csv",
+          "sha256": "a8f525edb447b1f684a396a35898f59581a9f83d69429c98c50adb9f87ba1905",
+          "row_count": 2
+        },
+        {
+          "entity": "lusmid-example-fictional-tablet-plant:codelists/qc_tests.csv",
+          "sha256": "595145f822029bdec9e897704d6c3f872ebc9be761d702bd7a75dc2d25e5fedc",
+          "row_count": 3
+        },
+        {
+          "entity": "codelists/review_status.csv",
+          "sha256": "3feb89468345e81631b6a65f9c5e022f39b5adbe93f716521b384ab5c3396514",
+          "row_count": 3
+        }
+      ],
+      "sop_refs": [
+        "ref-sop-extract-01"
+      ]
+    },
+    {
+      "id": "act-curate-01",
+      "activity_type": "curation",
+      "run_id": "run-2026-12-08-02",
+      "started_at": "2026-12-08T09:20:00+00:00",
+      "ended_at": "2026-12-08T09:20:02+00:00",
+      "code": {
+        "repo_commit": "4e7a1c9b2d5f8a0c3e6b9d2f5a8c1e4b7d0a3f6c",
+        "change_control_ref": "ref-cc-etl-01"
+      },
+      "parameters": {
+        "rule_set": "DUP-01",
+        "key": [
+          "tag_id",
+          "ts"
+        ]
+      },
+      "agents": [
+        {
+          "id": "S-ETL001",
+          "kind": "system",
+          "role": "extraction_service"
+        },
+        {
+          "id": "U-3HX8TA",
+          "kind": "individual",
+          "role": "data_engineer"
+        }
+      ],
+      "used": [
+        {
+          "entity": "extract/process_timeseries.csv",
+          "sha256": "e0a47a2dea732cad16d8eddbd2f496c781a0689a78d573f35f64e1abaaef2592"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "lusmid-example-fictional-tablet-plant:data/process_timeseries.csv",
+          "sha256": "6042a462d691616f1d36e7b24d8ad02c38f9cfb57c316a0cb766ac9304b97d51",
+          "row_count": 24
+        }
+      ],
+      "sop_refs": [
+        "ref-sop-extract-01"
+      ]
+    },
+    {
+      "id": "act-derive-01",
+      "activity_type": "derivation",
+      "run_id": "run-2026-12-08-03",
+      "started_at": "2026-12-08T09:30:00+00:00",
+      "ended_at": "2026-12-08T09:30:01+00:00",
+      "code": {
+        "repo_commit": "4e7a1c9b2d5f8a0c3e6b9d2f5a8c1e4b7d0a3f6c",
+        "change_control_ref": "ref-cc-etl-01"
+      },
+      "parameters": {
+        "field": "within_limits",
+        "rule": "limit_min_pct <= result_pct <= limit_max_pct, empty limit = open"
+      },
+      "agents": [
+        {
+          "id": "S-ETL001",
+          "kind": "system",
+          "role": "extraction_service"
+        },
+        {
+          "id": "U-3HX8TA",
+          "kind": "individual",
+          "role": "data_engineer"
+        }
+      ],
+      "used": [
+        {
+          "entity": "extract/qc_results.csv",
+          "sha256": "8966e6f10cf8b96a23e69c03cdb5d53ebaa39ca527c4c9b202456fd10feff058"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "extract/qc_results_derived.csv",
+          "sha256": "c115a0325de2fc9b4c2b5e18763aba90425300e14e85d3c08bbef358b5fe39ba",
+          "row_count": 180
+        }
+      ],
+      "sop_refs": [
+        "ref-sop-extract-01"
+      ]
+    },
+    {
+      "id": "act-pseudonymise-01",
+      "activity_type": "pseudonymisation",
+      "run_id": "run-2026-12-08-04",
+      "started_at": "2026-12-08T09:40:00+00:00",
+      "ended_at": "2026-12-08T09:40:06+00:00",
+      "code": {
+        "repo_commit": "4e7a1c9b2d5f8a0c3e6b9d2f5a8c1e4b7d0a3f6c",
+        "change_control_ref": "ref-cc-etl-01"
+      },
+      "parameters": {
+        "identity_map_version": "12",
+        "actor_fields": [
+          "analyst",
+          "approved_by",
+          "operator",
+          "raised_by",
+          "reviewed_by"
+        ],
+        "free_text_fields": [
+          "deviations.summary"
+        ]
+      },
+      "agents": [
+        {
+          "id": "S-ETL001",
+          "kind": "system",
+          "role": "extraction_service"
+        },
+        {
+          "id": "U-3HX8TA",
+          "kind": "individual",
+          "role": "data_engineer"
+        }
+      ],
+      "used": [
+        {
+          "entity": "extract/qc_results_derived.csv",
+          "sha256": "c115a0325de2fc9b4c2b5e18763aba90425300e14e85d3c08bbef358b5fe39ba"
+        },
+        {
+          "entity": "extract/batch_records.csv",
+          "sha256": "c8bbe482e32817ea0a663bfd26e91dbd664b0f75d015d2db55b9847031d8d7c1"
+        },
+        {
+          "entity": "extract/batch_phase_parameters.csv",
+          "sha256": "418aed034f36c74c7d5511e531e2aac2ff980e94cf047c73eb11353337a67dad"
+        },
+        {
+          "entity": "extract/deviations.csv",
+          "sha256": "f00606f3c94d26f46a70a906a210d56ee393b3095d3eeb982aa5ceb110fb74de"
+        },
+        {
+          "entity": "identity-map",
+          "identity_map_ref": "ref-idmap-01"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "lusmid-example-fictional-tablet-plant:data/qc_results.csv",
+          "sha256": "e452d6955788f3e124c09ee06c0b1c3807116d1f924c15207fe2111ba6c4fd30",
+          "row_count": 180
+        },
+        {
+          "entity": "lusmid-example-fictional-tablet-plant:data/batch_records.csv",
+          "sha256": "6221f813c3da625fe3d39d4b5b64028a6f953434796d1ea735501bbae1714605",
+          "row_count": 60
+        },
+        {
+          "entity": "lusmid-example-fictional-tablet-plant:data/batch_phase_parameters.csv",
+          "sha256": "66ec4262ac9fa7c57f1a6a50ab8857f7bbd0ddcde375f84fc6e8ec4e9813391f",
+          "row_count": 120
+        },
+        {
+          "entity": "lusmid-example-fictional-tablet-plant:data/deviations.csv",
+          "sha256": "87d060d53c818baa8ac7d3462a91ccfc5ad6a689df6dd199d80d83bc0ff8cdeb",
+          "row_count": 4
+        }
+      ],
+      "sop_refs": [
+        "ref-sop-extract-01"
+      ]
+    },
+    {
+      "id": "act-features-01",
+      "activity_type": "derivation",
+      "run_id": "run-2026-12-08-05",
+      "started_at": "2026-12-08T10:00:00+00:00",
+      "ended_at": "2026-12-08T10:00:03+00:00",
+      "code": {
+        "repo_commit": "4e7a1c9b2d5f8a0c3e6b9d2f5a8c1e4b7d0a3f6c",
+        "change_control_ref": "ref-cc-etl-01"
+      },
+      "parameters": {
+        "features": [
+          "gran_temp_actual",
+          "dry_temp_actual",
+          "water_pct",
+          "yield_pct"
+        ],
+        "label": "diss_at_risk = DISS30 result_pct < 87.0",
+        "one_row_per": "batch"
+      },
+      "agents": [
+        {
+          "id": "S-ETL001",
+          "kind": "system",
+          "role": "extraction_service"
+        },
+        {
+          "id": "U-3HX8TA",
+          "kind": "individual",
+          "role": "data_engineer"
+        }
+      ],
+      "used": [
+        {
+          "entity": "lusmid-example-fictional-tablet-plant:data/batch_records.csv",
+          "sha256": "6221f813c3da625fe3d39d4b5b64028a6f953434796d1ea735501bbae1714605"
+        },
+        {
+          "entity": "lusmid-example-fictional-tablet-plant:data/batch_phase_parameters.csv",
+          "sha256": "66ec4262ac9fa7c57f1a6a50ab8857f7bbd0ddcde375f84fc6e8ec4e9813391f"
+        },
+        {
+          "entity": "lusmid-example-fictional-tablet-plant:data/qc_results.csv",
+          "sha256": "e452d6955788f3e124c09ee06c0b1c3807116d1f924c15207fe2111ba6c4fd30"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "extract/model_features.csv",
+          "sha256": "96fcf96cc0ffcaf435c6183dd98a473ac4ea96c1dcd56f9aecf1ec0d7dc341d3",
+          "row_count": 60
+        }
+      ],
+      "sop_refs": [
+        "ref-sop-extract-01"
+      ],
+      "synthetic": {
+        "generator": "seeded script scripts/make_examples.py (fictional plant generator)",
+        "justification_ref": "ref-syn-just-01",
+        "generative_ai": false,
+        "content": "records_and_labels"
+      }
+    },
+    {
+      "id": "act-split-01",
+      "activity_type": "other",
+      "run_id": "run-2026-12-08-06",
+      "started_at": "2026-12-08T11:00:00+00:00",
+      "ended_at": "2026-12-08T11:00:01+00:00",
+      "code": {
+        "repo_commit": "4e7a1c9b2d5f8a0c3e6b9d2f5a8c1e4b7d0a3f6c",
+        "change_control_ref": "ref-cc-etl-01"
+      },
+      "parameters": {
+        "unit": "batch",
+        "seed": 20261208,
+        "stratified_by": [
+          "product_code",
+          "line_id"
+        ]
+      },
+      "agents": [
+        {
+          "id": "S-ETL001",
+          "kind": "system",
+          "role": "extraction_service"
+        },
+        {
+          "id": "U-3HX8TA",
+          "kind": "individual",
+          "role": "data_engineer"
+        }
+      ],
+      "used": [
+        {
+          "entity": "extract/model_features.csv",
+          "sha256": "96fcf96cc0ffcaf435c6183dd98a473ac4ea96c1dcd56f9aecf1ec0d7dc341d3"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "lusmid-example-fictional-tablet-plant-critical-use:evidence/splits.csv",
+          "sha256": "b5d941f77dd819116026da1c3e753e3ecb880fa82a787b20cc0e85f2844de277",
+          "row_count": 60
+        }
+      ],
+      "sop_refs": [
+        "ref-sop-extract-01"
+      ]
+    },
+    {
+      "id": "act-normalise-01",
+      "activity_type": "derivation",
+      "run_id": "run-2026-12-08-07",
+      "started_at": "2026-12-08T11:10:00+00:00",
+      "ended_at": "2026-12-08T11:10:01+00:00",
+      "code": {
+        "repo_commit": "4e7a1c9b2d5f8a0c3e6b9d2f5a8c1e4b7d0a3f6c",
+        "change_control_ref": "ref-cc-etl-01"
+      },
+      "parameters": {
+        "method": "z-score",
+        "fitted_on": "train",
+        "field": "gran_temp_z"
+      },
+      "agents": [
+        {
+          "id": "S-ETL001",
+          "kind": "system",
+          "role": "extraction_service"
+        },
+        {
+          "id": "U-3HX8TA",
+          "kind": "individual",
+          "role": "data_engineer"
+        }
+      ],
+      "used": [
+        {
+          "entity": "extract/model_features.csv",
+          "sha256": "96fcf96cc0ffcaf435c6183dd98a473ac4ea96c1dcd56f9aecf1ec0d7dc341d3"
+        },
+        {
+          "entity": "evidence/splits.csv",
+          "sha256": "b5d941f77dd819116026da1c3e753e3ecb880fa82a787b20cc0e85f2844de277"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "lusmid-example-fictional-tablet-plant-critical-use:data/dissolution_model_features.csv",
+          "sha256": "3d30d631f72b1dab26056f6eed2d4f1f44bfe50021d0748c2c560b6212aac4dd",
+          "row_count": 60
+        }
+      ],
+      "sop_refs": [
+        "ref-sop-extract-01"
+      ],
+      "synthetic": {
+        "generator": "seeded script scripts/make_examples.py (fictional plant generator)",
+        "justification_ref": "ref-syn-just-01",
+        "generative_ai": false,
+        "content": "records_and_labels"
+      }
+    },
+    {
+      "id": "act-lusmid-seal-test",
+      "activity_type": "curation",
+      "run_id": "lusmid-seal-test-b5d941f77dd8",
+      "started_at": "2026-12-08T11:10:01+00:00",
+      "ended_at": "2026-12-08T11:10:01+00:00",
+      "code": {
+        "script_id": "lusmid seal",
+        "script_version": "0.1.0.dev0",
+        "validation_report_ref": "ref-val-lusmid-01"
+      },
+      "parameters": {
+        "member": "test",
+        "splits": [
+          "test"
+        ],
+        "source_package": "lusmid-example-fictional-tablet-plant-critical-use",
+        "test_records_sealed": 16,
+        "source_transfer": {
+          "method": "validated_interface",
+          "source_count": 60,
+          "package_count": 60,
+          "excluded_count": 0,
+          "control_totals": {
+            "before": "bcd69193e4dbb8ca25ea031e0b9cf407f2fcb531e92c617816eef068be7a526f",
+            "after": "a6777d962e3a55fbb3b27115e9c98363486296188dc18dcb618c614ae75871a2",
+            "kind": "sha256"
+          },
+          "audit_trail_ref": "ref-xfer-at-01"
+        },
+        "development_split_tables": [
+          {
+            "path": "data/dissolution_model_features.csv",
+            "sha256": "7f64a19bf8867a46714e9849fc6404234e5de32afaa782ed109a37054cf79da8"
+          }
+        ]
+      },
+      "agents": [
+        {
+          "id": "svc-lusmid-seal",
+          "kind": "system",
+          "role": "sealer"
+        }
+      ],
+      "used": [
+        {
+          "entity": "lusmid-example-fictional-tablet-plant-critical-use:data/dissolution_model_features.csv",
+          "sha256": "3d30d631f72b1dab26056f6eed2d4f1f44bfe50021d0748c2c560b6212aac4dd"
+        },
+        {
+          "entity": "lusmid-example-fictional-tablet-plant-critical-use:evidence/splits.csv",
+          "sha256": "b5d941f77dd819116026da1c3e753e3ecb880fa82a787b20cc0e85f2844de277"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "data/dissolution_model_features.csv",
+          "sha256": "8243f89dce1def7fd9c0afff072af41d819b3e9c7e76ba176fe833d34424331d",
+          "row_count": 16
+        },
+        {
+          "entity": "evidence/splits.csv",
+          "sha256": "eff3bba39f9240e39baebfc33e23c5298398af02f7ca7caae389f2e3afb79ba0"
+        }
+      ]
+    }
+  ],
+  "transfer": {
+    "method": "validated_interface",
+    "source_count": 16,
+    "package_count": 16,
+    "excluded_count": 0,
+    "control_totals": {
+      "before": "bcd69193e4dbb8ca25ea031e0b9cf407f2fcb531e92c617816eef068be7a526f",
+      "after": "4f3c768fd12e70a42cab0bce7dc0f12f37e4570045947da35624b9a3f91d1ed9",
+      "kind": "sha256"
+    },
+    "audit_trail_ref": "ref-xfer-at-01"
+  },
+  "source_verification": {
+    "sample_size": 10,
+    "selection": "ten batches, the model features and the label first (criticality decision ref-crit-01)",
+    "fields": [
+      "water_pct",
+      "dry_temp_actual",
+      "gran_temp_actual",
+      "yield_pct",
+      "diss_at_risk",
+      "batch_id"
+    ],
+    "differences": 0,
+    "verifier": "U-9MW4RC",
+    "verified_at": "2026-12-08T14:00:00+00:00",
+    "record_ref": "ref-sdv-01"
+  }
+}

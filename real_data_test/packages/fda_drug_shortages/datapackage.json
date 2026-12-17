@@ -1,0 +1,235 @@
+{
+  "$schema": "https://w3id.org/lusmid/profiles/0.1/datapackage.json",
+  "name": "lusmid-real-fda-drug-shortages",
+  "title": "US drug shortages on 16 December 2026 (openFDA)",
+  "description": "Every record of the FDA drug shortage list as openFDA held it on 16 December 2026. Source: openFDA, CC0 1.0. Company names and contact details are left out.",
+  "homepage": "https://priyalifescience.com/lusmid",
+  "keywords": [
+    "drug shortages",
+    "FDA",
+    "open data"
+  ],
+  "contributors": [
+    {
+      "title": "US Food and Drug Administration",
+      "roles": [
+        "source"
+      ]
+    },
+    {
+      "title": "Priya Life Science",
+      "roles": [
+        "publisher"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "openFDA drug shortages",
+      "path": "https://open.fda.gov/apis/drug/drugshortages/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "lusmid:dcat": {
+    "theme": [
+      {
+        "code": "HEAL",
+        "label": "Health"
+      }
+    ],
+    "contact_point": {
+      "name": "Priya Life Science",
+      "email": "info@priyalifescience.com",
+      "url": "https://priyalifescience.com/lusmid"
+    },
+    "licence_types": {
+      "CC0-1.0": "PublicDomain"
+    },
+    "publisher_type": {
+      "code": "PrivateIndividual(s)",
+      "label": "Private individual(s)"
+    },
+    "publisher_description": "Independent data and news website on the pharma and life-science industry in Ireland, run by its founder",
+    "temporal": {
+      "start": "2012-01-01",
+      "end": "2026-12-16"
+    },
+    "availability": "EXPERIMENTAL"
+  },
+  "lusmid": {
+    "spec": "https://w3id.org/lusmid/spec/0.1",
+    "level_claimed": "2",
+    "profiles": [
+      "lusmid:public-reference/0.1"
+    ],
+    "record_class": "public_reference",
+    "access": "public",
+    "personal_data": "none",
+    "licences": [
+      {
+        "name": "CC0-1.0"
+      }
+    ],
+    "dataset_version": "0.1.0",
+    "frozen": true,
+    "regulatory_baseline": "xw-2026.12-a22draft2025-07",
+    "created_at": "2026-12-17T08:00:00+00:00",
+    "package_hash": "06bdd826e3373b71d33fe149a0dbf74033ae99b30e2babe134e63907d4821d74"
+  },
+  "resources": [
+    {
+      "name": "fda_drug_shortages",
+      "path": "data/fda_drug_shortages.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "One row per record of the shortage list",
+      "schema": {
+        "fields": [
+          {
+            "name": "record_no",
+            "type": "string",
+            "description": "Number of the row in this package, because the source has no unique key",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-clean-01"
+          },
+          {
+            "name": "package_ndc",
+            "type": "string",
+            "description": "US National Drug Code of the package. Some codes occur more than once",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "US National Drug Code"
+          },
+          {
+            "name": "generic_name",
+            "type": "string",
+            "description": "Generic name of the medicine",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "dosage_form",
+            "type": "string",
+            "description": "Dosage form",
+            "lusmid:origin": "raw",
+            "lusmid:missingMeaning": "Not given by FDA"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Status of the shortage",
+            "lusmid:origin": "raw",
+            "constraints": {
+              "enum": [
+                "Current",
+                "Resolved",
+                "To Be Discontinued"
+              ]
+            }
+          },
+          {
+            "name": "shortage_reason",
+            "type": "string",
+            "description": "Reason in the words of FDA",
+            "lusmid:origin": "raw",
+            "lusmid:missingMeaning": "Not given by FDA"
+          },
+          {
+            "name": "initial_posting_date",
+            "type": "date",
+            "description": "Date of the first posting",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "update_date",
+            "type": "date",
+            "description": "Date of the last update",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "discontinued_date",
+            "type": "date",
+            "description": "Date of the discontinuation notice",
+            "lusmid:origin": "raw",
+            "lusmid:missingMeaning": "The medicine is not marked as discontinued"
+          }
+        ],
+        "primaryKey": [
+          "record_no"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "bytes": 179124,
+      "hash": "sha256:6df3f02e9c37bfec1fd97c907820ce5aee7afc6bb9c65706ff8227eb398c770f"
+    },
+    {
+      "name": "refs",
+      "path": "evidence/refs.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Pointer to the download record",
+      "bytes": 482,
+      "hash": "sha256:edfda450b3266fc091a61d6c574d2b10e8fe7460c10cae5d0abc8f0f309b05b4"
+    },
+    {
+      "name": "provenance",
+      "path": "provenance.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Where the data came from and what was changed",
+      "bytes": 2684,
+      "hash": "sha256:fb0fea72f3112559897c634e066cf5121613637c8d1fa8710de421ef5b066069"
+    },
+    {
+      "name": "quality",
+      "path": "quality.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Quality claims, recomputed by the self-check",
+      "bytes": 2399,
+      "hash": "sha256:d8a3b466a413855d0a42dba64b24b8267edd0bc3193a888f1bef5d7563fad776"
+    },
+    {
+      "name": "dcat",
+      "path": "dcat.jsonld",
+      "lusmid:role": "view",
+      "mediatype": "application/ld+json",
+      "description": "DCAT-AP 3.0.1 view generated by lusmid build",
+      "bytes": 10266,
+      "hash": "sha256:aebf400541b083607421f1b70eed2982e40e1156d21fe6a24f2211657a1ee224"
+    },
+    {
+      "name": "readme",
+      "path": "README.md",
+      "lusmid:role": "card",
+      "mediatype": "text/markdown",
+      "bytes": 1975,
+      "hash": "sha256:03c54e6da36fdaa56c30aefd473a92064fea7f5286a615217c855a9ba0f06791"
+    },
+    {
+      "name": "dictionary",
+      "path": "dictionary.csv",
+      "lusmid:role": "view",
+      "mediatype": "text/csv",
+      "description": "Data dictionary generated from the Table Schemas (R5-31)",
+      "bytes": 1144,
+      "hash": "sha256:ce8a2c39483a6e1a1ec8b50828a186135c4db371bbf2c805ba355dcbda9938d0"
+    },
+    {
+      "name": "croissant-json",
+      "path": "croissant.json",
+      "lusmid:role": "view",
+      "mediatype": "application/json",
+      "bytes": 7998,
+      "hash": "sha256:fd9d523d9d226b32b464d39c2468929d9d112881190a3b46a00cc87041c85f28"
+    }
+  ]
+}

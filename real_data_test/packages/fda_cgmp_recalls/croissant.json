@@ -1,0 +1,239 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileProperty": "cr:fileProperty",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0",
+    "https://w3id.org/lusmid/spec/0.1"
+  ],
+  "name": "US drug recalls reported in 2026 whose reason names cGMP",
+  "description": "Drug recalls in FDA enforcement reports from 1 January to 17 December 2026 whose stated reason names cGMP. Source: openFDA, CC0 1.0. Firm names and addresses are left out.",
+  "url": "https://priyalifescience.com/lusmid",
+  "creator": {
+    "@type": "sc:Organization",
+    "name": "Priya Life Science"
+  },
+  "datePublished": "2026-12-17T08:00:00+00:00",
+  "version": "0.1.0",
+  "license": "https://spdx.org/licenses/CC0-1.0.html",
+  "isLiveDataset": false,
+  "citeAs": "US drug recalls reported in 2026 whose reason names cGMP, version 0.1.0",
+  "lusmid:packageHash": "cbd00b3a1e5aad20047482027d457e69e6bb4a1b2c8e3cf815d8ee9252a8ff36",
+  "rai:dataLimitations": "deciding whether a medicine is safe to take; comparing or judging companies; counting all recalls in 2026",
+  "rai:dataBiases": "The search finds only recalls whose reason uses the term cGMP. Recalls with a quality problem described in other words are missing. Status and class can change after the day of retrieval. Not for: deciding whether a medicine is safe to take comparing or judging companies counting all recalls in 2026",
+  "rai:personalSensitiveInformation": "lusmid personal_data = none. There is no personal data.",
+  "rai:dataUseCases": "Counting and reading recall reasons, teaching, and testing data tools.",
+  "rai:dataSocialImpact": "It shows how often, and with which hazard class, US drug recalls in 2026 name current good manufacturing practice (cGMP) as a reason. Here it also tests LUSMID on official public data.",
+  "rai:hasSyntheticData": false,
+  "prov:wasDerivedFrom": "Read from the openFDA interface on 17 December 2026 with the search reasonforrecall:\"cGMP\". openFDA gave its last update as 2026-12-09.",
+  "prov:wasGeneratedBy": "Nine columns were kept. Dates were written as YYYY-MM-DD, repeated spaces in the reason were removed, and rows were sorted by recall number. No other value was changed.",
+  "lusmid:syntheticDataStatus": "none",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-fda_cgmp_recalls",
+      "name": "data/fda_cgmp_recalls.csv",
+      "contentUrl": "data/fda_cgmp_recalls.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "c53602c167847a1e289350649727ae5f7df8d6d6f30d118d526c37a8c127d8e4"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "fda_cgmp_recalls",
+      "name": "fda_cgmp_recalls",
+      "description": "One row per recalled product",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "fda_cgmp_recalls/recall_number",
+          "name": "recall_number",
+          "description": "FDA recall number, one per recalled product",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_cgmp_recalls"
+            },
+            "extract": {
+              "column": "recall_number"
+            }
+          },
+          "lusmid:vocabulary": "FDA recall numbers"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_cgmp_recalls/event_id",
+          "name": "event_id",
+          "description": "FDA recall event. One event can cover several products",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_cgmp_recalls"
+            },
+            "extract": {
+              "column": "event_id"
+            }
+          },
+          "lusmid:vocabulary": "FDA recall event numbers"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_cgmp_recalls/classification",
+          "name": "classification",
+          "description": "FDA hazard class: Class I is the most serious, Class III the least",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_cgmp_recalls"
+            },
+            "extract": {
+              "column": "classification"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_cgmp_recalls/status",
+          "name": "status",
+          "description": "Status of the recall on the day of retrieval",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_cgmp_recalls"
+            },
+            "extract": {
+              "column": "status"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_cgmp_recalls/recall_initiation_date",
+          "name": "recall_initiation_date",
+          "description": "Date the firm began the recall",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_cgmp_recalls"
+            },
+            "extract": {
+              "column": "recall_initiation_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_cgmp_recalls/center_classification_date",
+          "name": "center_classification_date",
+          "description": "Date FDA classified the recall",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_cgmp_recalls"
+            },
+            "extract": {
+              "column": "center_classification_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_cgmp_recalls/report_date",
+          "name": "report_date",
+          "description": "Date of the FDA enforcement report",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_cgmp_recalls"
+            },
+            "extract": {
+              "column": "report_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_cgmp_recalls/firm_country",
+          "name": "firm_country",
+          "description": "Country of the recalling firm, as written by FDA",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_cgmp_recalls"
+            },
+            "extract": {
+              "column": "firm_country"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_cgmp_recalls/reason_for_recall",
+          "name": "reason_for_recall",
+          "description": "Reason for the recall, in the words of FDA. Repeated spaces removed",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_cgmp_recalls"
+            },
+            "extract": {
+              "column": "reason_for_recall"
+            }
+          }
+        }
+      ],
+      "key": {
+        "@id": "fda_cgmp_recalls/recall_number"
+      }
+    }
+  ]
+}

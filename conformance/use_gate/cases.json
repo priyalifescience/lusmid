@@ -1,0 +1,574 @@
+{
+  "suite_version": "0.1.0-draft",
+  "note": "FICTIONAL use gate cases (spec 6.17). Each case changes a copy of the base package, rebuilds it with `lusmid build`, and runs the gate. `lusmid gate` also needs `--expect-hash` with the fingerprint of the rebuilt copy (R6-62); without it the good case ends with UG-9. `path` is a JSON Pointer (RFC 6901; `-` appends to a list). `list` with `rule` picks the entry of that list with that rule ID. The gate must give expect.status, with at least one reason of expect.gate and expect.kind whose message contains expect.text. Wording is checked for this validator only; another validator compares status, gate and kind.",
+  "base": "../../examples/fictional_tablet_plant",
+  "qms_index": "../../examples/fictional_tablet_plant_qms_index.csv",
+  "cases": [
+    {
+      "id": "good",
+      "shows": "The tablet plant example, unchanged",
+      "changes": [],
+      "expect": {
+        "status": "no_block_found",
+        "exit_code": 0
+      }
+    },
+    {
+      "id": "llm_decides",
+      "shows": "An LLM makes the decision in a critical use",
+      "changes": [
+        {
+          "file": "evidence/intended_use.json",
+          "path": "/criticality",
+          "value": "critical"
+        },
+        {
+          "file": "evidence/intended_use.json",
+          "path": "/model_components",
+          "value": [
+            {
+              "model_family": "generative_llm",
+              "model_class": "generative",
+              "role": "decision"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-1",
+        "kind": "violation",
+        "text": "decision component"
+      }
+    },
+    {
+      "id": "undeclared_ai",
+      "shows": "A second AI is connected that the intended use does not declare",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/connections/-",
+          "value": {
+            "component": 2,
+            "hosting": "external_service",
+            "acts_without_approval": false
+          }
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-2",
+        "kind": "violation",
+        "text": "undeclared AI"
+      }
+    },
+    {
+      "id": "agent_acts_alone",
+      "shows": "An LLM agent can act before a person approves it",
+      "changes": [
+        {
+          "file": "evidence/intended_use.json",
+          "path": "/model_components/-",
+          "value": {
+            "model_family": "generative_llm",
+            "model_class": "generative",
+            "role": "assist"
+          }
+        },
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/connections/-",
+          "value": {
+            "component": 2,
+            "hosting": "inside_control",
+            "acts_without_approval": true
+          }
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-2",
+        "kind": "violation",
+        "text": "before a person approves"
+      }
+    },
+    {
+      "id": "external_llm_forbidden",
+      "shows": "Data would go to an external LLM although the package forbids it",
+      "changes": [
+        {
+          "file": "evidence/intended_use.json",
+          "path": "/model_components/-",
+          "value": {
+            "model_family": "generative_llm",
+            "model_class": "generative",
+            "role": "assist"
+          }
+        },
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/connections/-",
+          "value": {
+            "component": 2,
+            "hosting": "external_service",
+            "acts_without_approval": false
+          }
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-2",
+        "kind": "violation",
+        "text": "must not be sent"
+      }
+    },
+    {
+      "id": "no_privacy_answers",
+      "shows": "Pseudonymised data without any data-protection answer",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/privacy",
+          "remove": true
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-3",
+        "kind": "not_shown",
+        "text": "no privacy block"
+      }
+    },
+    {
+      "id": "automated_decision",
+      "shows": "The AI alone decides about a person",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/privacy/decision_about_person",
+          "value": "solely_automated"
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-3",
+        "kind": "violation",
+        "text": "Article 22"
+      }
+    },
+    {
+      "id": "dpia_open",
+      "shows": "The data protection impact assessment is still open",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/privacy/dpia/status",
+          "value": "open"
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-3",
+        "kind": "not_shown",
+        "text": "Article 35"
+      }
+    },
+    {
+      "id": "annex_11_unanswered",
+      "shows": "No answer for EU GMP Annex 11",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "list": "/gmp_rules",
+          "rule": "annex11",
+          "remove": true
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-4",
+        "kind": "not_shown",
+        "text": "no answer for 1 of 30"
+      }
+    },
+    {
+      "id": "annex_16_conflict",
+      "shows": "The site found a conflict with EU GMP Annex 16",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "list": "/gmp_rules",
+          "rule": "annex16",
+          "set": {
+            "outcome": "conflict"
+          }
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-4",
+        "kind": "violation",
+        "text": "breaks this rule"
+      }
+    },
+    {
+      "id": "level_2_only",
+      "shows": "An AI use of GMP data checked at Level 2 only",
+      "changes": [],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-5",
+        "kind": "not_shown",
+        "text": "needs the Level 3 checks"
+      },
+      "options": {
+        "level": "2"
+      }
+    },
+    {
+      "id": "us_unanswered",
+      "shows": "Nobody says whether the medicines are for the US market",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/us_market",
+          "remove": true
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-6",
+        "kind": "not_shown",
+        "text": "US market"
+      }
+    },
+    {
+      "id": "us_part_11_conflict",
+      "shows": "The site found a conflict with 21 CFR Part 11",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "list": "/us_market/rules",
+          "rule": "cfr11",
+          "set": {
+            "outcome": "conflict"
+          }
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-6",
+        "kind": "violation",
+        "text": "21 CFR Part 11"
+      }
+    },
+    {
+      "id": "us_quality_unit_left_out",
+      "shows": "Part 211 Subpart B (quality control unit) is marked as not applying",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "list": "/us_market/rules",
+          "rule": "cfr211-b",
+          "set": {
+            "applies": false,
+            "reason": "fictional"
+          }
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-6",
+        "kind": "not_shown",
+        "text": "no US GMP basis"
+      }
+    },
+    {
+      "id": "ai_act_unanswered",
+      "shows": "No EU AI Act assessment",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/ai_act",
+          "remove": true
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-7",
+        "kind": "not_shown",
+        "text": "not assessed"
+      }
+    },
+    {
+      "id": "emotion_recognition",
+      "shows": "The AI infers emotions at the workplace (Article 5(1)(f))",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/ai_act/prohibited_practices",
+          "value": [
+            "f"
+          ]
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-7",
+        "kind": "violation",
+        "text": "prohibited practice"
+      }
+    },
+    {
+      "id": "high_risk_without_records",
+      "shows": "A high-risk system without its records",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/ai_act/risk_class",
+          "value": "high_risk"
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-7",
+        "kind": "not_shown",
+        "text": "human oversight"
+      }
+    },
+    {
+      "id": "exempt_but_profiles",
+      "shows": "The Article 6(3) exemption is claimed for a system that profiles people",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/ai_act/risk_class",
+          "value": "annex_iii_exempt"
+        },
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/ai_act/profiles_people",
+          "value": true
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-7",
+        "kind": "violation",
+        "text": "always high-risk"
+      }
+    },
+    {
+      "id": "people_not_told",
+      "shows": "People are not told that they deal with an AI",
+      "changes": [
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/ai_act/people_informed",
+          "value": "no"
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-7",
+        "kind": "violation",
+        "text": "Article 50"
+      }
+    },
+    {
+      "id": "llm_reads_unprotected_text",
+      "shows": "An assisting LLM reads free text and no protection is declared",
+      "changes": [
+        {
+          "file": "evidence/intended_use.json",
+          "path": "/model_components/-",
+          "value": {
+            "model_family": "generative_llm",
+            "model_class": "generative",
+            "role": "assist"
+          }
+        },
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/connections/-",
+          "value": {
+            "component": 2,
+            "hosting": "inside_control",
+            "acts_without_approval": false
+          }
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-8",
+        "kind": "not_shown",
+        "text": "no free_text block"
+      }
+    },
+    {
+      "id": "llm_text_nobody_read_first",
+      "shows": "No person read the free text before the LLM",
+      "changes": [
+        {
+          "file": "evidence/intended_use.json",
+          "path": "/model_components/-",
+          "value": {
+            "model_family": "generative_llm",
+            "model_class": "generative",
+            "role": "assist"
+          }
+        },
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/connections/-",
+          "value": {
+            "component": 2,
+            "hosting": "inside_control",
+            "acts_without_approval": false
+          }
+        },
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/free_text",
+          "value": {
+            "columns": [
+              {
+                "path": "data/batch_records.csv",
+                "field": "signature_meaning",
+                "ai_may_read": true
+              },
+              {
+                "path": "data/batch_phase_parameters.csv",
+                "field": "signature_meaning",
+                "ai_may_read": true
+              },
+              {
+                "path": "data/deviations.csv",
+                "field": "summary",
+                "ai_may_read": true
+              },
+              {
+                "path": "codelists/products.csv",
+                "field": "label",
+                "ai_may_read": true
+              },
+              {
+                "path": "codelists/qc_tests.csv",
+                "field": "label",
+                "ai_may_read": true
+              }
+            ],
+            "treated_as_data_only": true,
+            "model_can_act": false,
+            "answers_checked_by_role": "QC reviewer",
+            "evidence_ref": "ref-ai-act-01"
+          }
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-8",
+        "kind": "not_shown",
+        "text": "reviewed_by"
+      }
+    },
+    {
+      "id": "llm_with_text_can_act",
+      "shows": "An LLM that reads free text can send or change something",
+      "changes": [
+        {
+          "file": "evidence/intended_use.json",
+          "path": "/model_components/-",
+          "value": {
+            "model_family": "generative_llm",
+            "model_class": "generative",
+            "role": "assist"
+          }
+        },
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/connections/-",
+          "value": {
+            "component": 2,
+            "hosting": "inside_control",
+            "acts_without_approval": false
+          }
+        },
+        {
+          "file": "evidence/use_gate.json",
+          "path": "/free_text",
+          "value": {
+            "columns": [
+              {
+                "path": "data/batch_records.csv",
+                "field": "signature_meaning",
+                "ai_may_read": true,
+                "reviewed_by": "U-0RT4HJ",
+                "reviewed_at": "2026-12-01T09:00:00+00:00"
+              },
+              {
+                "path": "data/batch_phase_parameters.csv",
+                "field": "signature_meaning",
+                "ai_may_read": true,
+                "reviewed_by": "U-0RT4HJ",
+                "reviewed_at": "2026-12-01T09:00:00+00:00"
+              },
+              {
+                "path": "data/deviations.csv",
+                "field": "summary",
+                "ai_may_read": true,
+                "reviewed_by": "U-0RT4HJ",
+                "reviewed_at": "2026-12-01T09:00:00+00:00"
+              },
+              {
+                "path": "codelists/products.csv",
+                "field": "label",
+                "ai_may_read": true,
+                "reviewed_by": "U-0RT4HJ",
+                "reviewed_at": "2026-12-01T09:00:00+00:00"
+              },
+              {
+                "path": "codelists/qc_tests.csv",
+                "field": "label",
+                "ai_may_read": true,
+                "reviewed_by": "U-0RT4HJ",
+                "reviewed_at": "2026-12-01T09:00:00+00:00"
+              }
+            ],
+            "treated_as_data_only": true,
+            "model_can_act": true,
+            "answers_checked_by_role": "QC reviewer",
+            "evidence_ref": "ref-ai-act-01"
+          }
+        }
+      ],
+      "expect": {
+        "status": "do_not_use",
+        "exit_code": 5,
+        "gate": "UG-8",
+        "kind": "violation",
+        "text": "could do harm"
+      }
+    }
+  ]
+}

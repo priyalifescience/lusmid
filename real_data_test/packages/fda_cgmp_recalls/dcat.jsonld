@@ -1,0 +1,302 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "dcatap": "http://data.europa.eu/r5r/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "adms": "http://www.w3.org/ns/adms#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/"
+  },
+  "@id": "https://priyalifescience.com/lusmid/",
+  "@type": "dcat:Dataset",
+  "dct:title": "US drug recalls reported in 2026 whose reason names cGMP",
+  "dct:description": "Drug recalls in FDA enforcement reports from 1 January to 17 December 2026 whose stated reason names cGMP. Source: openFDA, CC0 1.0. Firm names and addresses are left out.",
+  "dct:identifier": "lusmid-real-fda-cgmp-recalls",
+  "dcat:version": "0.1.0",
+  "dct:issued": {
+    "@value": "2026-12-17T08:00:00+00:00",
+    "@type": "xsd:dateTime"
+  },
+  "dct:conformsTo": [
+    {
+      "@id": "https://w3id.org/lusmid/spec/0.1",
+      "@type": "dct:Standard"
+    }
+  ],
+  "dct:accessRights": {
+    "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC",
+    "@type": "dct:RightsStatement"
+  },
+  "dcat:landingPage": {
+    "@id": "https://priyalifescience.com/lusmid",
+    "@type": "foaf:Document"
+  },
+  "dcat:keyword": [
+    "drug recalls",
+    "cGMP",
+    "FDA",
+    "open data"
+  ],
+  "dct:publisher": {
+    "@type": "foaf:Agent",
+    "foaf:name": "Priya Life Science",
+    "dct:type": {
+      "@id": "http://purl.org/adms/publishertype/PrivateIndividual(s)",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "Private individual(s)"
+    },
+    "dct:description": "Independent data and news website on the pharma and life-science industry in Ireland, run by its founder"
+  },
+  "dcat:contactPoint": {
+    "@type": "vcard:Kind",
+    "vcard:fn": "Priya Life Science",
+    "vcard:hasEmail": {
+      "@id": "mailto:info@priyalifescience.com"
+    },
+    "vcard:hasURL": {
+      "@id": "https://priyalifescience.com/lusmid"
+    }
+  },
+  "dcat:theme": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/HEAL",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "Health"
+    }
+  ],
+  "dct:temporal": {
+    "@type": "dct:PeriodOfTime",
+    "dcat:startDate": {
+      "@value": "2026-01-01",
+      "@type": "xsd:date"
+    },
+    "dcat:endDate": {
+      "@value": "2026-12-17",
+      "@type": "xsd:date"
+    }
+  },
+  "dcat:distribution": [
+    {
+      "@id": "https://priyalifescience.com/lusmid/#distribution-fda_cgmp_recalls",
+      "@type": "dcat:Distribution",
+      "dct:title": "fda_cgmp_recalls",
+      "dcat:accessURL": {
+        "@id": "https://priyalifescience.com/lusmid/"
+      },
+      "lusmid:path": "data/fda_cgmp_recalls.csv",
+      "dct:description": "One row per recalled product",
+      "dct:license": {
+        "@id": "http://publications.europa.eu/resource/authority/licence/CC0",
+        "@type": "dct:LicenseDocument",
+        "dct:identifier": "CC0-1.0",
+        "dct:type": {
+          "@id": "http://purl.org/adms/licencetype/PublicDomain",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "PublicDomain"
+        }
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://priyalifescience.com/lusmid/datapackage.json#/resources/0/schema",
+          "@type": "dct:Standard"
+        }
+      ],
+      "dcat:byteSize": {
+        "@value": "26325",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "c53602c167847a1e289350649727ae5f7df8d6d6f30d118d526c37a8c127d8e4",
+          "@type": "xsd:hexBinary"
+        }
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/csv",
+        "@type": "dct:MediaType"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV",
+        "@type": "dct:MediaTypeOrExtent"
+      },
+      "dcatap:availability": {
+        "@id": "http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL",
+        "@type": "skos:Concept",
+        "skos:prefLabel": "EXPERIMENTAL"
+      }
+    }
+  ],
+  "dqv:hasQualityMeasurement": [
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-recall_number",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-recall_number",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-fda_cgmp_recalls"
+      },
+      "lusmid:field": "recall_number",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-classification",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-classification",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-fda_cgmp_recalls"
+      },
+      "lusmid:field": "classification",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-report_date",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-report_date",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-fda_cgmp_recalls"
+      },
+      "lusmid:field": "report_date",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    },
+    {
+      "@id": "https://priyalifescience.com/lusmid/#quality-q-reason_for_recall",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/lusmid/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-reason_for_recall",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/lusmid/#distribution-fda_cgmp_recalls"
+      },
+      "lusmid:field": "reason_for_recall",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-17T08:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "script"
+    }
+  ],
+  "lusmid:packageHash": "cbd00b3a1e5aad20047482027d457e69e6bb4a1b2c8e3cf815d8ee9252a8ff36"
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/quality.schema.json",
+  "claims": [
+    {
+      "id": "q-feat-01",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "dissolution_model_features",
+        "field": "water_pct"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-08T16:00:00+00:00",
+      "checked_by_role": "data_engineer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    }
+  ],
+  "coverage": {
+    "by_split": {
+      "train": 36,
+      "tune": 8
+    },
+    "by_subgroup": [
+      {
+        "subgroup": "product",
+        "value": "PRD-A",
+        "split": "train",
+        "n": 24
+      },
+      {
+        "subgroup": "product",
+        "value": "PRD-A",
+        "split": "tune",
+        "n": 6
+      },
+      {
+        "subgroup": "product",
+        "value": "PRD-B",
+        "split": "train",
+        "n": 12
+      },
+      {
+        "subgroup": "product",
+        "value": "PRD-B",
+        "split": "tune",
+        "n": 2
+      },
+      {
+        "subgroup": "line",
+        "value": "LINE-1",
+        "split": "train",
+        "n": 18
+      },
+      {
+        "subgroup": "line",
+        "value": "LINE-1",
+        "split": "tune",
+        "n": 4
+      },
+      {
+        "subgroup": "line",
+        "value": "LINE-2",
+        "split": "train",
+        "n": 18
+      },
+      {
+        "subgroup": "line",
+        "value": "LINE-2",
+        "split": "tune",
+        "n": 4
+      }
+    ],
+    "rare_variations": [
+      {
+        "variation": "water content above 3.0 %",
+        "n_by_split": {
+          "train": 0,
+          "tune": 1
+        },
+        "note": "one batch (FX-B0042) in the whole set; too rare to train or test on"
+      }
+    ],
+    "class_balance": [
+      {
+        "field": "dissolution_model_features.diss_at_risk",
+        "split": "train",
+        "counts": {
+          "true": 10,
+          "false": 26
+        }
+      },
+      {
+        "field": "dissolution_model_features.diss_at_risk",
+        "split": "tune",
+        "counts": {
+          "true": 0,
+          "false": 8
+        }
+      }
+    ],
+    "sample_size_rationale": "Each product and each line has at least 6 test batches, the SME target in SME-MEMO-0004; the fictional set is small by design",
+    "rationale_ref": "ref-sme-memo-01"
+  }
+}

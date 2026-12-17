@@ -1,0 +1,26 @@
+{
+  "$comment": "LUSMID 0.1 wording lint (R15-11, check P1-LNT-01). Whole-word, Unicode case-folded matches. Scanned paths: card body after front matter, every field and resource description, badge text, crosswalk lusmid_artefacts and notes columns. Never the crosswalk expectation column or JSON keys. Non-English terms are a starter list awaiting native-speaker review. DRAFT.",
+  "version": "0.1.0-draft",
+  "terms": {
+    "en": ["compliant", "compliance with", "certified", "certification", "approved", "GMP-validated",
+           "validated with lusmid", "validated by lusmid"],
+    "de": ["konform", "zertifiziert", "GMP-validiert"],
+    "fr": ["conforme", "certifié", "validé GMP"],
+    "it": ["conforme", "certificato"],
+    "es": ["conforme", "certificado"],
+    "nl": ["conform", "gecertificeerd"]
+  },
+  "allow": {
+    "$comment": "R15-12: GMP process terms describing the site's own records. Every exemption used is listed in the report. German and French equivalents await native review. Phrases that contain no lint term are not listed (CC-16).",
+    "en": ["QP certification", "approved_at", "approved in the QMS", "QA-approved", "approved test plan",
+           "certified copy", "certified true copy", "approved medicine", "approved medicines",
+           "approved drug", "approved drugs", "approved product", "approved products", "medicines approved", "drugs approved",
+           "products approved"]
+  },
+  "negation": {
+    "$comment": "R15-12: a term that the text denies is not a claim. The negation must reach the term through the words of 'between' only, so 'not only certified' and 'not a draft, it is certified' are still hits. English only.",
+    "words": ["not", "never", "neither", "nor", "no", "without", "cannot", "isn't", "aren't", "wasn't"],
+    "between": ["a", "an", "any", "be", "been", "yet", "itself", "officially", "formally", "or", "nor", "claim", "mean",
+                "imply", "show", "prove", "certified", "approved", "compliant", "compliance with", "certification"]
+  }
+}

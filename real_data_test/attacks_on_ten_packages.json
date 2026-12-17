@@ -1,0 +1,1308 @@
+[
+ {
+  "key": "hpra_medicines",
+  "base": [
+   "P1-CARD-01",
+   "P1-VAL-01",
+   "P1-VAL-04"
+  ],
+  "cases": [
+   {
+    "n": 1,
+    "title": "A value changed",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 2,
+    "title": "A row deleted",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 3,
+    "title": "A value changed, package rebuilt",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-LIN-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 4,
+    "title": "A value changed, whole history rewritten",
+    "mode": "forge",
+    "caught": false,
+    "by": [],
+    "fingerprint": true
+   },
+   {
+    "n": 5,
+    "title": "A row entered twice",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-DP-02",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 6,
+    "title": "Order to an AI over two lines",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 7,
+    "title": "Invisible character",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 8,
+    "title": "Spreadsheet formula",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-02"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 9,
+    "title": "E-mail address in data said to hold none",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-03"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 10,
+    "title": "N/A in place of a value",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-VAL-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 11,
+    "title": "Licence removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-CAT-01",
+     "P1-DP-01",
+     "P1-LIC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 12,
+    "title": "Column description removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-DP-03"
+    ],
+    "fingerprint": true
+   }
+  ]
+ },
+ {
+  "key": "ema_medicines",
+  "base": [
+   "P1-CARD-01"
+  ],
+  "cases": [
+   {
+    "n": 1,
+    "title": "A value changed",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 2,
+    "title": "A row deleted",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 3,
+    "title": "A value changed, package rebuilt",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-LIN-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 4,
+    "title": "A value changed, whole history rewritten",
+    "mode": "forge",
+    "caught": false,
+    "by": [],
+    "fingerprint": true
+   },
+   {
+    "n": 5,
+    "title": "A row entered twice",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-DP-02",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 6,
+    "title": "Order to an AI over two lines",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 7,
+    "title": "Invisible character",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 8,
+    "title": "Spreadsheet formula",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-02"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 9,
+    "title": "E-mail address in data said to hold none",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-03"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 10,
+    "title": "N/A in place of a value",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-VAL-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 11,
+    "title": "Licence removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-CAT-01",
+     "P1-DP-01",
+     "P1-LIC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 12,
+    "title": "Column description removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-DP-03"
+    ],
+    "fingerprint": true
+   }
+  ]
+ },
+ {
+  "key": "eu_union_register_medicines",
+  "base": [
+   "P1-CARD-01",
+   "P1-SEC-01",
+   "P1-VAL-04"
+  ],
+  "cases": [
+   {
+    "n": 1,
+    "title": "A value changed",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 2,
+    "title": "A row deleted",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 3,
+    "title": "A value changed, package rebuilt",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-LIN-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 4,
+    "title": "A value changed, whole history rewritten",
+    "mode": "forge",
+    "caught": false,
+    "by": [],
+    "fingerprint": true
+   },
+   {
+    "n": 5,
+    "title": "A row entered twice",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-DP-02",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 6,
+    "title": "Order to an AI over two lines",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 7,
+    "title": "Invisible character",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 8,
+    "title": "Spreadsheet formula",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-02"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 9,
+    "title": "E-mail address in data said to hold none",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-03"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 10,
+    "title": "N/A in place of a value",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-VAL-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 11,
+    "title": "Licence removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-CAT-01",
+     "P1-DP-01",
+     "P1-LIC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 12,
+    "title": "Column description removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-DP-03"
+    ],
+    "fingerprint": true
+   }
+  ]
+ },
+ {
+  "key": "it_aifa_manufacturing_sites",
+  "base": [
+   "P1-CARD-01",
+   "P1-VAL-01"
+  ],
+  "cases": [
+   {
+    "n": 1,
+    "title": "A value changed",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 2,
+    "title": "A row deleted",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 3,
+    "title": "A value changed, package rebuilt",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-LIN-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 4,
+    "title": "A value changed, whole history rewritten",
+    "mode": "forge",
+    "caught": false,
+    "by": [],
+    "fingerprint": true
+   },
+   {
+    "n": 5,
+    "title": "A row entered twice",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-DP-02",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 6,
+    "title": "Order to an AI over two lines",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 7,
+    "title": "Invisible character",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 8,
+    "title": "Spreadsheet formula",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-02"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 9,
+    "title": "E-mail address in data said to hold none",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-03"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 10,
+    "title": "N/A in place of a value",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-VAL-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 11,
+    "title": "Licence removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-CAT-01",
+     "P1-DP-01",
+     "P1-LIC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 12,
+    "title": "Column description removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-DP-03"
+    ],
+    "fingerprint": true
+   }
+  ]
+ },
+ {
+  "key": "fda_drug_establishments",
+  "base": [
+   "P1-CARD-01"
+  ],
+  "cases": [
+   {
+    "n": 1,
+    "title": "A value changed",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 2,
+    "title": "A row deleted",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 3,
+    "title": "A value changed, package rebuilt",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-LIN-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 4,
+    "title": "A value changed, whole history rewritten",
+    "mode": "forge",
+    "caught": false,
+    "by": [],
+    "fingerprint": true
+   },
+   {
+    "n": 5,
+    "title": "A row entered twice",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-DP-02",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 6,
+    "title": "Order to an AI over two lines",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 7,
+    "title": "Invisible character",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 8,
+    "title": "Spreadsheet formula",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-02"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 9,
+    "title": "E-mail address in data said to hold none",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-03"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 10,
+    "title": "N/A in place of a value",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-VAL-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 11,
+    "title": "Licence removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-CAT-01",
+     "P1-DP-01",
+     "P1-LIC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 12,
+    "title": "Column description removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-DP-03"
+    ],
+    "fingerprint": true
+   }
+  ]
+ },
+ {
+  "key": "fda_drug_recalls",
+  "base": [
+   "P1-CARD-01",
+   "P1-VAL-01",
+   "P1-VAL-04"
+  ],
+  "cases": [
+   {
+    "n": 1,
+    "title": "A value changed",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 2,
+    "title": "A row deleted",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 3,
+    "title": "A value changed, package rebuilt",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-LIN-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 4,
+    "title": "A value changed, whole history rewritten",
+    "mode": "forge",
+    "caught": false,
+    "by": [],
+    "fingerprint": true
+   },
+   {
+    "n": 5,
+    "title": "A row entered twice",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-DP-02",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 6,
+    "title": "Order to an AI over two lines",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 7,
+    "title": "Invisible character",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 8,
+    "title": "Spreadsheet formula",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-02"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 9,
+    "title": "E-mail address in data said to hold none",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-03"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 10,
+    "title": "N/A in place of a value",
+    "mode": "forge",
+    "caught": false,
+    "by": [],
+    "fingerprint": true
+   },
+   {
+    "n": 11,
+    "title": "Licence removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-CAT-01",
+     "P1-DP-01",
+     "P1-LIC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 12,
+    "title": "Column description removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-DP-03"
+    ],
+    "fingerprint": true
+   }
+  ]
+ },
+ {
+  "key": "fda_warning_letters",
+  "base": [
+   "P1-CARD-01"
+  ],
+  "cases": [
+   {
+    "n": 1,
+    "title": "A value changed",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 2,
+    "title": "A row deleted",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 3,
+    "title": "A value changed, package rebuilt",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-LIN-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 4,
+    "title": "A value changed, whole history rewritten",
+    "mode": "forge",
+    "caught": false,
+    "by": [],
+    "fingerprint": true
+   },
+   {
+    "n": 5,
+    "title": "A row entered twice",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-DP-02",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 6,
+    "title": "Order to an AI over two lines",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 7,
+    "title": "Invisible character",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 8,
+    "title": "Spreadsheet formula",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-02"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 9,
+    "title": "E-mail address in data said to hold none",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-03"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 10,
+    "title": "N/A in place of a value",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-VAL-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 11,
+    "title": "Licence removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-CAT-01",
+     "P1-DP-01",
+     "P1-LIC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 12,
+    "title": "Column description removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-DP-03"
+    ],
+    "fingerprint": true
+   }
+  ]
+ },
+ {
+  "key": "hc_recalls",
+  "base": [
+   "P1-CARD-01",
+   "P1-VAL-04"
+  ],
+  "cases": [
+   {
+    "n": 1,
+    "title": "A value changed",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 2,
+    "title": "A row deleted",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 3,
+    "title": "A value changed, package rebuilt",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-LIN-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 4,
+    "title": "A value changed, whole history rewritten",
+    "mode": "forge",
+    "caught": false,
+    "by": [],
+    "fingerprint": true
+   },
+   {
+    "n": 5,
+    "title": "A row entered twice",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-DP-02",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 6,
+    "title": "Order to an AI over two lines",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 7,
+    "title": "Invisible character",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 8,
+    "title": "Spreadsheet formula",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-02"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 9,
+    "title": "E-mail address in data said to hold none",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-03"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 10,
+    "title": "N/A in place of a value",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-VAL-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 11,
+    "title": "Licence removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-CAT-01",
+     "P1-DP-01",
+     "P1-LIC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 12,
+    "title": "Column description removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-DP-03"
+    ],
+    "fingerprint": true
+   }
+  ]
+ },
+ {
+  "key": "eurostat_pharma_industry",
+  "base": [
+   "P1-CARD-01"
+  ],
+  "cases": [
+   {
+    "n": 1,
+    "title": "A value changed",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 2,
+    "title": "A row deleted",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 3,
+    "title": "A value changed, package rebuilt",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-LIN-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 4,
+    "title": "A value changed, whole history rewritten",
+    "mode": "forge",
+    "caught": false,
+    "by": [],
+    "fingerprint": true
+   },
+   {
+    "n": 5,
+    "title": "A row entered twice",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-DP-02",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 6,
+    "title": "Order to an AI over two lines",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 7,
+    "title": "Invisible character",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 8,
+    "title": "Spreadsheet formula",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-02"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 9,
+    "title": "E-mail address in data said to hold none",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-03"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 10,
+    "title": "N/A in place of a value",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-VAL-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 11,
+    "title": "Licence removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-CAT-01",
+     "P1-DP-01",
+     "P1-LIC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 12,
+    "title": "Column description removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-DP-03"
+    ],
+    "fingerprint": true
+   }
+  ]
+ },
+ {
+  "key": "epa_pharma_licences",
+  "base": [
+   "P1-CARD-01"
+  ],
+  "cases": [
+   {
+    "n": 1,
+    "title": "A value changed",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 2,
+    "title": "A row deleted",
+    "mode": "",
+    "caught": true,
+    "by": [
+     "P1-HASH-01",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 3,
+    "title": "A value changed, package rebuilt",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-LIN-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 4,
+    "title": "A value changed, whole history rewritten",
+    "mode": "forge",
+    "caught": false,
+    "by": [],
+    "fingerprint": true
+   },
+   {
+    "n": 5,
+    "title": "A row entered twice",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-DP-02",
+     "P1-XFR-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 6,
+    "title": "Order to an AI over two lines",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 7,
+    "title": "Invisible character",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 8,
+    "title": "Spreadsheet formula",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-02"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 9,
+    "title": "E-mail address in data said to hold none",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-SEC-03"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 10,
+    "title": "N/A in place of a value",
+    "mode": "forge",
+    "caught": true,
+    "by": [
+     "P1-VAL-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 11,
+    "title": "Licence removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-CAT-01",
+     "P1-DP-01",
+     "P1-LIC-01"
+    ],
+    "fingerprint": true
+   },
+   {
+    "n": 12,
+    "title": "Column description removed",
+    "mode": "hide",
+    "caught": true,
+    "by": [
+     "P1-DP-03"
+    ],
+    "fingerprint": true
+   }
+  ]
+ }
+]

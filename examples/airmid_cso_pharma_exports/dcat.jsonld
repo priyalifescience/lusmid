@@ -1,0 +1,398 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "dcatap": "http://data.europa.eu/r5r/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "adms": "http://www.w3.org/ns/adms#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/"
+  },
+  "@id": "https://priyalifescience.com/airmed/",
+  "@type": "dcat:Dataset",
+  "dct:title": "Irish exports of medicinal and pharmaceutical products by country (CSO TSM10, Airmid Éireann)",
+  "dct:description": "Monthly Irish exports of SITC 54 medicinal and pharmaceutical products by destination, euro thousand. Source: Central Statistics Office, Ireland (table TSM10), CC BY 4.0. Collected by Airmid Éireann.",
+  "dct:identifier": "lusmid-example-airmid-cso-pharma-exports",
+  "dcat:version": "0.2.0+data.2026-10-13",
+  "dct:issued": {
+    "@value": "2026-12-09T09:00:00+00:00",
+    "@type": "xsd:dateTime"
+  },
+  "dct:conformsTo": [
+    {
+      "@id": "https://w3id.org/lusmid/spec/0.1",
+      "@type": "dct:Standard"
+    }
+  ],
+  "dct:accessRights": {
+    "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC",
+    "@type": "dct:RightsStatement"
+  },
+  "dcat:landingPage": {
+    "@id": "https://priyalifescience.com/airmed",
+    "@type": "foaf:Document"
+  },
+  "dcat:keyword": [
+    "Ireland",
+    "pharmaceutical exports",
+    "SITC 54",
+    "CSO",
+    "Airmid Éireann",
+    "open data"
+  ],
+  "dct:publisher": {
+    "@type": "foaf:Agent",
+    "foaf:name": "Priya Life Science (Airmid Éireann); Sreepriya, Founder & Editor",
+    "dct:type": {
+      "@id": "http://purl.org/adms/publishertype/PrivateIndividual(s)",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "Private individual(s)"
+    },
+    "dct:description": "Independent data and news website on the pharma and life-science industry in Ireland, run by its founder"
+  },
+  "dcat:contactPoint": {
+    "@type": "vcard:Kind",
+    "vcard:fn": "Priya Life Science (Airmid Éireann)",
+    "vcard:hasEmail": {
+      "@id": "mailto:info@priyalifescience.com"
+    },
+    "vcard:hasURL": {
+      "@id": "https://priyalifescience.com/airmed"
+    }
+  },
+  "dcat:theme": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/ECON",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "Economy and finance"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/IRL",
+      "@type": "dct:Location",
+      "dcat:bbox": {
+        "@value": "POLYGON((-10.48 51.42, -5.99 51.42, -5.99 55.39, -10.48 55.39, -10.48 51.42))",
+        "@type": "http://www.opengis.net/ont/geosparql#wktLiteral"
+      },
+      "dcat:centroid": {
+        "@value": "POINT(-7.94 53.42)",
+        "@type": "http://www.opengis.net/ont/geosparql#wktLiteral"
+      }
+    }
+  ],
+  "dct:temporal": {
+    "@type": "dct:PeriodOfTime",
+    "dcat:startDate": {
+      "@value": "2015-01-01",
+      "@type": "xsd:date"
+    },
+    "dcat:endDate": {
+      "@value": "2026-07-31",
+      "@type": "xsd:date"
+    }
+  },
+  "dcat:distribution": [
+    {
+      "@id": "https://priyalifescience.com/airmed/#distribution-cso_pharma_exports",
+      "@type": "dcat:Distribution",
+      "dct:title": "cso_pharma_exports",
+      "dcat:accessURL": {
+        "@id": "https://priyalifescience.com/airmed/"
+      },
+      "lusmid:path": "data/cso_pharma_exports.csv",
+      "dct:description": "One row per month and destination",
+      "dct:license": {
+        "@id": "http://publications.europa.eu/resource/authority/licence/CC_BY_4_0",
+        "@type": "dct:LicenseDocument",
+        "dct:identifier": "CC-BY-4.0",
+        "dct:type": {
+          "@id": "http://purl.org/adms/licencetype/Attribution",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "Attribution"
+        }
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://priyalifescience.com/airmed/datapackage.json#/resources/0/schema",
+          "@type": "dct:Standard"
+        }
+      ],
+      "dcat:byteSize": {
+        "@value": "200593",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "2a0a0bf2126378fffabac149fe7b283e19f4a701ffa1166cb599bfa3b491f320",
+          "@type": "xsd:hexBinary"
+        }
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/csv",
+        "@type": "dct:MediaType"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV",
+        "@type": "dct:MediaTypeOrExtent"
+      },
+      "dcatap:availability": {
+        "@id": "http://publications.europa.eu/resource/authority/planned-availability/STABLE",
+        "@type": "skos:Concept",
+        "skos:prefLabel": "STABLE"
+      }
+    }
+  ],
+  "dqv:hasQualityMeasurement": [
+    {
+      "@id": "https://priyalifescience.com/airmed/#quality-q-air-01",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/airmed/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "0.9893",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-air-01",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "every value CSO published; the empty cells are months CSO did not publish for ZZEU99",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/airmed/#distribution-cso_pharma_exports"
+      },
+      "lusmid:field": "exports_eur_thousand",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-09T09:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "lusmid_example_maintainer"
+    },
+    {
+      "@id": "https://priyalifescience.com/airmed/#quality-q-air-02",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/airmed/#metric-type_conformance",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence/conformance",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "conformance",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "coherence"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-air-02",
+      "lusmid:dimension": "coherence",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:type_conformance",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/airmed/#distribution-cso_pharma_exports"
+      },
+      "lusmid:field": "exports_eur_thousand",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-09T09:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "lusmid_example_maintainer"
+    },
+    {
+      "@id": "https://priyalifescience.com/airmed/#quality-q-air-03",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/airmed/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-air-03",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/airmed/#distribution-cso_pharma_exports"
+      },
+      "lusmid:field": "month",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-09T09:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "lusmid_example_maintainer"
+    },
+    {
+      "@id": "https://priyalifescience.com/airmed/#quality-q-air-04",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/airmed/#metric-type_conformance",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence/conformance",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "conformance",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/coherence",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "coherence"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-air-04",
+      "lusmid:dimension": "coherence",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:type_conformance",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/airmed/#distribution-cso_pharma_exports"
+      },
+      "lusmid:field": "month",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-09T09:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "lusmid_example_maintainer"
+    },
+    {
+      "@id": "https://priyalifescience.com/airmed/#quality-q-air-05",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/airmed/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-air-05",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/airmed/#distribution-cso_pharma_exports"
+      },
+      "lusmid:field": "country_code",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-09T09:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "lusmid_example_maintainer"
+    },
+    {
+      "@id": "https://priyalifescience.com/airmed/#quality-q-air-06",
+      "@type": "dqv:QualityMeasurement",
+      "dqv:isMeasurementOf": {
+        "@id": "https://priyalifescience.com/airmed/#metric-completeness",
+        "@type": "dqv:Metric",
+        "dqv:inDimension": {
+          "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness/completeness",
+          "@type": "dqv:Dimension",
+          "skos:prefLabel": "completeness",
+          "dqv:inCategory": {
+            "@id": "https://w3id.org/lusmid/terms/0.1/ema-dqf/extensiveness",
+            "@type": "dqv:Category",
+            "skos:prefLabel": "extensiveness"
+          }
+        }
+      },
+      "dqv:value": {
+        "@value": "1.0",
+        "@type": "xsd:double"
+      },
+      "lusmid:claimId": "q-air-06",
+      "lusmid:dimension": "extensiveness",
+      "lusmid:target": "1.0",
+      "lusmid:methodRef": "lusmid-validate:completeness",
+      "dqv:computedOn": {
+        "@id": "https://priyalifescience.com/airmed/#distribution-cso_pharma_exports"
+      },
+      "lusmid:field": "country",
+      "prov:generatedAtTime": {
+        "@value": "2026-12-09T09:00:00+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "lusmid:tolerance": {
+        "@value": "0.0005",
+        "@type": "xsd:double"
+      },
+      "lusmid:evidence": "conformance_report.json#P1-QUA-02",
+      "lusmid:checkedByRole": "lusmid_example_maintainer"
+    }
+  ],
+  "lusmid:packageHash": "5cefeb2086ac908a7f47b85aae5cb2b8b7313fad1cb04df9116e405cbdd8dbd6"
+}

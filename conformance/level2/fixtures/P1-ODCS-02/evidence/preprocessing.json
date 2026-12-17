@@ -1,0 +1,38 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/preprocessing.schema.json",
+  "specified_at": "2026-12-01T10:00:00+00:00",
+  "rationale": "Actor IDs and names in free text are pseudonymised before packaging (R13-05, R13-06).",
+  "steps": [
+    {
+      "id": "step-pseudonymise-01",
+      "kind": "pseudonymisation",
+      "parameters": {
+        "identity_map_version": "12"
+      },
+      "code_hash": "9c41e7a2b5d8f0c3e6a9b2d5f8c1e4a7b0d3f6a9",
+      "activity": "act-pseudonymise-01",
+      "fields": [
+        "qc_results.analyst",
+        "qc_results.reviewed_by",
+        "batch_records.operator",
+        "batch_records.reviewed_by",
+        "batch_records.approved_by",
+        "deviations.raised_by",
+        "deviations.reviewed_by"
+      ]
+    },
+    {
+      "id": "step-redact-01",
+      "kind": "redaction",
+      "parameters": {
+        "pattern_set": "source-user-ids-v2",
+        "replacement": "[PSEUDONYM <id>]"
+      },
+      "code_hash": "9c41e7a2b5d8f0c3e6a9b2d5f8c1e4a7b0d3f6a9",
+      "activity": "act-pseudonymise-01",
+      "fields": [
+        "deviations.description"
+      ]
+    }
+  ]
+}

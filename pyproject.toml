@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lusmid"
+version = "0.1.0.dev0"
+description = "Reference self-check tool for LUSMID AI-ready data packages (public draft 0.1)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }  # owner decision 15 Dec 2026; the text of the standard is CC BY 4.0
+dependencies = [
+  "jsonschema>=4.21",
+  "pandas>=2.1",
+  "pyarrow>=14",
+  "pyshacl==0.40.2",  # P1-CAT-01 (R15-02 pins pySHACL 0.40.2; brings rdflib 7.6.0)
+  "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+crosscheck = ["mlcroissant==1.1.1"]  # P08/P13 cross-check only; not used by the validator
+# P13/P27 outside tools tests only. datacontract-cli is left out on purpose: 1.2.12 pins python-dateutil<3 via
+# botocore and would downgrade the venv; install it in a separate venv and set LUSMID_DATACONTRACT_VENV (P27).
+interop = ["mlcroissant==1.1.1", "pandas", "duckdb", "datasets", "frictionless", "prov==3.3.1"]
+test = ["pytest>=8"]
+
+[project.scripts]
+lusmid = "lusmid.cli:main"
+lusmid-validate = "lusmid.cli:validate_main"
+
+[tool.setuptools]
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+lusmid = ["data/*.json", "data/schemas/*.json", "data/schemas/vendor/*.json",
+          "data/schemas/vendor/dcat-ap-3.0.1/shacl/*", "data/schemas/vendor/dcat-ap-3.0.1/imports/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

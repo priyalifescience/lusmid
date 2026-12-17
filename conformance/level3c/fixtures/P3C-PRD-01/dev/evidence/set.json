@@ -1,0 +1,34 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/set.schema.json",
+  "development_package": {
+    "name": "lusmid-l3-test-fictional-dissolution-risk-development"
+  },
+  "sealed_test_package": {
+    "name": "lusmid-l3-test-fictional-dissolution-risk-sealed-test",
+    "canonical_hash": "acfe3168eafa833ec2cae54a7ecb43da29ee46ba4594a098682bb1f06d2eb828",
+    "test_records": 16,
+    "dataset_version": "1.0.0+data.2026-10-11"
+  },
+  "split_json_sha256": "214347b47430fa1c17cdaaa3896695ed3411a6bcde87b0f71be9125b159726c1",
+  "split_tables": {
+    "full": [
+      {
+        "path": "data/batch_features.csv",
+        "sha256": "e0fd47134705f6d27eaa26abb78877403bdae1a4e069ea2b9898d51be261190b"
+      }
+    ],
+    "development": [
+      {
+        "path": "data/batch_features.csv",
+        "sha256": "575e7fe00508aa83085d807765e9707dad1282b3fe411bcb0c9598eb458978b9"
+      }
+    ],
+    "sealed_test": [
+      {
+        "path": "data/batch_features.csv",
+        "sha256": "d44dbe19c3af2bd3b0435ed5748a34ab1152e70d31380fc9f638d5dcf6880084"
+      }
+    ]
+  },
+  "sealed_with": "lusmid seal 0.1.0.dev0"
+}

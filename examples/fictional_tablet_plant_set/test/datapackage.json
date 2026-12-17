@@ -1,0 +1,555 @@
+{
+  "$schema": "https://w3id.org/lusmid/profiles/0.1/datapackage.json",
+  "name": "lusmid-example-fictional-tablet-plant-critical-use-sealed-test",
+  "title": "Fictional tablet plant, fictional critical AI use: model features (LUSMID module C example) (sealed test package)",
+  "description": "FICTIONAL gmp_record example package for the LUSMID self-check tool: per-batch model features derived from the fictional tablet plant example, for a fictional critical AI use; the input of `lusmid seal` (module C). Every record is synthetic; it can never be GMP evidence.",
+  "homepage": "https://priyalifescience.com/lusmid/examples/fictional-tablet-plant-set",
+  "contributors": [
+    {
+      "title": "Priya Life Science (LUSMID maintainers)",
+      "roles": [
+        "creator"
+      ]
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "lusmid": {
+    "spec": "https://w3id.org/lusmid/spec/0.1",
+    "level_claimed": "3+C",
+    "profiles": [
+      "lusmid:gmp-record/0.1"
+    ],
+    "record_class": "gmp_record",
+    "access": "restricted",
+    "personal_data": "pseudonymised",
+    "licences": [
+      {
+        "name": "CC0-1.0"
+      }
+    ],
+    "dataset_version": "0.3.0+data.2026-12-08",
+    "frozen": true,
+    "regulatory_baseline": "xw-2026.12-a22draft2025-07",
+    "created_at": "2026-12-09T09:00:00+00:00",
+    "residency": [
+      "IE"
+    ],
+    "external_llm_allowed": false,
+    "actor_id_pattern": "^(U|S)-[A-Z0-9]{6}$",
+    "identity_map_ref": {
+      "ref_id": "ref-idmap-01"
+    },
+    "synthetic_example": true,
+    "governance": {
+      "gmp_scope_decision": {
+        "decision": "in_gmp",
+        "approval": {
+          "ref_id": "ref-scope-01",
+          "sha256": "be9145cc478dd6db8205b563e5aa502860e1b2df4458896e8ec1048da2736e88"
+        }
+      },
+      "data_criticality": {
+        "class": "high",
+        "rationale": "Release test results and batch records feed batch review (fictional)",
+        "pointer": {
+          "ref_id": "ref-crit-01",
+          "sha256": "9ed0b4af44895826e1733dcaa539326e1e8dbbc4bac177e9625f9fe9ccc61c95"
+        }
+      },
+      "data_risk": {
+        "class": "medium",
+        "rationale": "Validated interfaces and a second-person source verification (fictional)",
+        "pointer": {
+          "ref_id": "ref-risk-01",
+          "sha256": "c429e95025a16941f40609751e4cd502bd7174959985dedac0f579a9b57024db"
+        }
+      },
+      "data_owner": {
+        "role": "qc_data_owner",
+        "id": "U-6WB3NF"
+      },
+      "process_sme": {
+        "role": "process_sme",
+        "id": "U-0RT4HJ"
+      },
+      "qa_approver": {
+        "role": "qa_approver",
+        "id": "U-5KD20M"
+      },
+      "regulated_user": {
+        "name": "Fictional Tablet Company (example entity, not a real company)"
+      }
+    },
+    "dataset_role": "test",
+    "package_hash": "95edca9a65de70c834acfd7600e9307e3fba44e14276638251cf4ce4708a49a7"
+  },
+  "resources": [
+    {
+      "name": "dissolution_model_features",
+      "path": "data/dissolution_model_features.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "Fictional per-batch model features and label for the dissolution-risk use (Level 3)",
+      "schema": {
+        "fields": [
+          {
+            "name": "batch_id",
+            "type": "string",
+            "description": "Batch identifier (batch_records.batch_id)",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "product_code",
+            "type": "string",
+            "description": "Product code",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "codelists/products.csv",
+            "lusmid:subgroup": "product"
+          },
+          {
+            "name": "line_id",
+            "type": "string",
+            "description": "Line identifier",
+            "lusmid:origin": "raw",
+            "lusmid:subgroup": "line"
+          },
+          {
+            "name": "gran_temp_actual",
+            "type": "number",
+            "description": "Wet-mix temperature at the end of the phase",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-features-01",
+            "lusmid:unit": "Cel"
+          },
+          {
+            "name": "dry_temp_actual",
+            "type": "number",
+            "description": "Dryer inlet temperature at the end of the phase",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-features-01",
+            "lusmid:unit": "Cel"
+          },
+          {
+            "name": "water_pct",
+            "type": "number",
+            "description": "Water content release result",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-features-01",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "yield_pct",
+            "type": "number",
+            "description": "Batch yield",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-features-01",
+            "lusmid:unit": "%"
+          },
+          {
+            "name": "gran_temp_z",
+            "type": "number",
+            "description": "Wet-mix temperature, z-score fitted on train",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-normalise-01",
+            "lusmid:unit": "1"
+          },
+          {
+            "name": "diss_at_risk",
+            "type": "boolean",
+            "description": "Label: DISS30 result below 87.0 % (fictional SME choice)",
+            "lusmid:origin": "derived",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ],
+            "lusmid:derivedBy": "act-features-01"
+          },
+          {
+            "name": "label_batch_id",
+            "type": "string",
+            "description": "Label verification batch (evidence/labels.json)",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-features-01"
+          },
+          {
+            "name": "review_status",
+            "type": "string",
+            "description": "Review state of the source batch record",
+            "lusmid:origin": "derived",
+            "lusmid:vocabulary": "codelists/review_status.csv",
+            "lusmid:derivedBy": "act-features-01"
+          },
+          {
+            "name": "recorded_at",
+            "type": "datetime",
+            "description": "When the feature row was written",
+            "lusmid:origin": "derived",
+            "lusmid:derivedBy": "act-normalise-01"
+          },
+          {
+            "name": "is_synthetic",
+            "type": "boolean",
+            "description": "Always true: every record is fictional (R6-34)",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          }
+        ],
+        "primaryKey": [
+          "batch_id"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "lusmid:recordStatus": "derived_extract",
+        "lusmid:originalMedium": "electronic",
+        "lusmid:systemOfRecord": {
+          "ref_id": "ref-val-mes-01"
+        },
+        "lusmid:manualEntry": false,
+        "lusmid:reviewState": "all_final",
+        "lusmid:alcoaMap": {
+          "record_id": "batch_id",
+          "actor": {
+            "constant": "S-ETL001",
+            "actor_kind": "system",
+            "evidence": {
+              "ref_id": "ref-val-etl-01"
+            }
+          },
+          "actor_role": {
+            "constant": "feature_pipeline"
+          },
+          "recorded_at": "recorded_at",
+          "source_system_id": {
+            "constant": "mes:MES-01"
+          },
+          "batch_or_material_id": "batch_id",
+          "review_status": "review_status"
+        },
+        "foreignKeys": [
+          {
+            "fields": [
+              "product_code"
+            ],
+            "reference": {
+              "resource": "products",
+              "fields": [
+                "code"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "review_status"
+            ],
+            "reference": {
+              "resource": "review_status",
+              "fields": [
+                "code"
+              ]
+            }
+          }
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 1863,
+      "hash": "sha256:8243f89dce1def7fd9c0afff072af41d819b3e9c7e76ba176fe833d34424331d"
+    },
+    {
+      "name": "products",
+      "path": "codelists/products.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "codelist",
+      "description": "Code list of fictional products",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Label",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Code list version",
+            "lusmid:origin": "raw"
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 118,
+      "hash": "sha256:a8f525edb447b1f684a396a35898f59581a9f83d69429c98c50adb9f87ba1905"
+    },
+    {
+      "name": "review_status",
+      "path": "codelists/review_status.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "codelist",
+      "description": "Code list of review states (fictional site)",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Label",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "final",
+            "type": "boolean",
+            "description": "Final review status",
+            "lusmid:origin": "raw",
+            "trueValues": [
+              "true"
+            ],
+            "falseValues": [
+              "false"
+            ]
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Code list version",
+            "lusmid:origin": "raw"
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "lusmid:synthetic": true,
+      "bytes": 173,
+      "hash": "sha256:3feb89468345e81631b6a65f9c5e022f39b5adbe93f716521b384ab5c3396514"
+    },
+    {
+      "name": "refs",
+      "path": "evidence/refs.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "QMS pointers used in this package (fictional)",
+      "bytes": 18633,
+      "hash": "sha256:e1fa630d030fb083ed3310fd601aaea4477a7a3e572cf1effa386323bbaf00d1"
+    },
+    {
+      "name": "provenance",
+      "path": "provenance.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Provenance of every resource (clause 9)",
+      "bytes": 17498,
+      "hash": "sha256:c60513e83786b23112810bb9441bad330b7a59de69ddf8810b058e2e677f5e91"
+    },
+    {
+      "name": "quality",
+      "path": "quality.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Quality claims (clause 10)",
+      "bytes": 1859,
+      "hash": "sha256:a75f52cdb2262a49b2b03d8d18360b25267c8c72c5d190ba7b9a6a57795e6c8d"
+    },
+    {
+      "name": "audit_trail_refs",
+      "path": "evidence/audit_trail_refs.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Audit-trail linkage (R6-11)",
+      "bytes": 2887,
+      "hash": "sha256:7450ed6afcf2b5615ee5365e9dd4dcd649374ff0179374854b58482eb3a45aab"
+    },
+    {
+      "name": "retention",
+      "path": "evidence/retention.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Retention (R6-15)",
+      "bytes": 1517,
+      "hash": "sha256:3e4b7d5784cc049dd3990b9def1b4be5ec2237a12e15bbdd5f58e637801420de"
+    },
+    {
+      "name": "retention_inputs",
+      "path": "evidence/retention_inputs.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Per-batch retention inputs (R6-15)",
+      "bytes": 2649,
+      "hash": "sha256:74a985366bbe29a43817e1d29c3a4fffc565dee1a0a8dc2d681b364e08198632"
+    },
+    {
+      "name": "preprocessing",
+      "path": "evidence/preprocessing.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Pre-processing steps (R13-06)",
+      "bytes": 645,
+      "hash": "sha256:56c9a2f2e22fc72e3e53eaffc50ad56ad2d299f9e93a7c864ba6776d223380e4"
+    },
+    {
+      "name": "intended_use",
+      "path": "evidence/intended_use.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Intended use of the fictional model (R6-25)",
+      "bytes": 1989,
+      "hash": "sha256:b26a7835ea91917e202db1124ee1f0960c2cc06f097a52671d64d1b977d4a141"
+    },
+    {
+      "name": "use_gate",
+      "path": "evidence/use_gate.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Use gate: connections, data protection, EU and US GMP texts, EU AI Act (R6-52)",
+      "bytes": 11655,
+      "hash": "sha256:9cf99e99bfafe4113f1c9c96a7ab57688267cc3103769b244148ef72c5c643b8"
+    },
+    {
+      "name": "split",
+      "path": "evidence/split.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Split design (R6-28)",
+      "bytes": 519,
+      "hash": "sha256:b28dee80290a048b4f0e17c34dc24d127ddf64ac096cfc800ab65e9bdd5b1b60"
+    },
+    {
+      "name": "splits",
+      "path": "evidence/splits.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Split assignment per record (R6-27)",
+      "bytes": 1039,
+      "hash": "sha256:eff3bba39f9240e39baebfc33e23c5298398af02f7ca7caae389f2e3afb79ba0"
+    },
+    {
+      "name": "labels",
+      "path": "evidence/labels.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Label procedure and verification (R6-33)",
+      "bytes": 1146,
+      "hash": "sha256:d3285ea439739d0f6dde1ec298141c34d3a5115ce92552d10aa8be3df6c5c350"
+    },
+    {
+      "name": "monitoring_baseline",
+      "path": "evidence/monitoring_baseline.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Drift baseline (R6-36)",
+      "bytes": 2547,
+      "hash": "sha256:6673281dc12bdfa9c0a0f31d5f14edf81c81b6952cd6e0e65dbe27b1f535a66b"
+    },
+    {
+      "name": "model_bindings",
+      "path": "evidence/model_bindings.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Model bindings (R6-37)",
+      "bytes": 248,
+      "hash": "sha256:c064f396d8c1d1768b96f2174f1be975a2b240326414c6c0da8690498aebb260"
+    },
+    {
+      "name": "test_events",
+      "path": "evidence/test_events.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Uses of the test split (R6-45a)",
+      "bytes": 102,
+      "hash": "sha256:932394ee7c0d915d7f0a7fd0087fa71d1d7cc0c263ee02bf0b6ee74c4566ad5a"
+    },
+    {
+      "name": "test_usage_log",
+      "path": "evidence/test_usage_log.csv",
+      "lusmid:role": "evidence",
+      "mediatype": "text/csv",
+      "description": "Usage log of the test split, exported from the fictional custody repository (R6-45)",
+      "bytes": 170,
+      "hash": "sha256:41a9ea4f3ca0e03549072ac08df3062930b9a5c8df064ee332179188ac27a275"
+    },
+    {
+      "name": "predictions",
+      "path": "evidence/predictions.parquet",
+      "lusmid:role": "evidence",
+      "mediatype": "application/vnd.apache.parquet",
+      "description": "Predictions of the fictional acceptance-test run on every test batch (R6-47)",
+      "bytes": 2996,
+      "hash": "sha256:4be3a572bf79319dc8ecda5ee6464259d5c1a99f4d23f0bd0b36ef87ea0bbdc9"
+    },
+    {
+      "name": "odcs",
+      "path": "odcs.yaml",
+      "lusmid:role": "view",
+      "mediatype": "application/yaml",
+      "description": "ODCS v3.2.0 data contract generated by lusmid build (5.8.2)",
+      "bytes": 15951,
+      "hash": "sha256:7e1882ccef5e0c3046deabccce018bc2c4c379107085ace5d4ddb2e2a85bdff5"
+    },
+    {
+      "name": "readme",
+      "path": "README.md",
+      "lusmid:role": "card",
+      "mediatype": "text/markdown",
+      "bytes": 5817,
+      "hash": "sha256:71521e3845127d898db7af9e849266fc7c488d88583ba883f525c168a3171689"
+    },
+    {
+      "name": "dictionary",
+      "path": "dictionary.csv",
+      "lusmid:role": "view",
+      "mediatype": "text/csv",
+      "description": "Data dictionary generated from the Table Schemas (R5-31)",
+      "bytes": 2014,
+      "hash": "sha256:b2155b6ed861989198b9b06b4c47a778fb8a03addedc4084f33918219894bd92"
+    },
+    {
+      "name": "croissant-json",
+      "path": "croissant.json",
+      "lusmid:role": "view",
+      "mediatype": "application/json",
+      "bytes": 19455,
+      "hash": "sha256:efd8a879371300376ca0afbc5d46a69d42119684b7d2cd17505b7a2d61016445"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/refs.schema.json",
+  "refs": [
+    {
+      "ref_id": "ref-pub-log-01",
+      "kind": "audit_trail_export",
+      "system": "collector:LOG-01",
+      "document_id": "COLLECT-LOG-2026-12-08",
+      "version": "1",
+      "retrieved_at": "2026-12-09T08:00:00+00:00",
+      "attested_by": "U-3HX8TA"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/refs.schema.json",
+  "refs": [
+    {
+      "ref_id": "ref-source",
+      "kind": "run_record",
+      "system": "figshare:10.6084/m9.figshare.16676320.v1",
+      "document_id": "Process.zip",
+      "version": "v1",
+      "sha256": "8a401f1c7ac9880c763e3350f595c45c90487c0950db48caa9cda729582f5c25",
+      "retrieved_at": "2026-12-17T07:29:27+00:00",
+      "attested_by": "Download script of the LUSMID real-data test"
+    }
+  ]
+}

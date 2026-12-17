@@ -1,0 +1,2 @@
+record_id,exclusion_scope,reason_code,justification,decided_by,decided_at,retained_in,table
+EXP-0007,package,DUPLICATE_ROW,Exact duplicate of EXP-0006 in the retrieved file,U-3HX8TA,2026-12-08T11:00:00+00:00,sha256:efadc39799aac10ff47dfb3eaa9e5bc2cc4797aa0e202c6c7d50140782fdc7d9,exports

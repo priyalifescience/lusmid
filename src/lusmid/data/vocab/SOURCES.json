@@ -1,0 +1,54 @@
+{
+  "$comment": "CC-30 (spec 8.4, 8.7, R7-07, R15-03): vocabulary files pinned with their sha256. Fetched once from the publishers on 2026-12-11 and never fetched at check time. scripts/pin_vocabularies.py verifies the hashes. Licences: THIRD_PARTY_NOTICES.md.",
+  "retrieved": "2026-12-11",
+  "files": {
+    "ucum-essence.xml": {
+      "what": "UCUM essence file, version 2.2, revision-date 2024-06-17",
+      "publisher": "Regenstrief Institute, UCUM organisation (official repository ucum-org/ucum, release artifact commit ef214f6da4e060690f1dca21873d535c35cd9793)",
+      "url": "https://raw.githubusercontent.com/ucum-org/ucum/ef214f6da4e060690f1dca21873d535c35cd9793/ucum-essence.xml",
+      "note": "https://ucum.org/ucum-essence.xml redirected to an HTML page on 2026-12-11; the file at the repository's main branch had the same bytes. Stored and pinned only: P1-UNIT-01 checks UCUM syntax only in 0.1 (8.4).",
+      "sha256": "dfccea1b5dc284245ebae97edd1dc03c45864da4e87df55bc9851797b4fd0b61",
+      "used_by": "stored for unit validation (not used by a check in 0.1)",
+      "licence": "UCUM License 1.2, https://unitsofmeasure.org/license. Never edit this file (section 3)."
+    },
+    "eu_licence.rdf": {
+      "what": "EU Publications Office authority table 'licence' (SKOS, owl:versionInfo 20260617-0, 175 concepts)",
+      "publisher": "Publications Office of the European Union (EU Vocabularies)",
+      "url": "http://publications.europa.eu/resource/authority/licence",
+      "request": "HTTP GET with Accept: application/rdf+xml (two requests gave the same bytes)",
+      "sha256": "a2897e598d305e9270c5287f74bfb67393d4cd84502f8598f6e64863b2c8ab27",
+      "used_by": "tests: every EU licence IRI the dcat.jsonld generator writes (views_l2.EU_LICENCES) is a concept of this table",
+      "licence": "CC-BY-4.0 (Publications Office dataset page)"
+    }
+  },
+  "not_stored": {
+    "why": "SIX's website terms do not allow its content to be copied, so the two lists are named here by address and sha256 only. data/iso4217.json keeps the code values. To rebuild it, download the lists and run scripts/pin_vocabularies.py --lists DIR.",
+    "files": {
+      "iso4217_list_one.xml": {
+        "what": "ISO 4217 List One: current currency and funds code list (Pblshd 2026-09-17)",
+        "publisher": "SIX Group, ISO 4217 maintenance agency",
+        "url": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "sha256": "33139b438657d1cee116ba737807ea71d19d6de4b90f799a09c56f0cc6a1b0ff",
+        "used_by": "data/iso4217.json (active), P1-UNIT-01",
+        "published": "2026-09-17"
+      },
+      "iso4217_list_three.xml": {
+        "what": "ISO 4217 List Three: codes for historic denominations of currencies and funds (Pblshd 2026-01-01)",
+        "publisher": "SIX Group, ISO 4217 maintenance agency",
+        "url": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-three.xml",
+        "sha256": "98fde2423cdb916dd59dcf5fe96222edad8fa198d865c1c83dbc464b9cc52387",
+        "used_by": "data/iso4217.json (withdrawn), P1-UNIT-01",
+        "published": "2026-01-01"
+      }
+    }
+  },
+  "derived": {
+    "iso4217.json": {
+      "from": [
+        "iso4217_list_one.xml",
+        "iso4217_list_three.xml"
+      ],
+      "sha256": "976ff548a82a3be220e9ca3d0d106b6b2b0c65be6fb94d73c4168cde1a5d1fb7"
+    }
+  }
+}

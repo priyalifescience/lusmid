@@ -1,0 +1,8 @@
+{
+  "vector": "canonical_numbers_unicode",
+  "kind": "canonical_hash",
+  "note": "RFC 8785: member names sorted by UTF-16 code units, numbers in ECMAScript form, non-ASCII text as UTF-8",
+  "input": "canonical_numbers_unicode.input.json",
+  "canonical": "canonical_numbers_unicode.canonical.json",
+  "sha256": "2d2777a18d11b2c05fa5d592bc2fb59956e23c5152a3e683551305ef50577476"
+}

@@ -1,0 +1,179 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "lusmid": "https://w3id.org/lusmid/terms/0.1/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileProperty": "cr:fileProperty",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0",
+    "https://w3id.org/lusmid/spec/0.1"
+  ],
+  "name": "FDA inspection findings for drugs, fiscal year 2025",
+  "description": "How often FDA investigators cited each rule on Form 483 for drugs, in inspections that ended from 1 October 2024 to 30 September 2025. Source: US FDA, public domain.",
+  "url": "https://priyalifescience.com/lusmid",
+  "creator": {
+    "@type": "sc:Organization",
+    "name": "Priya Life Science"
+  },
+  "datePublished": "2026-12-17T08:00:00+00:00",
+  "version": "0.1.0",
+  "license": "https://www.fda.gov/about-fda/about-website/website-policies",
+  "isLiveDataset": false,
+  "citeAs": "FDA inspection findings for drugs, fiscal year 2025, version 0.1.0",
+  "lusmid:packageHash": "040be5ade82405b1670608b6308104fc49d30124bb1e48523cb2f272e859e849",
+  "rai:dataLimitations": "judging any company or medicine; saying that a rule is safe to ignore because it is cited rarely; counting all FDA observations",
+  "rai:dataBiases": "FDA says that the table is not complete, because some Forms 483 are written by hand outside this system. An observation is the opinion of an investigator, not a final decision. FDA does not inspect every site every year. Not for: judging any company or medicine saying that a rule is safe to ignore because it is cited rarely counting all FDA observations",
+  "rai:personalSensitiveInformation": "lusmid personal_data = none. It holds no company names and no personal data.",
+  "rai:dataUseCases": "Planning internal audits and training, teaching, and testing data tools.",
+  "rai:dataSocialImpact": "It shows which GMP rules FDA cites most often. It also tests LUSMID on real data.",
+  "rai:hasSyntheticData": false,
+  "prov:wasDerivedFrom": "Excel file downloaded from fda.gov on 17 December 2026. The sheet Drugs was used.",
+  "prov:wasGeneratedBy": "One column that has the same value in every row was left out, and repeated spaces were removed. No count was changed.",
+  "lusmid:syntheticDataStatus": "none",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-fda_483_drugs",
+      "name": "data/fda_483_drugs.csv",
+      "contentUrl": "data/fda_483_drugs.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "dbe7b513c6f62f1e83a462776f2744ea2b952379003c121b67883503d57ad5c7"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "fda_483_drugs",
+      "name": "fda_483_drugs",
+      "description": "One row per citation text",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "fda_483_drugs/cite_id",
+          "name": "cite_id",
+          "description": "FDA number of the citation text",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_483_drugs"
+            },
+            "extract": {
+              "column": "cite_id"
+            }
+          },
+          "lusmid:vocabulary": "FDA cite IDs"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_483_drugs/cfr_reference",
+          "name": "cfr_reference",
+          "description": "Rule in the US Code of Federal Regulations, as written by FDA",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_483_drugs"
+            },
+            "extract": {
+              "column": "cfr_reference"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_483_drugs/short_description",
+          "name": "short_description",
+          "description": "Short text of the citation",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_483_drugs"
+            },
+            "extract": {
+              "column": "short_description"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_483_drugs/long_description",
+          "name": "long_description",
+          "description": "Long text of the citation. Words in square brackets are options of the FDA form; *** marks the part that each investigator fills in",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_483_drugs"
+            },
+            "extract": {
+              "column": "long_description"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "fda_483_drugs/frequency",
+          "name": "frequency",
+          "description": "Number of times cited in the fiscal year",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file-fda_483_drugs"
+            },
+            "extract": {
+              "column": "frequency"
+            }
+          },
+          "lusmid:unit": "1"
+        }
+      ],
+      "key": {
+        "@id": "fda_483_drugs/cite_id"
+      }
+    }
+  ]
+}

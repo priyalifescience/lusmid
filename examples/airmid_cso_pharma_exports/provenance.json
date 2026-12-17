@@ -1,0 +1,100 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/provenance.schema.json",
+  "activities": [
+    {
+      "id": "act-retrieve-01",
+      "activity_type": "retrieval",
+      "run_id": "airmid-v1 catalogue release 2026-10-13T05:55:09+00:00 (run ID not recorded in the Airmid v1 release)",
+      "started_at": "2026-10-13T05:47:44+00:00",
+      "ended_at": "2026-10-13T05:47:44+00:00",
+      "code": {
+        "script_id": "airmed/collectors/cso_pharma_exports.py",
+        "script_version": "airmed 0.2.0"
+      },
+      "parameters": {
+        "endpoint": "https://ws.cso.ie/public/api.jsonrpc",
+        "method": "PxStat.Data.Cube_API.ReadDataset",
+        "matrix": "TSM10",
+        "STATISTIC": "TSM10C02",
+        "C02487V03011": "006004",
+        "format": "JSON-stat 2.0",
+        "language": "en",
+        "unit_checked": "Euro Thousand",
+        "times": "start and end not recorded in the Airmid v1 release; both are the recorded retrieval time",
+        "values_blanked_by_privacy_guard": 0,
+        "release_file": "https://priyalifescience.com/opendata/airmid/v1/cso_pharma_exports/cso_pharma_exports.csv"
+      },
+      "agents": [
+        {
+          "id": "airmid-collector",
+          "kind": "system",
+          "role": "collector (airmed 0.2.0)"
+        }
+      ],
+      "used": [
+        {
+          "entity": "cso-pxstat-TSM10",
+          "source_system_id": "cso-pxstat:TSM10",
+          "extraction_method": "report_export",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 6811
+        }
+      ],
+      "generated": [
+        {
+          "entity": "airmid-v1:cso_pharma_exports/cso_pharma_exports.csv",
+          "sha256": "2a0a0bf2126378fffabac149fe7b283e19f4a701ffa1166cb599bfa3b491f320",
+          "row_count": 6811
+        }
+      ]
+    },
+    {
+      "id": "act-copy-01",
+      "activity_type": "transfer",
+      "run_id": "lusmid-make-examples",
+      "started_at": "2026-12-09T09:00:00+00:00",
+      "ended_at": "2026-12-09T09:00:00+00:00",
+      "code": {
+        "script_id": "lusmid/scripts/make_examples.py",
+        "script_version": "0.1.0.dev0"
+      },
+      "parameters": {
+        "copy": "byte for byte",
+        "check": "sha256 equals the Airmid v1 catalogue value"
+      },
+      "agents": [
+        {
+          "id": "lusmid-make-examples",
+          "kind": "system",
+          "role": "packager"
+        }
+      ],
+      "used": [
+        {
+          "entity": "airmid-v1:cso_pharma_exports/cso_pharma_exports.csv",
+          "sha256": "2a0a0bf2126378fffabac149fe7b283e19f4a701ffa1166cb599bfa3b491f320"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "data/cso_pharma_exports.csv",
+          "sha256": "2a0a0bf2126378fffabac149fe7b283e19f4a701ffa1166cb599bfa3b491f320",
+          "row_count": 6811
+        }
+      ]
+    }
+  ],
+  "transfer": {
+    "method": "CSO PxStat API retrieval by the Airmid collector, then a byte-for-byte copy",
+    "source_count": 6811,
+    "package_count": 6811,
+    "excluded_count": 0,
+    "control_totals": {
+      "kind": "row_count",
+      "before": 6811,
+      "after": 6811
+    },
+    "audit_trail_ref": "ref-airmid-catalog-v1"
+  }
+}

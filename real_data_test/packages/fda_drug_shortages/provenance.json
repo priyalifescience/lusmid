@@ -1,0 +1,92 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/provenance.schema.json",
+  "activities": [
+    {
+      "id": "act-retrieve-01",
+      "activity_type": "retrieval",
+      "run_id": "download openfda_shortages.json",
+      "started_at": "2026-12-17T07:30:34+00:00",
+      "ended_at": "2026-12-17T07:30:34+00:00",
+      "code": {
+        "script_id": "lusmid_realdata/make_real.py",
+        "script_version": "2e662bef599c"
+      },
+      "parameters": {
+        "times": "one recorded time for start and end",
+        "source": "https://open.fda.gov/apis/drug/drugshortages/"
+      },
+      "agents": [
+        {
+          "id": "lusmid-realdata-script",
+          "kind": "system",
+          "role": "downloader"
+        }
+      ],
+      "used": [
+        {
+          "entity": "openfda:drug-shortages",
+          "source_system_id": "openfda:drug-shortages",
+          "extraction_method": "report_export",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 1605
+        }
+      ],
+      "generated": [
+        {
+          "entity": "src/openfda_shortages.json",
+          "sha256": "120945636f9ab9370da6210d3bc20b0413388c9a2e03441fef734e5d8e27b22c",
+          "row_count": 1605
+        }
+      ]
+    },
+    {
+      "id": "act-clean-01",
+      "activity_type": "curation",
+      "run_id": "make_real2.py fda_drug_shortages",
+      "started_at": "2026-12-17T08:00:00+00:00",
+      "ended_at": "2026-12-17T08:00:00+00:00",
+      "code": {
+        "script_id": "lusmid_realdata/make_real.py",
+        "script_version": "2e662bef599c"
+      },
+      "parameters": {
+        "columns": "company names, contact details and company comments left out",
+        "dates": "MM/DD/YYYY to YYYY-MM-DD",
+        "key": "record_no added after sorting by code, name, presentation and status"
+      },
+      "agents": [
+        {
+          "id": "lusmid-realdata-script",
+          "kind": "system",
+          "role": "packager"
+        }
+      ],
+      "used": [
+        {
+          "entity": "src/openfda_shortages.json",
+          "sha256": "120945636f9ab9370da6210d3bc20b0413388c9a2e03441fef734e5d8e27b22c"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "data/fda_drug_shortages.csv",
+          "sha256": "6df3f02e9c37bfec1fd97c907820ce5aee7afc6bb9c65706ff8227eb398c770f",
+          "row_count": 1605
+        }
+      ]
+    }
+  ],
+  "transfer": {
+    "method": "Download, then one script",
+    "source_count": 1605,
+    "package_count": 1605,
+    "excluded_count": 0,
+    "control_totals": {
+      "kind": "row_count",
+      "before": 1605,
+      "after": 1605
+    },
+    "audit_trail_ref": "ref-source"
+  }
+}

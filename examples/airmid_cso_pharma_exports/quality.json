@@ -1,0 +1,119 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/quality.schema.json",
+  "claims": [
+    {
+      "id": "q-air-01",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "cso_pharma_exports",
+        "field": "exports_eur_thousand"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 0.9893,
+      "target": "every value CSO published; the empty cells are months CSO did not publish for ZZEU99",
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-09T09:00:00+00:00",
+      "checked_by_role": "lusmid_example_maintainer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-air-02",
+      "dimension": "coherence",
+      "sub_dimension": "conformance",
+      "scope": {
+        "table": "cso_pharma_exports",
+        "field": "exports_eur_thousand"
+      },
+      "measure": "type_conformance",
+      "method_ref": "lusmid-validate:type_conformance",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-09T09:00:00+00:00",
+      "checked_by_role": "lusmid_example_maintainer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-air-03",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "cso_pharma_exports",
+        "field": "month"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-09T09:00:00+00:00",
+      "checked_by_role": "lusmid_example_maintainer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-air-04",
+      "dimension": "coherence",
+      "sub_dimension": "conformance",
+      "scope": {
+        "table": "cso_pharma_exports",
+        "field": "month"
+      },
+      "measure": "type_conformance",
+      "method_ref": "lusmid-validate:type_conformance",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-09T09:00:00+00:00",
+      "checked_by_role": "lusmid_example_maintainer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-air-05",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "cso_pharma_exports",
+        "field": "country_code"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-09T09:00:00+00:00",
+      "checked_by_role": "lusmid_example_maintainer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    },
+    {
+      "id": "q-air-06",
+      "dimension": "extensiveness",
+      "sub_dimension": "completeness",
+      "scope": {
+        "table": "cso_pharma_exports",
+        "field": "country"
+      },
+      "measure": "completeness",
+      "method_ref": "lusmid-validate:completeness",
+      "result": 1.0,
+      "target": 1.0,
+      "tolerance": 0.0005,
+      "evidence": "conformance_report.json#P1-QUA-02",
+      "checked_at": "2026-12-09T09:00:00+00:00",
+      "checked_by_role": "lusmid_example_maintainer",
+      "tool": "lusmid-validate",
+      "tool_version": "0.1.0.dev0"
+    }
+  ]
+}

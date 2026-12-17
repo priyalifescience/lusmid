@@ -1,0 +1,139 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/provenance.schema.json",
+  "activities": [
+    {
+      "id": "act-generate-01",
+      "activity_type": "other",
+      "run_id": "run-2026-10-06-01",
+      "started_at": "2026-10-06T09:00:00+00:00",
+      "ended_at": "2026-10-06T09:04:00+00:00",
+      "code": {
+        "repo_commit": "7c1e2d3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d"
+      },
+      "parameters": {
+        "batches": 48,
+        "products": 2,
+        "lines": 2
+      },
+      "agents": [
+        {
+          "id": "svc-sim-01",
+          "kind": "system",
+          "role": "generator"
+        }
+      ],
+      "used": [
+        {
+          "entity": "fx-simulator-config-v3",
+          "source_system_id": "sim:FX-SIM-03",
+          "extraction_method": "report_export",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 48
+        }
+      ],
+      "generated": [
+        {
+          "entity": "raw/batch_features_raw.csv",
+          "sha256": "922f660fc459257c26cd4be9a8cd7244bc32f8bd02b82ba5160cb476e39d4265",
+          "row_count": 48
+        },
+        {
+          "entity": "codelists/review_status.csv",
+          "sha256": "2979df262e91383a95b673c6293059381837580a1dd589b6c3b7e769f5b56b6f",
+          "row_count": 3
+        }
+      ],
+      "synthetic": {
+        "generator": "fictional deterministic batch simulator FX-SIM 3",
+        "justification_ref": "ref-syn-just-01",
+        "generative_ai": false,
+        "content": "records_and_labels"
+      }
+    },
+    {
+      "id": "act-split-01",
+      "activity_type": "other",
+      "run_id": "run-2026-10-10-01",
+      "started_at": "2026-10-10T09:00:00+00:00",
+      "ended_at": "2026-10-10T09:00:05+00:00",
+      "code": {
+        "repo_commit": "7c1e2d3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d"
+      },
+      "parameters": {
+        "seed": 20261010,
+        "unit": "batch"
+      },
+      "agents": [
+        {
+          "id": "svc-split-01",
+          "kind": "system",
+          "role": "splitter"
+        }
+      ],
+      "used": [
+        {
+          "entity": "raw/batch_features_raw.csv",
+          "sha256": "922f660fc459257c26cd4be9a8cd7244bc32f8bd02b82ba5160cb476e39d4265"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "evidence/splits.csv",
+          "sha256": "bc66dc3ea5735f83a685f766eb9581332d4853e99dd4dce9a3d877d64d646172",
+          "row_count": 48
+        }
+      ]
+    },
+    {
+      "id": "act-normalise-01",
+      "activity_type": "derivation",
+      "run_id": "run-2026-10-11-01",
+      "started_at": "2026-10-11T09:00:00+00:00",
+      "ended_at": "2026-10-11T09:00:02+00:00",
+      "code": {
+        "repo_commit": "7c1e2d3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d"
+      },
+      "parameters": {
+        "method": "z-score",
+        "fitted_on": "train"
+      },
+      "agents": [
+        {
+          "id": "svc-split-01",
+          "kind": "system",
+          "role": "splitter"
+        }
+      ],
+      "used": [
+        {
+          "entity": "raw/batch_features_raw.csv",
+          "sha256": "922f660fc459257c26cd4be9a8cd7244bc32f8bd02b82ba5160cb476e39d4265"
+        },
+        {
+          "entity": "evidence/splits.csv",
+          "sha256": "bc66dc3ea5735f83a685f766eb9581332d4853e99dd4dce9a3d877d64d646172"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "data/batch_features.csv",
+          "sha256": "e0fd47134705f6d27eaa26abb78877403bdae1a4e069ea2b9898d51be261190b",
+          "row_count": 48
+        }
+      ]
+    }
+  ],
+  "transfer": {
+    "method": "file_copy",
+    "source_count": 48,
+    "package_count": 48,
+    "excluded_count": 0,
+    "control_totals": {
+      "before": "922f660fc459257c26cd4be9a8cd7244bc32f8bd02b82ba5160cb476e39d4265",
+      "after": "bf90937e372bff2a1695930436db999d424dde3b9d0736797d989ac174fe19d4",
+      "kind": "sha256"
+    },
+    "audit_trail_ref": "ref-gen-log-01"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "vector-unicode",
+  "lusmid": {
+    "frozen": true
+  },
+  "z": [
+    1.0,
+    0.5,
+    1e+21,
+    1e-07,
+    -0.0,
+    100,
+    123456789012
+  ],
+  "été": "Grüße €",
+  "😀": "emoji key",
+  "a\u0000b": "nul in key",
+  "resources": []
+}

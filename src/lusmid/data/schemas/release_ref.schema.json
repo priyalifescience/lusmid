@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/lusmid/schemas/0.1/release_ref.schema.json",
+  "title": "LUSMID 0.1 release_ref.json (DRAFT, IRI proposed only)",
+  "description": "Spec text 0.9, clauses 6.8 (R6-14 b) and 5.12 (R5-38). Written once at release, never listed in the descriptor (R5-03). Carries the full package_release pointer, because refs.json is inside the canonical hash and cannot hold a pointer bound to that hash. report_content_sha256 is the canonical content hash of the pre-release conformance_report.json (its report_content_sha256: no run time, no validator build fields), which the QA release binds (owner decision 3, 9 Dec 2026, correction M3); report_sha256, if given, is the plain sha256 of that file (R15-08). Used by P2-REL-01, P2-ANC-01.",
+  "type": "object",
+  "required": ["$schema", "pointer", "report_content_sha256"],
+  "properties": {
+    "$schema": { "const": "https://w3id.org/lusmid/schemas/0.1/release_ref.schema.json" },
+    "pointer": {
+      "allOf": [
+        { "$ref": "https://w3id.org/lusmid/schemas/0.1/refs.schema.json#/$defs/pointer" },
+        { "properties": { "kind": { "const": "package_release" } }, "required": ["kind", "sha256", "bound_sha256", "approved_at"] }
+      ]
+    },
+    "report_content_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "report_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+  }
+}

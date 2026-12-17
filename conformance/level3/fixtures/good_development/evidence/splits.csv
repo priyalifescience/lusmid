@@ -1,0 +1,49 @@
+record_id,split,split_unit_id,physical_object_id,reason,table
+FX-B-0001,train,FX-B-0001,,,batch_features
+FX-B-0002,train,FX-B-0002,,,batch_features
+FX-B-0003,train,FX-B-0003,,,batch_features
+FX-B-0004,train,FX-B-0004,,,batch_features
+FX-B-0005,train,FX-B-0005,,,batch_features
+FX-B-0006,train,FX-B-0006,,,batch_features
+FX-B-0007,tune,FX-B-0007,,,batch_features
+FX-B-0008,tune,FX-B-0008,,,batch_features
+FX-B-0009,unused,FX-B-0009,,held in the sealed test package (R4-18),batch_features
+FX-B-0010,unused,FX-B-0010,,held in the sealed test package (R4-18),batch_features
+FX-B-0011,unused,FX-B-0011,,held in the sealed test package (R4-18),batch_features
+FX-B-0012,unused,FX-B-0012,,held in the sealed test package (R4-18),batch_features
+FX-B-0013,train,FX-B-0013,,,batch_features
+FX-B-0014,train,FX-B-0014,,,batch_features
+FX-B-0015,train,FX-B-0015,,,batch_features
+FX-B-0016,train,FX-B-0016,,,batch_features
+FX-B-0017,train,FX-B-0017,,,batch_features
+FX-B-0018,train,FX-B-0018,,,batch_features
+FX-B-0019,tune,FX-B-0019,,,batch_features
+FX-B-0020,tune,FX-B-0020,,,batch_features
+FX-B-0021,unused,FX-B-0021,,held in the sealed test package (R4-18),batch_features
+FX-B-0022,unused,FX-B-0022,,held in the sealed test package (R4-18),batch_features
+FX-B-0023,unused,FX-B-0023,,held in the sealed test package (R4-18),batch_features
+FX-B-0024,unused,FX-B-0024,,held in the sealed test package (R4-18),batch_features
+FX-B-0025,train,FX-B-0025,,,batch_features
+FX-B-0026,train,FX-B-0026,,,batch_features
+FX-B-0027,train,FX-B-0027,,,batch_features
+FX-B-0028,train,FX-B-0028,,,batch_features
+FX-B-0029,train,FX-B-0029,,,batch_features
+FX-B-0030,train,FX-B-0030,,,batch_features
+FX-B-0031,tune,FX-B-0031,,,batch_features
+FX-B-0032,tune,FX-B-0032,,,batch_features
+FX-B-0033,unused,FX-B-0033,,held in the sealed test package (R4-18),batch_features
+FX-B-0034,unused,FX-B-0034,,held in the sealed test package (R4-18),batch_features
+FX-B-0035,unused,FX-B-0035,,held in the sealed test package (R4-18),batch_features
+FX-B-0036,unused,FX-B-0036,,held in the sealed test package (R4-18),batch_features
+FX-B-0037,train,FX-B-0037,,,batch_features
+FX-B-0038,train,FX-B-0038,,,batch_features
+FX-B-0039,train,FX-B-0039,,,batch_features
+FX-B-0040,train,FX-B-0040,,,batch_features
+FX-B-0041,train,FX-B-0041,,,batch_features
+FX-B-0042,train,FX-B-0042,,,batch_features
+FX-B-0043,tune,FX-B-0043,,,batch_features
+FX-B-0044,tune,FX-B-0044,,,batch_features
+FX-B-0045,unused,FX-B-0045,,held in the sealed test package (R4-18),batch_features
+FX-B-0046,unused,FX-B-0046,,held in the sealed test package (R4-18),batch_features
+FX-B-0047,unused,FX-B-0047,,held in the sealed test package (R4-18),batch_features
+FX-B-0048,unused,FX-B-0048,,held in the sealed test package (R4-18),batch_features

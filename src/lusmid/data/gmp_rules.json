@@ -1,0 +1,155 @@
+{
+  "description": "LUSMID 0.1 use gate (6.17): the EU GMP texts a site answers for before an AI use of GMP data. Titles as listed on the EudraLex Volume 4 page for human medicines. Annexes 4, 5, 18 and 20 are not on that page. The list names the texts; LUSMID does not interpret them and cannot tell whether a site meets them. DRAFT.",
+  "source": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en",
+  "checked_on": "2026-12-15",
+  "frames": [
+    [
+      "part1-ch1",
+      "part1-ch2",
+      "part1-ch3",
+      "part1-ch4",
+      "part1-ch5",
+      "part1-ch6",
+      "part1-ch7",
+      "part1-ch8",
+      "part1-ch9"
+    ],
+    [
+      "part2"
+    ],
+    [
+      "part4"
+    ]
+  ],
+  "rules": [
+    {
+      "id": "part1-ch1",
+      "title": "Part I, Chapter 1: Pharmaceutical Quality System"
+    },
+    {
+      "id": "part1-ch2",
+      "title": "Part I, Chapter 2: Personnel"
+    },
+    {
+      "id": "part1-ch3",
+      "title": "Part I, Chapter 3: Premise and Equipment"
+    },
+    {
+      "id": "part1-ch4",
+      "title": "Part I, Chapter 4: Documentation",
+      "note": "January 2011 text; a July 2025 consultation draft revises it"
+    },
+    {
+      "id": "part1-ch5",
+      "title": "Part I, Chapter 5: Production"
+    },
+    {
+      "id": "part1-ch6",
+      "title": "Part I, Chapter 6: Quality Control"
+    },
+    {
+      "id": "part1-ch7",
+      "title": "Part I, Chapter 7: Outsourced activities"
+    },
+    {
+      "id": "part1-ch8",
+      "title": "Part I, Chapter 8: Complaints and Product Recall"
+    },
+    {
+      "id": "part1-ch9",
+      "title": "Part I, Chapter 9: Self Inspection"
+    },
+    {
+      "id": "part2",
+      "title": "Part II: Basic requirements for active substances used as starting materials",
+      "note": "August 2014"
+    },
+    {
+      "id": "part3",
+      "title": "Part III: GMP related documents (site master file, ICH Q9 and Q10, exposure limits, excipient risk assessment and others)",
+      "note": "answer for the documents that apply to the site"
+    },
+    {
+      "id": "part4",
+      "title": "Part IV: GMP specific to Advanced Therapy Medicinal Products"
+    },
+    {
+      "id": "annex1",
+      "title": "Annex 1: Manufacture of Sterile Medicinal Products",
+      "note": "fully applicable since 25 August 2024"
+    },
+    {
+      "id": "annex2",
+      "title": "Annex 2: Manufacture of Biological active substances and Medicinal Products for Human Use"
+    },
+    {
+      "id": "annex3",
+      "title": "Annex 3: Manufacture of Radiopharmaceuticals"
+    },
+    {
+      "id": "annex6",
+      "title": "Annex 6: Manufacture of Medicinal Gases"
+    },
+    {
+      "id": "annex7",
+      "title": "Annex 7: Manufacture of Herbal Medicinal Products"
+    },
+    {
+      "id": "annex8",
+      "title": "Annex 8: Sampling of Starting and Packaging Materials"
+    },
+    {
+      "id": "annex9",
+      "title": "Annex 9: Manufacture of Liquids, Creams and Ointments"
+    },
+    {
+      "id": "annex10",
+      "title": "Annex 10: Manufacture of Pressurised Metered Dose Aerosol Preparations for Inhalation"
+    },
+    {
+      "id": "annex11",
+      "title": "Annex 11: Computerised Systems",
+      "note": "January 2011 text; a July 2025 consultation draft revises it",
+      "always_applies": true
+    },
+    {
+      "id": "annex12",
+      "title": "Annex 12: Use of Ionising Radiation in the Manufacture of Medicinal Products"
+    },
+    {
+      "id": "annex13",
+      "title": "Annex 13: GMP for investigational medicinal products (Detailed Commission guideline of 8 December 2017)"
+    },
+    {
+      "id": "annex14",
+      "title": "Annex 14: Manufacture of Products derived from Human Blood or Human Plasma"
+    },
+    {
+      "id": "annex15",
+      "title": "Annex 15: Qualification and validation"
+    },
+    {
+      "id": "annex16",
+      "title": "Annex 16: Certification by a Qualified Person and Batch Release"
+    },
+    {
+      "id": "annex17",
+      "title": "Annex 17: Real Time Release Testing and Parametric release"
+    },
+    {
+      "id": "annex19",
+      "title": "Annex 19: Reference and Retention Samples",
+      "note": "the page lists a revised version, applicable as of 24 September 2026"
+    },
+    {
+      "id": "annex21",
+      "title": "Annex 21: Importation of medicinal products"
+    },
+    {
+      "id": "annex22-draft",
+      "title": "Annex 22: Artificial Intelligence",
+      "note": "consultation draft of July 2025, not in force; LUSMID asks for an answer because the model rules of 6.13.1 follow it",
+      "always_applies": true
+    }
+  ]
+}

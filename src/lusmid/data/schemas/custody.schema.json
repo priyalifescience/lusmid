@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/lusmid/schemas/0.1/custody.schema.json",
+  "title": "LUSMID 0.1 evidence/custody.json (DRAFT, IRI proposed only)",
+  "description": "Spec text 0.9, R6-44 (6.14.2), R6-13 (the custody attestation is a GMP-decision record), R6-15 (retain_until on the custody pointers); checks P3C-CUS-01, P3C-IND-01, P3C-RET-01. Lives in the development package of the set. Build decisions (build/spec_issues_P42.md): `repository_location_class` is the class of the controlled test repository; `acl`, `access_log` and `change_log` are the three custody pointers ({ref_id listed in evidence/refs.json, retain_until}); `no_copies_attestation` is {attested_by (pseudonymous individual ID), attested_at}. `test_access_ids` and `development_ids` are the two ID lists, each {ids, export_ref}: `export_ref` names a pointer of kind access_log whose sha256 is the sha256 of the list as exported, i.e. of the UTF-8 text of the IDs in the given order, each followed by a line feed (lusmid.level3c.id_list_sha256); a list without such a pointer, or whose hash differs, is hand-entered. `overlaps` holds, per ID found in both lists, the four-eyes pairing record and the QA-approved justification that independence was impossible (Annex 22 draft s.6.5). `master` cites the QMS master of the attestation (R6-13 b), as in intended_use.json.",
+  "type": "object",
+  "required": ["$schema", "repository_location_class", "acl", "access_log", "change_log", "no_copies_attestation",
+               "test_access_ids", "development_ids", "master"],
+  "properties": {
+    "$schema": { "const": "https://w3id.org/lusmid/schemas/0.1/custody.schema.json" },
+    "repository_location_class": { "type": "string", "minLength": 1 },
+    "acl": { "$ref": "#/$defs/custodyPointer" },
+    "access_log": { "$ref": "#/$defs/custodyPointer" },
+    "change_log": { "$ref": "#/$defs/custodyPointer" },
+    "no_copies_attestation": {
+      "type": "object",
+      "required": ["attested_by", "attested_at"],
+      "properties": {
+        "attested_by": { "type": "string", "minLength": 1 },
+        "attested_at": { "$ref": "#/$defs/dateTime" },
+        "statement": { "type": "string" }
+      }
+    },
+    "test_access_ids": { "$ref": "#/$defs/idList" },
+    "development_ids": { "$ref": "#/$defs/idList" },
+    "overlaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "pairing_ref", "justification_ref"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "pairing_ref": { "type": "string", "minLength": 1 },
+          "justification_ref": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "master": {
+      "type": "object",
+      "anyOf": [ { "required": ["ref_id"] }, { "required": ["uri", "document_id", "version", "sha256"] } ],
+      "properties": {
+        "ref_id": { "type": "string", "minLength": 1 },
+        "uri": { "type": "string", "minLength": 1 },
+        "doi": { "type": "string" },
+        "document_id": { "type": "string", "minLength": 1 },
+        "version": { "type": "string", "minLength": 1 },
+        "sha256": { "$ref": "#/$defs/sha256hex" }
+      }
+    }
+  },
+  "$defs": {
+    "custodyPointer": {
+      "type": "object",
+      "required": ["ref_id"],
+      "properties": {
+        "ref_id": { "type": "string", "minLength": 1 },
+        "retain_until": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+      }
+    },
+    "idList": {
+      "type": "object",
+      "required": ["ids", "export_ref"],
+      "properties": {
+        "ids": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "export_ref": { "type": "string", "minLength": 1 }
+      }
+    },
+    "dateTime": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$" },
+    "sha256hex": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+  }
+}

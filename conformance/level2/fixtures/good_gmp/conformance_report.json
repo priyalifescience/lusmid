@@ -1,0 +1,988 @@
+{
+  "report_type": "lusmid self-check report",
+  "specification": {
+    "name": "LUSMID",
+    "version": "0.1",
+    "text_version": "0.1-draft"
+  },
+  "validator": {
+    "name": "lusmid-validate",
+    "version": "0.1.0.dev0",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "dependencies": {
+      "jsonschema": "fixture",
+      "pandas": "fixture",
+      "pyarrow": "fixture",
+      "PyYAML": "fixture",
+      "pyshacl": "fixture",
+      "rdflib": "fixture"
+    },
+    "implementation_note": "Stage 4 draft build: the 28 Level 1 checks (25 reviewed, P14), the 34 Level 2 checks (reviewed, P28), the 23 Level 3 checks (21 reviewed, P40) and the 11 module C (3+C) checks (provisional, R4-17). Table values are read with this tool's own CSV/Parquet readers, not frictionless; mlcroissant is a test cross-check only. Dependency pins of R15-02 are not yet applied."
+  },
+  "package": {
+    "root_name": "good_gmp",
+    "name": "lusmid-l2-test-fictional-tablet-plant",
+    "dataset_version": "1.0.0+data.2026-12-08",
+    "record_class": "gmp_record",
+    "access": "restricted",
+    "profiles": [
+      "lusmid:gmp-record/0.1",
+      "lusmid:qc-results/0.1",
+      "lusmid:batch-process/0.1"
+    ],
+    "canonical_hash": "5a3c7be130b3736605a2171ac2c01bb1206468b38428a76745f04bd2599a9262"
+  },
+  "regulatory_baseline": "xw-2026.12-a22draft2025-07",
+  "options": {
+    "level_claimed": "2",
+    "level_source": "package",
+    "strict": false,
+    "sampling": null,
+    "allow_network": false,
+    "verify_release": false,
+    "previous": null,
+    "previous_found": {
+      "searched": "the folder that holds the package folder (R14-05)",
+      "used": null,
+      "skipped": []
+    }
+  },
+  "run_at_utc": "2026-12-09T09:45:00Z",
+  "level_claimed": "2",
+  "level_confirmed": 2,
+  "level_notes": [
+    "P1-VER-01: no previous frozen version was given (--previous) or found next to the package folder; nothing was compared (first version, R14-05)",
+    "P2-ANC-01: external anchor of the package hash: unanchored (no release_ref.json) (R5-38)",
+    "Pre-release run: the package is not released for GMP use. P2-REL-01 runs only with --verify-release after QA release (R6-14)."
+  ],
+  "level3": null,
+  "use_gate": {
+    "status": "no_ai_use_declared",
+    "text": "NOT CLEARED FOR AI: no AI use is declared. Do not connect an LLM or any other AI to this package until the use is declared and this gate finds no block.",
+    "reasons": [],
+    "warnings": []
+  },
+  "external_anchor": {
+    "status": "unanchored",
+    "detail": "no release_ref.json"
+  },
+  "summary": {
+    "pass": 59,
+    "warn": 0,
+    "advisory": 1,
+    "fail": 0,
+    "n/a-justified": 0,
+    "not-run": 36
+  },
+  "checks": [
+    {
+      "id": "P1-CARD-01",
+      "status": "pass",
+      "title": "README.md card: front matter, the seven sections, a 'Not for' list, author and reviewer roles",
+      "level": 1
+    },
+    {
+      "id": "P1-CAT-01",
+      "status": "not-run",
+      "title": "dcat.jsonld meets the DCAT-AP 3.0.1 SHACL shapes (mandatory and range fail, recommended warn); R5-26, R5-27",
+      "level": 2,
+      "reason": "not in scope: applies when access is public (spec 4.5)"
+    },
+    {
+      "id": "P1-CODE-01",
+      "status": "pass",
+      "title": "Every code-list table carries a version (R6-51)",
+      "level": 1
+    },
+    {
+      "id": "P1-CRS-01",
+      "status": "pass",
+      "title": "croissant.json has the Croissant 1.1 required properties and every RecordSet yields records",
+      "level": 1
+    },
+    {
+      "id": "P1-CRS-02",
+      "status": "pass",
+      "title": "conformsTo lists Croissant 1.1, RAI 1.0 and the LUSMID IRI; minimal RAI and provenance fields",
+      "level": 1
+    },
+    {
+      "id": "P1-CRS-03",
+      "status": "pass",
+      "title": "One Croissant file per licence, each listing only its resources (R5-18)",
+      "level": 1,
+      "reason": "nothing to check: the package has one licence"
+    },
+    {
+      "id": "P1-DIC-01",
+      "status": "pass",
+      "title": "dictionary.csv lists exactly the schema fields, in schema order (R5-31)",
+      "level": 2
+    },
+    {
+      "id": "P1-DP-01",
+      "status": "pass",
+      "title": "datapackage.json validates against the LUSMID 0.1 profile",
+      "level": 1
+    },
+    {
+      "id": "P1-DP-02",
+      "status": "pass",
+      "title": "Table values meet their Table Schema v2 rules (types, constraints, keys)",
+      "level": 1
+    },
+    {
+      "id": "P1-DP-03",
+      "status": "pass",
+      "title": "Fields have type and description; identifiers are strings (R7-09)",
+      "level": 1
+    },
+    {
+      "id": "P1-EXC-01",
+      "status": "pass",
+      "title": "Every exclusion row is complete; package-scope rows resolve in the retained raw set; split and analysis rows refer to records in the package (R9-05)",
+      "level": 2
+    },
+    {
+      "id": "P1-FMT-01",
+      "status": "pass",
+      "title": "Only allowed media types; no table present only as PDF or image",
+      "level": 1
+    },
+    {
+      "id": "P1-HASH-01",
+      "status": "pass",
+      "title": "Listed files exist and match their bytes and sha256; no unlisted files; canonical hash matches",
+      "level": 1
+    },
+    {
+      "id": "P1-LAY-01",
+      "status": "pass",
+      "title": "Package layout: required root files, exact names and locations",
+      "level": 1
+    },
+    {
+      "id": "P1-LIC-01",
+      "status": "pass",
+      "title": "Licences are SPDX or LicenseRef with terms; access, personal data and residency declared",
+      "level": 1
+    },
+    {
+      "id": "P1-LIN-01",
+      "status": "pass",
+      "title": "Every derived field is traced to an activity with code, parameters and run time; input and output hashes chain back to the descriptor (R9-02, R9-03)",
+      "level": 2
+    },
+    {
+      "id": "P1-LIN-02",
+      "status": "pass",
+      "title": "Each activity's code reference carries a change_control or validation_report pointer (R9-01)",
+      "level": 2
+    },
+    {
+      "id": "P1-LNT-01",
+      "status": "pass",
+      "title": "Wording lint: no compliance or certification claims (R15-11, R15-12)",
+      "level": 1
+    },
+    {
+      "id": "P1-ODCS-01",
+      "status": "pass",
+      "title": "odcs.yaml meets the ODCS v3.2.0 JSON Schema; LUSMID customProperties carry vendor lusmid; lusmid:packageHash matches (R5-21, R5-24)",
+      "level": 2
+    },
+    {
+      "id": "P1-ODCS-02",
+      "status": "pass",
+      "title": "odcs.yaml servers name the system of record and hold no credentials; the context block carries every 'Not for' item, residency and external_llm_allowed (R5-22, R5-23)",
+      "level": 2
+    },
+    {
+      "id": "P1-PRV-01",
+      "status": "pass",
+      "title": "provenance.json validates; every resource has a generating activity with times, agents and sources with system IDs (R9-01)",
+      "level": 2
+    },
+    {
+      "id": "P1-QUA-01",
+      "status": "pass",
+      "title": "Every quality claim validates and has a dimension, method, target, result, evidence, date and checker (R10-01)",
+      "level": 2
+    },
+    {
+      "id": "P1-QUA-02",
+      "status": "pass",
+      "title": "Recomputed completeness, uniqueness, type conformance and code validity match the declared claims within tolerance (R10-02)",
+      "level": 2
+    },
+    {
+      "id": "P1-REF-01",
+      "status": "pass",
+      "title": "Every pointer is listed in evidence/refs.json, well formed and reported as format-only, resolved, mismatch or attested; unresolved QMS evidence caps a gmp_record package at Level 1 (R15-10a)",
+      "level": 2
+    },
+    {
+      "id": "P1-REF-02",
+      "status": "pass",
+      "title": "The QMS index has a companion qms_index.meta.json: source system, exported_at, exported_by (individual ID) and an export_interface_ref pointer of kind validation_report (R13-10a)",
+      "level": 2
+    },
+    {
+      "id": "P1-REF-03",
+      "status": "pass",
+      "title": "Each activity started while every SOP it cites was effective, and no document it cites (SOP, change control, validation report ...) was superseded or obsolete at that time",
+      "level": 2
+    },
+    {
+      "id": "P1-ROLE-01",
+      "status": "pass",
+      "title": "Every resource carries a valid lusmid:role",
+      "level": 1
+    },
+    {
+      "id": "P1-RPT-01",
+      "status": "pass",
+      "title": "Report records spec, profiles, level, baseline, validator, dependencies, date, disclaimer",
+      "level": 1
+    },
+    {
+      "id": "P1-SEC-01",
+      "status": "pass",
+      "title": "No hidden characters and no known text that tries to steer an AI (R7-15)",
+      "level": 1
+    },
+    {
+      "id": "P1-SEC-02",
+      "status": "pass",
+      "title": "No spreadsheet formulas in tables and no passwords or keys anywhere (R7-16)",
+      "level": 1
+    },
+    {
+      "id": "P1-SEC-03",
+      "status": "pass",
+      "title": "A package that declares no personal data holds no e-mail address in its tables (R7-17)",
+      "level": 1,
+      "reason": "nothing to check: the package does not declare personal_data none"
+    },
+    {
+      "id": "P1-SNAP-01",
+      "status": "pass",
+      "title": "Lakehouse anchors resolve; any pushdown sampling is declared with method and fraction (R5-35, R5-36)",
+      "level": 2,
+      "reason": "nothing to check: no lusmid.lakehouse_anchors"
+    },
+    {
+      "id": "P1-TIME-01",
+      "status": "pass",
+      "title": "Dates are RFC 3339 full-date; date-times carry an offset (R7-04, R7-04a)",
+      "level": 1
+    },
+    {
+      "id": "P1-UNIT-01",
+      "status": "pass",
+      "title": "Every number and integer field declares a UCUM unit or an ISO 4217 currency",
+      "level": 1
+    },
+    {
+      "id": "P1-VAL-01",
+      "status": "pass",
+      "title": "No cell holds a placeholder that means missing (R7-01, R7-02)",
+      "level": 1
+    },
+    {
+      "id": "P1-VAL-02",
+      "status": "pass",
+      "title": "Partial dates (YYYY, YYYY-MM) in string fields have a <field>_precision column (R7-03)",
+      "level": 1
+    },
+    {
+      "id": "P1-VAL-03",
+      "status": "pass",
+      "title": "CSV list fields declare a delimiter that no item contains (R7-10)",
+      "level": 1,
+      "reason": "nothing to check: no CSV field of type list"
+    },
+    {
+      "id": "P1-VAL-04",
+      "status": "pass",
+      "title": "Text values are Unicode NFC with no control characters other than line feed (R7-11)",
+      "level": 1
+    },
+    {
+      "id": "P1-VER-01",
+      "status": "pass",
+      "title": "Schema diff against the previous frozen version: breaking changes need a MAJOR increase (R14-05)",
+      "level": 2
+    },
+    {
+      "id": "P1-VIEW-01",
+      "status": "pass",
+      "title": "Generated views carry the canonical hash or regenerate byte-identical (R5-14)",
+      "level": 1
+    },
+    {
+      "id": "P1-XFR-01",
+      "status": "pass",
+      "title": "Transfer reconciles: source count = package count + package-scope exclusions; control totals match (R9-04)",
+      "level": 2
+    },
+    {
+      "id": "P2-ALC-01",
+      "status": "pass",
+      "title": "gmp_record: every mandatory ALCOA+ role maps to a column or constant; actor, timestamp and source roles have no nulls unless the record is excluded (R6-06)",
+      "level": 2
+    },
+    {
+      "id": "P2-ALC-02",
+      "status": "pass",
+      "title": "gmp_record: actor values match actor_id_pattern and identify an individual; actor_role is separate (R6-07, R13-05)",
+      "level": 2
+    },
+    {
+      "id": "P2-ALC-03",
+      "status": "pass",
+      "title": "gmp_record: timestamps carry an offset or follow R7-04a; no recorded_at after the package creation time; declared sequence fields are monotonic (R6-09)",
+      "level": 2
+    },
+    {
+      "id": "P2-ALC-04",
+      "status": "pass",
+      "title": "gmp_record: review roles are mapped where the source has a review workflow; tables with non-final records declare lusmid:reviewState = includes_not_final (R6-06a)",
+      "level": 2
+    },
+    {
+      "id": "P2-ALC-05",
+      "status": "pass",
+      "title": "gmp_record: actor_kind = system only with a validation_report or sop pointer and in a table with no manual-entry indicator (R6-08)",
+      "level": 2
+    },
+    {
+      "id": "P2-ANC-01",
+      "status": "advisory",
+      "title": "Reports the external anchor of the package hash: anchored (resolved), anchored (format-only) or unanchored (R5-38)",
+      "level": 2,
+      "findings": [
+        {
+          "severity": "A",
+          "message": "unanchored: no release_ref.json; pre-release run, the release record is expected after QA release (R5-38, R6-14)",
+          "where": "release_ref.json"
+        }
+      ]
+    },
+    {
+      "id": "P2-AUD-01",
+      "status": "pass",
+      "title": "gmp_record: audit_trail_refs.json gives items a) to d) of R6-11 for each source system (presence, form and pointer binding only: the audit trail itself is not checked, R6-12)",
+      "level": 2
+    },
+    {
+      "id": "P2-GOV-01",
+      "status": "pass",
+      "title": "gmp_record: the governance block is complete; each class has a rationale and a pointer; the scope-decision and criticality pointers carry sha256 and resolve (R6-10, R6-13)",
+      "level": 2
+    },
+    {
+      "id": "P2-GOV-02",
+      "status": "pass",
+      "title": "gmp_record used outside_gmp: scope_rationale present and the card's Not for list names the GMP decisions the data must not support (6.1)",
+      "level": 2,
+      "reason": "nothing to check: governance.gmp_scope_decision is in_gmp, not outside_gmp"
+    },
+    {
+      "id": "P2-HYB-01",
+      "status": "pass",
+      "title": "gmp_record paper or hybrid tables: derived_extract; capture-procedure and verification-record pointers; true-copy procedure for scanned true copies (R6-05b)",
+      "level": 2,
+      "reason": "nothing to check: no table declares lusmid:originalMedium paper or hybrid, and provenance records no paper or hybrid original feeding a table"
+    },
+    {
+      "id": "P2-MAN-01",
+      "status": "pass",
+      "title": "gmp_record: manual transcription feeding a critical field has a second-person verification pointer",
+      "level": 2,
+      "reason": "nothing to check: no table is fed by a source with extraction_method manual_transcription (provenance.json)"
+    },
+    {
+      "id": "P2-PII-01",
+      "status": "pass",
+      "title": "gmp_record: actor values match actor_id_pattern; e-mail addresses and names are flagged",
+      "level": 1
+    },
+    {
+      "id": "P2-PII-02",
+      "status": "pass",
+      "title": "gmp_record: pseudonymised or redacted tables are derived extracts (R6-05a)",
+      "level": 1
+    },
+    {
+      "id": "P2-REC-01",
+      "status": "pass",
+      "title": "gmp_record: record status, original medium and system of record per table; scope decision approval resolves in the QMS index",
+      "level": 1
+    },
+    {
+      "id": "P2-REL-01",
+      "status": "not-run",
+      "title": "gmp_record in_gmp: release_ref.json holds a resolving package_release pointer bound to the package hash and citing the pre-release report (release-verification run, R6-14)",
+      "level": 2,
+      "reason": "pre-release: P2-REL-01 runs only in a release-verification run (--verify-release); the package is not released for GMP use (R6-14)"
+    },
+    {
+      "id": "P2-RET-01",
+      "status": "pass",
+      "title": "gmp_record: retention class valid for product_type; retain_until is the maximum over retention_inputs.csv and not before the class minimum; read_only; restore-test date (R6-15)",
+      "level": 2
+    },
+    {
+      "id": "P2-SDV-01",
+      "status": "pass",
+      "title": "gmp_record: provenance.json holds a source_verification record by a verifier independent of the extraction (R9-04a)",
+      "level": 2
+    },
+    {
+      "id": "P2-TXT-01",
+      "status": "pass",
+      "title": "gmp_record: every free-text field has a per-record redaction_status column, and redaction is a step in evidence/preprocessing.json (R13-06)",
+      "level": 2
+    },
+    {
+      "id": "P3-BND-01",
+      "status": "not-run",
+      "title": "Every model_bindings row references an existing dataset version and hash or anchor (R6-37)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-COV-01",
+      "status": "not-run",
+      "title": "quality.json has a coverage section for every split and subgroup, train and tune included, with counts that match the data (R6-30, R6-40)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-DEC-01",
+      "status": "not-run",
+      "title": "Every GMP-decision file is bound in both directions: the file cites its master and the master cites the file's sha256 (R6-13, R4-16, R9-05a)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-HIT-01",
+      "status": "not-run",
+      "title": "When human in the loop is declared, every hitl_log row has an AI output, a human decision, a reviewer and a time (R6-38)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-INT-01",
+      "status": "not-run",
+      "title": "intended_use.json validates, criticality takes an allowed value, and the approval has an individual sme_approver, a timestamp and a master (R6-25, R4-16)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-INT-02",
+      "status": "not-run",
+      "title": "The intended use was approved before the first acceptance-test use and before the test-plan approval (R6-25, R6-45a)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-INT-03",
+      "status": "not-run",
+      "title": "Fail-safe model rule for critical uses: every decision component is static_deterministic, and a dynamic, probabilistic or generative assist component has human in the loop declared (R6-25a, R6-25b)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-INT-04",
+      "status": "not-run",
+      "title": "Human in the loop: a probabilistic or generative component, or a dynamic assist component in a critical use, has human in the loop declared with a description and a listed operator-monitoring pointer (R6-25c; W for a dynamic component in a non-critical use)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-INT-05",
+      "status": "not-run",
+      "title": "Model components agree with Table 6.13.1-A: each has a family of the table, a class in that family's allowed set and a role decision or assist; no top-level model_class or model_family; a model_family in model_bindings.csv is a component's family (R6-25d, R6-37a)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-LAB-01",
+      "status": "not-run",
+      "title": "Every test label has a verification method, a label batch with at least one verifier who is not a labeller, and an agreement statistic where several experts labelled (R6-33; W when non_critical, R4-16)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-LEAK-01",
+      "status": "not-run",
+      "title": "Leakage heuristics: near-duplicate rows across train/tune and test by normalised feature hash; perceptual-hash duplicate images (R6-32, warnings)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-MON-01",
+      "status": "not-run",
+      "title": "A monitoring baseline exists for every model input feature listed in the intended use (R6-36)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-PRE-01",
+      "status": "not-run",
+      "title": "preprocessing.json exists, each step's code hash matches its lineage activity, and specified_at precedes the first test use (R6-35)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-SPL-01",
+      "status": "not-run",
+      "title": "splits.csv lists only records present in the package and assigns each record of the split tables exactly once, or lists it as unused or excluded with a reason (R6-27)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-SPL-02",
+      "status": "not-run",
+      "title": "No record_id, split_unit_id or physical_object_id is in more than one of train, tune and test unless split.json declares a justified overlap (R6-28)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-SPL-03",
+      "status": "not-run",
+      "title": "split_before_training: the split precedes training and every aggregate normalisation; captured_after_training: every test record was created after the bound model's training ended (R6-28, R6-29)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-SPL-04",
+      "status": "not-run",
+      "title": "Every declared subgroup value has at least min_test_n test records unless an SME justification is recorded (R6-31; W when non_critical, R4-16)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-SPL-05",
+      "status": "not-run",
+      "title": "Test records have a final review status, or a recorded SME justification covers them (R6-06a; W when non_critical, R4-16)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-SUB-01",
+      "status": "not-run",
+      "title": "Each subgroup in intended_use.json has a per-record column marked lusmid:subgroup with its ID (R6-26)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-SYN-01",
+      "status": "not-run",
+      "title": "A synthetic record or label in the test split needs a justification pointer; synthetic records in train and tune are reported (R6-34)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-SYN-02",
+      "status": "not-run",
+      "title": "No gmp_record data table outside a _synthetic resource has a row with is_synthetic = true (R6-34a)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-SYN-03",
+      "status": "not-run",
+      "title": "is_synthetic (boolean) is present in every data table and set on every record (R6-34)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3-USE-01",
+      "status": "not-run",
+      "title": "Warns when the test split was used more than once for acceptance tests of versions of the same model_id (R6-45a)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3C-CHG-01",
+      "status": "not-run",
+      "title": "change_triggers is non-empty; every trigger maps to a QMS procedure pointer; the recorded configuration hashes match the current artefacts (R6-49, R6-19)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3C-CUS-01",
+      "status": "not-run",
+      "title": "custody.json is present and valid; the ACL, access-log, change-log and master pointers are listed and resolved (format-only or attested without a QMS index); the no-copies attestation has an individual attester and a date-time (R6-44, R6-13)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3C-DEV-01",
+      "status": "not-run",
+      "title": "Every failed test run has a resolved deviation pointer and every test record left unused a resolved justification (R6-48)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3C-IND-01",
+      "status": "not-run",
+      "title": "The test-access and training/tuning ID lists are access-log exports bound by access_log pointers with sha256 (hand-entered lists fail); the lists do not intersect, or every shared ID has a four-eyes pairing record and a QA-approved justification (R6-44, Annex 22 draft s.6.5)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3C-LOG-01",
+      "status": "not-run",
+      "title": "The usage log is chronological with consistent counts; every model version in predictions and bindings appears in it; loader events reconcile with it (R6-45)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3C-PRD-01",
+      "status": "not-run",
+      "title": "Every test record has a prediction row or a justified \"unused\" entry; confidence, threshold and decision are present; attribution_ref is present and listed (R6-47)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3C-RET-01",
+      "status": "not-run",
+      "title": "The retention record for test evidence validates, read_only is true, and the restore-test date is within the interval the site declares; physical test-object sets and the custody ACL, access-log and change-log pointers carry a retain_until (R6-15)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3C-SEP-01",
+      "status": "not-run",
+      "title": "The development package contains no rows and no IDs from the sealed test package: record IDs, feature hashes recomputed against the sealed test rows, evidence files, FileSet indexes; no test manifest; both members bound to the same split.json (R6-43, R4-19; custody run)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3C-SUP-01",
+      "status": "not-run",
+      "title": "supplier_evidence.json is present and complete whenever the model supplier is not the regulated user (R6-50)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3C-TPL-01",
+      "status": "not-run",
+      "title": "The test plan's bound hash equals the sealed test package hash; on a mismatch the check fails with \"dataset changed since approval: change-control reference required\" (R6-46, R6-18)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P3C-TPL-02",
+      "status": "not-run",
+      "title": "Every subgroup has an acceptance-criterion pointer; a baseline (or a justified n/a) is present; the test-plan approval precedes the first usage entry (R6-46)",
+      "level": 3,
+      "reason": "outside claimed level 2"
+    },
+    {
+      "id": "P4-BAT-01",
+      "status": "pass",
+      "title": "batch-process: required batch fields present; time series declare sampling, compression or deadband, time zone and lusmid:retrievalMode; only recorded values are raw; mixed modes have value_kind (R6-23, R6-24)",
+      "level": 2
+    },
+    {
+      "id": "P4-QC-01",
+      "status": "pass",
+      "title": "qc-results: invalidated results are present (not deleted) and carry an investigation pointer (R6-21)",
+      "level": 2
+    },
+    {
+      "id": "P4-QC-02",
+      "status": "pass",
+      "title": "qc-results: the R6-20 fields are present or mapped, including OOS and OOT flags and processing_method_version",
+      "level": 2
+    }
+  ],
+  "pointers": [
+    {
+      "ref_id": "ref-at-copy-hist",
+      "kind": "audit_trail_export",
+      "cited_at": [
+        "evidence/refs.json",
+        "evidence/audit_trail_refs.json#systems[3].electronic_copy.ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-at-copy-lims",
+      "kind": "audit_trail_export",
+      "cited_at": [
+        "evidence/refs.json",
+        "evidence/audit_trail_refs.json#systems[0].electronic_copy.ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-at-copy-mes",
+      "kind": "audit_trail_export",
+      "cited_at": [
+        "evidence/refs.json",
+        "evidence/audit_trail_refs.json#systems[1].electronic_copy.ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-at-copy-qms",
+      "kind": "audit_trail_export",
+      "cited_at": [
+        "evidence/refs.json",
+        "evidence/audit_trail_refs.json#systems[2].electronic_copy.ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-atr-routine-hist",
+      "kind": "verification_record",
+      "cited_at": [
+        "evidence/refs.json",
+        "evidence/audit_trail_refs.json#systems[3].routine_review.refs[0]"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-atr-routine-lims",
+      "kind": "verification_record",
+      "cited_at": [
+        "evidence/refs.json",
+        "evidence/audit_trail_refs.json#systems[0].routine_review.refs[0]"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-atr-routine-mes",
+      "kind": "verification_record",
+      "cited_at": [
+        "evidence/refs.json",
+        "evidence/audit_trail_refs.json#systems[1].routine_review.refs[0]"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-atr-routine-qms",
+      "kind": "verification_record",
+      "cited_at": [
+        "evidence/refs.json",
+        "evidence/audit_trail_refs.json#systems[2].routine_review.refs[0]"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-atr-xfer-01",
+      "kind": "verification_record",
+      "cited_at": [
+        "evidence/refs.json",
+        "evidence/audit_trail_refs.json#systems[0].extraction_review.ref",
+        "evidence/audit_trail_refs.json#systems[1].extraction_review.ref",
+        "evidence/audit_trail_refs.json#systems[2].extraction_review.ref",
+        "evidence/audit_trail_refs.json#systems[3].extraction_review.ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-cc-etl-01",
+      "kind": "change_control",
+      "cited_at": [
+        "evidence/refs.json",
+        "provenance.json#activities[0].code.change_control_ref",
+        "provenance.json#activities[1].code.change_control_ref",
+        "provenance.json#activities[2].code.change_control_ref",
+        "provenance.json#activities[3].code.change_control_ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-crit-01",
+      "kind": "approval",
+      "cited_at": [
+        "evidence/refs.json",
+        "datapackage.json lusmid.governance.data_criticality.pointer"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-idmap-01",
+      "kind": "verification_record",
+      "cited_at": [
+        "evidence/refs.json",
+        "datapackage.json lusmid.identity_map_ref",
+        "provenance.json#activities[3].used[3].identity_map_ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-inv-01",
+      "kind": "deviation",
+      "cited_at": [
+        "evidence/refs.json"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-risk-01",
+      "kind": "approval",
+      "cited_at": [
+        "evidence/refs.json",
+        "datapackage.json lusmid.governance.data_risk.pointer"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-scope-01",
+      "kind": "approval",
+      "cited_at": [
+        "evidence/refs.json",
+        "datapackage.json lusmid.governance.gmp_scope_decision.approval"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-sdv-01",
+      "kind": "verification_record",
+      "cited_at": [
+        "evidence/refs.json",
+        "provenance.json#source_verification.record_ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-sop-atr-hist",
+      "kind": "sop",
+      "cited_at": [
+        "evidence/refs.json",
+        "evidence/audit_trail_refs.json#systems[3].review_procedure_ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-sop-atr-lims",
+      "kind": "sop",
+      "cited_at": [
+        "evidence/refs.json",
+        "evidence/audit_trail_refs.json#systems[0].review_procedure_ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-sop-atr-mes",
+      "kind": "sop",
+      "cited_at": [
+        "evidence/refs.json",
+        "evidence/audit_trail_refs.json#systems[1].review_procedure_ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-sop-atr-qms",
+      "kind": "sop",
+      "cited_at": [
+        "evidence/refs.json",
+        "evidence/audit_trail_refs.json#systems[2].review_procedure_ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-sop-extract-01",
+      "kind": "sop",
+      "cited_at": [
+        "evidence/refs.json",
+        "provenance.json#activities[0].sop_refs[0]",
+        "provenance.json#activities[1].sop_refs[0]",
+        "provenance.json#activities[2].sop_refs[0]",
+        "provenance.json#activities[3].sop_refs[0]"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-val-hist-01",
+      "kind": "validation_report",
+      "cited_at": [
+        "evidence/refs.json",
+        "datapackage.json process_timeseries.schema.lusmid:systemOfRecord",
+        "provenance.json#activities[0].used[2].validated_state_ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-val-hist-auto-01",
+      "kind": "validation_report",
+      "cited_at": [
+        "evidence/refs.json",
+        "datapackage.json process_timeseries.schema.lusmid:alcoaMap.actor.evidence"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-val-lims-01",
+      "kind": "validation_report",
+      "cited_at": [
+        "evidence/refs.json",
+        "datapackage.json qc_results.schema.lusmid:systemOfRecord",
+        "provenance.json#activities[0].used[0].validated_state_ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-val-mes-01",
+      "kind": "validation_report",
+      "cited_at": [
+        "evidence/refs.json",
+        "datapackage.json batch_records.schema.lusmid:systemOfRecord",
+        "provenance.json#activities[0].used[1].validated_state_ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-val-qms-01",
+      "kind": "validation_report",
+      "cited_at": [
+        "evidence/refs.json",
+        "datapackage.json deviations.schema.lusmid:systemOfRecord",
+        "provenance.json#activities[0].used[3].validated_state_ref",
+        "provenance.json#activities[0].used[4].validated_state_ref"
+      ],
+      "status": "resolved"
+    },
+    {
+      "ref_id": "ref-xfer-at-01",
+      "kind": "audit_trail_export",
+      "cited_at": [
+        "evidence/refs.json",
+        "provenance.json#transfer.audit_trail_ref"
+      ],
+      "status": "resolved"
+    }
+  ],
+  "attested_inspector_questions": [],
+  "qms_index": {
+    "file": "qms_index.csv",
+    "sha256": "1be7d2b4b71a17c68bebc087adc2b5488bddb63d89d17a6c7ab0a8afb801e564",
+    "meta": {
+      "source_system": "eqms:QMS-01",
+      "exported_at": "2026-12-09T08:30:00+00:00",
+      "exported_by": "U-5KD20M",
+      "export_interface_ref": {
+        "ref_id": "ref-qms-export-if-01",
+        "kind": "validation_report",
+        "system": "eqms:QMS-01",
+        "document_id": "VAL-QMS-EXPORT-0002",
+        "version": "1",
+        "retrieved_at": "2026-12-09T08:00:00+00:00",
+        "attested_by": "U-5KD20M"
+      }
+    },
+    "meta_file": "qms_index.meta.json"
+  },
+  "statements": [],
+  "disclaimer": "This report is a self-check produced by software. It is not a certification, an audit, a validation or a regulatory assessment. It confirms only the items marked 'pass', by the methods stated. Items marked 'format-only' or 'attested' were not verified against their source. The regulated user remains fully responsible for the data and for every decision based on them.",
+  "report_content_sha256": "3ed0b4ce39135f819c316883ceafdf851fe85f0db454e0e60b268239c9639597",
+  "report_sha256": "56b4905f029a72bd116cff47ba845e7d0053600f246d054874bf3045e9095448"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/refs.schema.json",
+  "refs": [
+    {
+      "ref_id": "ref-source",
+      "kind": "run_record",
+      "system": "openfda:drug-shortages",
+      "document_id": "openfda_shortages.json",
+      "version": "2026-12-16",
+      "sha256": "120945636f9ab9370da6210d3bc20b0413388c9a2e03441fef734e5d8e27b22c",
+      "retrieved_at": "2026-12-17T07:30:34+00:00",
+      "attested_by": "Download script of the LUSMID real-data test"
+    }
+  ]
+}

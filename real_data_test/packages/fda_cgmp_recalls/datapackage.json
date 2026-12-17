@@ -1,0 +1,237 @@
+{
+  "$schema": "https://w3id.org/lusmid/profiles/0.1/datapackage.json",
+  "name": "lusmid-real-fda-cgmp-recalls",
+  "title": "US drug recalls reported in 2026 whose reason names cGMP",
+  "description": "Drug recalls in FDA enforcement reports from 1 January to 17 December 2026 whose stated reason names cGMP. Source: openFDA, CC0 1.0. Firm names and addresses are left out.",
+  "homepage": "https://priyalifescience.com/lusmid",
+  "keywords": [
+    "drug recalls",
+    "cGMP",
+    "FDA",
+    "open data"
+  ],
+  "contributors": [
+    {
+      "title": "US Food and Drug Administration",
+      "roles": [
+        "source"
+      ]
+    },
+    {
+      "title": "Priya Life Science",
+      "roles": [
+        "publisher"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "openFDA drug enforcement reports",
+      "path": "https://open.fda.gov/apis/drug/enforcement/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "lusmid:dcat": {
+    "theme": [
+      {
+        "code": "HEAL",
+        "label": "Health"
+      }
+    ],
+    "contact_point": {
+      "name": "Priya Life Science",
+      "email": "info@priyalifescience.com",
+      "url": "https://priyalifescience.com/lusmid"
+    },
+    "licence_types": {
+      "CC0-1.0": "PublicDomain"
+    },
+    "publisher_type": {
+      "code": "PrivateIndividual(s)",
+      "label": "Private individual(s)"
+    },
+    "publisher_description": "Independent data and news website on the pharma and life-science industry in Ireland, run by its founder",
+    "temporal": {
+      "start": "2026-01-01",
+      "end": "2026-12-17"
+    },
+    "availability": "EXPERIMENTAL"
+  },
+  "lusmid": {
+    "spec": "https://w3id.org/lusmid/spec/0.1",
+    "level_claimed": "2",
+    "profiles": [
+      "lusmid:public-reference/0.1"
+    ],
+    "record_class": "public_reference",
+    "access": "public",
+    "personal_data": "none",
+    "licences": [
+      {
+        "name": "CC0-1.0"
+      }
+    ],
+    "dataset_version": "0.1.0",
+    "frozen": true,
+    "regulatory_baseline": "xw-2026.12-a22draft2025-07",
+    "created_at": "2026-12-17T08:00:00+00:00",
+    "package_hash": "cbd00b3a1e5aad20047482027d457e69e6bb4a1b2c8e3cf815d8ee9252a8ff36"
+  },
+  "resources": [
+    {
+      "name": "fda_cgmp_recalls",
+      "path": "data/fda_cgmp_recalls.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "lusmid:role": "data",
+      "description": "One row per recalled product",
+      "schema": {
+        "fields": [
+          {
+            "name": "recall_number",
+            "type": "string",
+            "description": "FDA recall number, one per recalled product",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "FDA recall numbers"
+          },
+          {
+            "name": "event_id",
+            "type": "string",
+            "description": "FDA recall event. One event can cover several products",
+            "lusmid:origin": "raw",
+            "lusmid:vocabulary": "FDA recall event numbers"
+          },
+          {
+            "name": "classification",
+            "type": "string",
+            "description": "FDA hazard class: Class I is the most serious, Class III the least",
+            "lusmid:origin": "raw",
+            "constraints": {
+              "enum": [
+                "Class I",
+                "Class II"
+              ]
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Status of the recall on the day of retrieval",
+            "lusmid:origin": "raw",
+            "constraints": {
+              "enum": [
+                "Ongoing"
+              ]
+            }
+          },
+          {
+            "name": "recall_initiation_date",
+            "type": "date",
+            "description": "Date the firm began the recall",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "center_classification_date",
+            "type": "date",
+            "description": "Date FDA classified the recall",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "report_date",
+            "type": "date",
+            "description": "Date of the FDA enforcement report",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "firm_country",
+            "type": "string",
+            "description": "Country of the recalling firm, as written by FDA",
+            "lusmid:origin": "raw"
+          },
+          {
+            "name": "reason_for_recall",
+            "type": "string",
+            "description": "Reason for the recall, in the words of FDA. Repeated spaces removed",
+            "lusmid:origin": "raw"
+          }
+        ],
+        "primaryKey": [
+          "recall_number"
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "bytes": 26325,
+      "hash": "sha256:c53602c167847a1e289350649727ae5f7df8d6d6f30d118d526c37a8c127d8e4"
+    },
+    {
+      "name": "refs",
+      "path": "evidence/refs.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Pointer to the download record",
+      "bytes": 485,
+      "hash": "sha256:5f1785b3f93834f0bb16576d69db82bbbc4a74e98faa304a3c9b20572a0e96df"
+    },
+    {
+      "name": "provenance",
+      "path": "provenance.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Where the data came from and what was changed",
+      "bytes": 2707,
+      "hash": "sha256:00ba6209fe4923eb015fcc76082e51ae616cba9ccad56fe82717be14448f03a2"
+    },
+    {
+      "name": "quality",
+      "path": "quality.json",
+      "lusmid:role": "evidence",
+      "mediatype": "application/json",
+      "description": "Quality claims, recomputed by the self-check",
+      "bytes": 2403,
+      "hash": "sha256:579b9e96210be60a3e770d1b775a13e9759e5d637f17c40b7ffe2c7f5bb32d63"
+    },
+    {
+      "name": "dcat",
+      "path": "dcat.jsonld",
+      "lusmid:role": "view",
+      "mediatype": "application/ld+json",
+      "description": "DCAT-AP 3.0.1 view generated by lusmid build",
+      "bytes": 10290,
+      "hash": "sha256:1b2b47e9d52c006aa8488e1325ea57dcd73a27d5a79500a9e89b25b0c500e73f"
+    },
+    {
+      "name": "readme",
+      "path": "README.md",
+      "lusmid:role": "card",
+      "mediatype": "text/markdown",
+      "bytes": 2256,
+      "hash": "sha256:bcad6fb60596d21fea9d630822fe802f444c46f1570f800a51a12aba4da6b4e9"
+    },
+    {
+      "name": "dictionary",
+      "path": "dictionary.csv",
+      "lusmid:role": "view",
+      "mediatype": "text/csv",
+      "description": "Data dictionary generated from the Table Schemas (R5-31)",
+      "bytes": 1202,
+      "hash": "sha256:cc06b1a273d53eb2013a0bdc26278df71198e48e957cb1c79f0414a6d4b48134"
+    },
+    {
+      "name": "croissant-json",
+      "path": "croissant.json",
+      "lusmid:role": "view",
+      "mediatype": "application/json",
+      "bytes": 8385,
+      "hash": "sha256:ea89fe1cfcddc5e174854c5ce7d6c9be7965982c2787e2e9c856a2b595427d9a"
+    }
+  ]
+}

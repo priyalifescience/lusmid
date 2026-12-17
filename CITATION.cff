@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use LUSMID, please cite it as below."
+type: software
+title: "LUSMID: open standard and self-check tool for AI-ready GMP data"
+abstract: >-
+  LUSMID is a free, open draft standard and an offline self-check tool for GMP and other life-science data that is used with AI. It describes how to package data with its meaning, units, origin, quality claims and evidence, checks the package at four levels, and has a fail-safe gate that stays closed until the AI use is declared and answered for. Public draft 0.1, aligned to the July 2025 consultation draft of EU GMP Annex 22. It is a self-check, not a certification, and no authority has endorsed it.
+authors:
+  - name: "Priya Life Science"
+    website: "https://priyalifescience.com"
+    email: "info@priyalifescience.com"
+version: "0.1.0-draft"
+doi: "10.5281/zenodo.25329179"
+date-released: "2026-12-17"
+url: "https://priyalifescience.com/lusmid"
+repository-code: "https://github.com/priyalifescience/lusmid"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - "GMP"
+  - "Annex 22"
+  - "artificial intelligence"
+  - "AI-ready data"
+  - "data integrity"
+  - "pharmaceutical manufacturing"
+  - "data standard"
+  - "ALCOA"

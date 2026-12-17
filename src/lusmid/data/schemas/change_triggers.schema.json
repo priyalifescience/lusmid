@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/lusmid/schemas/0.1/change_triggers.schema.json",
+  "title": "LUSMID 0.1 evidence/change_triggers.json (DRAFT, IRI proposed only)",
+  "description": "Spec text 0.9, R6-49 and R6-19 (6.14.7, 6.10); check P3C-CHG-01. Lives in the development package of the set. Build decisions (build/spec_issues_P42.md): `triggers` lists one entry per thing whose change calls for a retest assessment: `category` is one of the R6-49 kinds, `subject` names it, `procedure_ref` is the pointer to the site's retest-assessment procedure (listed in evidence/refs.json). `configuration_hashes` is the hash set used to detect unauthorised change: `model` {model_id, model_version, sha256 of the model artefact, which is outside the package}; `preprocessing` and `dataset` {path of a package file, sha256 of its bytes} (in the build: evidence/preprocessing.json and evidence/split.json, the file both set members share).",
+  "type": "object",
+  "required": ["$schema", "triggers", "configuration_hashes"],
+  "properties": {
+    "$schema": { "const": "https://w3id.org/lusmid/schemas/0.1/change_triggers.schema.json" },
+    "triggers": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "category", "subject", "procedure_ref"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "category": { "enum": ["source_system", "input_source", "equipment", "physical_input", "preprocessing_code",
+                                 "labelling_procedure", "dataset_version"] },
+          "subject": { "type": "string", "minLength": 1 },
+          "procedure_ref": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "configuration_hashes": {
+      "type": "object",
+      "required": ["model", "preprocessing", "dataset"],
+      "properties": {
+        "model": {
+          "type": "object",
+          "required": ["model_id", "model_version", "sha256"],
+          "properties": {
+            "model_id": { "type": "string", "minLength": 1 },
+            "model_version": { "type": "string", "minLength": 1 },
+            "sha256": { "$ref": "#/$defs/sha256hex" }
+          }
+        },
+        "preprocessing": { "$ref": "#/$defs/fileHash" },
+        "dataset": { "$ref": "#/$defs/fileHash" }
+      }
+    }
+  },
+  "$defs": {
+    "fileHash": {
+      "type": "object",
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": { "type": "string", "minLength": 1 },
+        "sha256": { "$ref": "#/$defs/sha256hex" }
+      }
+    },
+    "sha256hex": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "description": "LUSMID 0.1 model rules per regulatory baseline (spec 6.13.1: R6-25a to R6-25e, Table 6.13.1-A; Annex G). For each baseline: the model families of Table 6.13.1-A with their allowed model classes, the classes a `decision` component of a critical use may have, the classes of an `assist` component that need human in the loop in a critical use, the classes that need human in the loop in any use, and the scope sentence the findings cite. A package that names no baseline, or one not listed here, is checked against `default_baseline` (R6-25e). DRAFT, aligned to the July 2025 Annex 22 consultation draft; re-mapped when a final Annex 22 is published.",
+  "default_baseline": "xw-2026.12-a22draft2025-07",
+  "baselines": {
+    "xw-2026.12-a22draft2025-07": {
+      "source": "EU GMP Annex 22 (Artificial Intelligence), consultation draft July 2025, s.1",
+      "scope_sentence": "the July 2025 Annex 22 draft (s.1) says that dynamic models, models with probabilistic output, and generative AI and LLMs \"should not be used in critical GMP applications\"",
+      "classes": ["static_deterministic", "dynamic", "probabilistic", "generative"],
+      "roles": ["decision", "assist"],
+      "critical_decision_classes": ["static_deterministic"],
+      "critical_assist_classes_needing_hitl": ["dynamic", "probabilistic", "generative"],
+      "classes_needing_hitl": ["probabilistic", "generative"],
+      "classes_hitl_recommended": ["dynamic"],
+      "families": {
+        "rule_based": ["static_deterministic"],
+        "statistical_classical": ["static_deterministic", "dynamic"],
+        "ml_classical": ["static_deterministic", "dynamic"],
+        "deep_learning_vision": ["static_deterministic", "dynamic", "probabilistic"],
+        "deep_learning_sequence": ["static_deterministic", "dynamic", "probabilistic"],
+        "probabilistic_bayesian": ["static_deterministic", "probabilistic", "dynamic"],
+        "online_learning": ["dynamic"],
+        "generative_llm": ["generative"],
+        "generative_media": ["generative"]
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/provenance.schema.json",
+  "activities": [
+    {
+      "id": "act-retrieve-01",
+      "activity_type": "retrieval",
+      "run_id": "figshare download Laboratory.csv",
+      "started_at": "2026-12-17T07:09:35+00:00",
+      "ended_at": "2026-12-17T07:09:35+00:00",
+      "code": {
+        "script_id": "lusmid_realdata/make_real.py",
+        "script_version": "2e662bef599c"
+      },
+      "parameters": {
+        "doi": "10.6084/m9.figshare.16676263.v1",
+        "url": "https://ndownloader.figshare.com/files/30966250",
+        "check": "md5 equals the publisher's value 74b091a88dc88e0fed44f79877b22b66",
+        "times": "one recorded time for start and end"
+      },
+      "agents": [
+        {
+          "id": "lusmid-realdata-script",
+          "kind": "system",
+          "role": "downloader"
+        }
+      ],
+      "used": [
+        {
+          "entity": "10.6084/m9.figshare.16676263.v1",
+          "source_system_id": "figshare:10.6084/m9.figshare.16676263.v1",
+          "extraction_method": "report_export",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 1005
+        }
+      ],
+      "generated": [
+        {
+          "entity": "src/Laboratory.csv",
+          "sha256": "a3b0f16c7c3fa8052b38d767e38fda731a751acc4ec139b52d01577b32dc6483",
+          "row_count": 1005
+        }
+      ]
+    },
+    {
+      "id": "act-retrieve-02",
+      "activity_type": "retrieval",
+      "run_id": "figshare download Process.csv",
+      "started_at": "2026-12-17T07:09:33+00:00",
+      "ended_at": "2026-12-17T07:09:33+00:00",
+      "code": {
+        "script_id": "lusmid_realdata/make_real.py",
+        "script_version": "2e662bef599c"
+      },
+      "parameters": {
+        "doi": "10.6084/m9.figshare.16676260.v1",
+        "url": "https://ndownloader.figshare.com/files/30874192",
+        "check": "md5 equals the publisher's value a7495d0cbdc1574f136ddc9a36d8e668",
+        "times": "one recorded time for start and end"
+      },
+      "agents": [
+        {
+          "id": "lusmid-realdata-script",
+          "kind": "system",
+          "role": "downloader"
+        }
+      ],
+      "used": [
+        {
+          "entity": "10.6084/m9.figshare.16676260.v1",
+          "source_system_id": "figshare:10.6084/m9.figshare.16676260.v1",
+          "extraction_method": "report_export",
+          "original_medium": "electronic",
+          "record_status": "derived_extract",
+          "row_count": 1005
+        }
+      ],
+      "generated": [
+        {
+          "entity": "src/Process.csv",
+          "sha256": "68382e88104beb679acf66d0ec35177e0880e67c7a3d7e72dc60b1e3388410ce",
+          "row_count": 1005
+        }
+      ]
+    },
+    {
+      "id": "act-clean-01",
+      "activity_type": "curation",
+      "run_id": "make_real.py tablets",
+      "started_at": "2026-12-17T08:00:00+00:00",
+      "ended_at": "2026-12-17T08:00:00+00:00",
+      "code": {
+        "script_id": "lusmid_realdata/make_real.py",
+        "script_version": "2e662bef599c"
+      },
+      "parameters": {
+        "separator": "semicolon to comma",
+        "start": "Slovenian month name and two-digit year to YYYY-MM",
+        "strength": "5MG, 10M, 20M, 40M to a number in mg",
+        "blank_cells": "527 cells that held only spaces made empty",
+        "renamed": "resodual_solvent to residual_solvent; 'main_CompForce mean' to main_CompForce_mean; strength, size and start renamed with their unit",
+        "left_out": "six result columns of Process.csv that repeat Laboratory.csv (5922 values equal, 0 different, 108 cells hold #N/A)",
+        "weekend": "yes/no to true/false"
+      },
+      "agents": [
+        {
+          "id": "lusmid-realdata-script",
+          "kind": "system",
+          "role": "packager"
+        }
+      ],
+      "used": [
+        {
+          "entity": "src/Laboratory.csv",
+          "sha256": "a3b0f16c7c3fa8052b38d767e38fda731a751acc4ec139b52d01577b32dc6483"
+        },
+        {
+          "entity": "src/Process.csv",
+          "sha256": "68382e88104beb679acf66d0ec35177e0880e67c7a3d7e72dc60b1e3388410ce"
+        }
+      ],
+      "generated": [
+        {
+          "entity": "data/laboratory.csv",
+          "sha256": "7e65d089a0b990f0abdfc77b9687a46ec47af5ec9e73ecd79c255097e59236f0",
+          "row_count": 1005
+        },
+        {
+          "entity": "data/process.csv",
+          "sha256": "789f65f57399b190b7d15b7d1c70111d5fc62149307b0ee5a0a43aef35f08809",
+          "row_count": 1005
+        }
+      ]
+    }
+  ],
+  "transfer": {
+    "method": "Download from figshare, then one script",
+    "source_count": 2010,
+    "package_count": 2010,
+    "excluded_count": 0,
+    "control_totals": {
+      "kind": "row_count",
+      "before": 2010,
+      "after": 2010
+    },
+    "audit_trail_ref": "ref-figshare"
+  }
+}

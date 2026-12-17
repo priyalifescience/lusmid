@@ -1,0 +1,382 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/lusmid/schemas/0.1/use_gate.schema.json",
+  "title": "LUSMID 0.1 evidence/use_gate.json (DRAFT, IRI proposed only)",
+  "description": "Spec text 0.1, 6.17 (R6-52 to R6-62). What a site declares before data of the package is used with AI: how each model component is connected, the data-protection answers, the answer for each EU GMP text, the answers for the US market, the EU AI Act answers, and the protections for free text that a language model reads. Anything missing, unknown or unreadable keeps the gate closed.",
+  "type": "object",
+  "required": [
+    "$schema",
+    "connections"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "https://w3id.org/lusmid/schemas/0.1/use_gate.schema.json"
+    },
+    "connections": {
+      "type": "array",
+      "minItems": 1,
+      "description": "One entry per model component of intended_use.json, matched by `component` (position, from 1).",
+      "items": {
+        "type": "object",
+        "required": [
+          "component",
+          "hosting",
+          "acts_without_approval"
+        ],
+        "properties": {
+          "component": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "hosting": {
+            "enum": [
+              "inside_control",
+              "external_service"
+            ]
+          },
+          "acts_without_approval": {
+            "type": "boolean",
+            "description": "true when the component can write, send, release or change anything before a person approves it (agents, tools, automatic actions)"
+          },
+          "sends_package_data": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "privacy": {
+      "type": "object",
+      "required": [
+        "lawful_basis",
+        "special_category",
+        "decision_about_person",
+        "dpia"
+      ],
+      "properties": {
+        "lawful_basis": {
+          "enum": [
+            "consent",
+            "contract",
+            "legal_obligation",
+            "vital_interests",
+            "public_task",
+            "legitimate_interests"
+          ],
+          "description": "GDPR Article 6(1) a to f"
+        },
+        "special_category": {
+          "type": "boolean",
+          "description": "GDPR Article 9(1) data, for example health data"
+        },
+        "article9_condition": {
+          "type": "string",
+          "pattern": "^[a-j]$",
+          "description": "the point of Article 9(2) relied on"
+        },
+        "decision_about_person": {
+          "enum": [
+            "none",
+            "with_human",
+            "solely_automated"
+          ],
+          "description": "GDPR Article 22"
+        },
+        "dpia": {
+          "type": "object",
+          "required": [
+            "status",
+            "ref_id"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "done",
+                "not_required",
+                "open"
+              ]
+            },
+            "ref_id": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "processor_agreement_ref": {
+          "type": "string",
+          "minLength": 1,
+          "description": "GDPR Article 28(3)"
+        },
+        "transfer_outside_eea": {
+          "type": "boolean"
+        },
+        "transfer_basis_ref": {
+          "type": "string",
+          "minLength": 1,
+          "description": "GDPR Chapter V (Articles 44 to 49)"
+        }
+      }
+    },
+    "gmp_rules": {
+      "$ref": "#/$defs/answers",
+      "description": "Rule IDs: data/gmp_rules.json"
+    },
+    "us_market": {
+      "type": "object",
+      "required": [
+        "supplied",
+        "assessed_by",
+        "assessed_at"
+      ],
+      "description": "R6-59",
+      "properties": {
+        "supplied": {
+          "type": "boolean",
+          "description": "true when any medicine made, tested or held under these records is, or is meant to be, for the US market"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assessed_by": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assessed_at": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "rules": {
+          "$ref": "#/$defs/answers",
+          "description": "Rule IDs: data/us_gmp_rules.json"
+        }
+      }
+    },
+    "ai_act": {
+      "type": "object",
+      "required": [
+        "applies",
+        "prohibited_practices",
+        "assessed_by",
+        "assessed_at",
+        "evidence_ref"
+      ],
+      "description": "R6-60. Regulation (EU) 2024/1689, consolidated text of 27 July 2026",
+      "properties": {
+        "applies": {
+          "type": "boolean",
+          "description": "Article 2"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prohibited_practices": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "a",
+              "b",
+              "ba",
+              "bb",
+              "c",
+              "d",
+              "e",
+              "f",
+              "g",
+              "h"
+            ]
+          },
+          "description": "points of Article 5(1) that the use meets; an empty list means that none was found"
+        },
+        "risk_class": {
+          "enum": [
+            "high_risk",
+            "annex_iii_exempt",
+            "not_high_risk"
+          ],
+          "description": "Article 6; annex_iii_exempt is the Article 6(3) derogation"
+        },
+        "profiles_people": {
+          "type": "boolean",
+          "description": "Article 6(3), last subparagraph"
+        },
+        "people_informed": {
+          "enum": [
+            "yes",
+            "not_needed",
+            "no"
+          ],
+          "description": "Article 50"
+        },
+        "people_informed_reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ai_literacy_ref": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Article 4"
+        },
+        "high_risk": {
+          "type": "object",
+          "properties": {
+            "conformity_ref": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Articles 43 and 47"
+            },
+            "oversight_ref": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Article 26(1) and (2)"
+            },
+            "input_data_ref": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Article 26(4)"
+            },
+            "monitoring_ref": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Article 26(5)"
+            },
+            "logs_ref": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Article 26(6), at least six months"
+            },
+            "workers_informed_ref": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Article 26(7)"
+            }
+          }
+        },
+        "assessed_by": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assessed_at": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "evidence_ref": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "free_text": {
+      "type": "object",
+      "required": [
+        "columns",
+        "treated_as_data_only",
+        "model_can_act",
+        "answers_checked_by_role",
+        "evidence_ref"
+      ],
+      "description": "R6-61. Needed when a generative component is declared and the package holds free text",
+      "properties": {
+        "columns": {
+          "type": "array",
+          "description": "One entry for each free-text column, and for each data file that is a text document",
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "ai_may_read"
+            ],
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "field": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "column name; left out or null for a text document"
+              },
+              "ai_may_read": {
+                "type": "boolean"
+              },
+              "reviewed_by": {
+                "type": "string",
+                "minLength": 1,
+                "description": "individual ID of the person who read the text before the AI does"
+              },
+              "reviewed_at": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+              }
+            }
+          }
+        },
+        "treated_as_data_only": {
+          "type": "boolean",
+          "description": "true when the system gives every text to the model as data and never as an instruction"
+        },
+        "model_can_act": {
+          "type": "boolean",
+          "description": "true when the model can send, change, approve or release anything, also through a tool"
+        },
+        "answers_checked_by_role": {
+          "type": "string",
+          "minLength": 1,
+          "description": "role that compares every answer with the source"
+        },
+        "evidence_ref": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "$defs": {
+    "answers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "rule",
+          "applies",
+          "assessed_by",
+          "assessed_at"
+        ],
+        "properties": {
+          "rule": {
+            "type": "string"
+          },
+          "applies": {
+            "type": "boolean"
+          },
+          "outcome": {
+            "enum": [
+              "no_conflict_found",
+              "conflict",
+              "open"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "assessed_by": {
+            "type": "string",
+            "minLength": 1
+          },
+          "assessed_at": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+          }
+        }
+      }
+    }
+  }
+}

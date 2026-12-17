@@ -1,0 +1,412 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/use_gate.schema.json",
+  "connections": [
+    {
+      "component": 1,
+      "hosting": "inside_control",
+      "acts_without_approval": false,
+      "sends_package_data": false
+    }
+  ],
+  "privacy": {
+    "lawful_basis": "legal_obligation",
+    "special_category": false,
+    "decision_about_person": "none",
+    "dpia": {
+      "status": "not_required",
+      "ref_id": "ref-dpia-01"
+    }
+  },
+  "gmp_rules": [
+    {
+      "rule": "part1-ch1",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "part1-ch2",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "part1-ch3",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "part1-ch4",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "part1-ch5",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "part1-ch6",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "part1-ch7",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "part1-ch8",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "part1-ch9",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "part2",
+      "applies": false,
+      "reason": "The fictional site makes no active substances",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "part3",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "part4",
+      "applies": false,
+      "reason": "No advanced therapy medicinal products",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex1",
+      "applies": false,
+      "reason": "No sterile products",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex2",
+      "applies": false,
+      "reason": "No biological products",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex3",
+      "applies": false,
+      "reason": "No radiopharmaceuticals",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex6",
+      "applies": false,
+      "reason": "No medicinal gases",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex7",
+      "applies": false,
+      "reason": "No herbal products",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex8",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex9",
+      "applies": false,
+      "reason": "No liquids, creams or ointments",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex10",
+      "applies": false,
+      "reason": "No inhalation aerosols",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex11",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex12",
+      "applies": false,
+      "reason": "No ionising radiation is used",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex13",
+      "applies": false,
+      "reason": "No investigational products",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex14",
+      "applies": false,
+      "reason": "No products from human blood or plasma",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex15",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex16",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex17",
+      "applies": false,
+      "reason": "No real time release testing or parametric release",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex19",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex21",
+      "applies": false,
+      "reason": "Nothing is imported",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "rule": "annex22-draft",
+      "applies": true,
+      "outcome": "no_conflict_found",
+      "evidence_ref": "ref-gmp-assess-01",
+      "assessed_by": "U-0RT4HJ",
+      "assessed_at": "2026-12-01T09:00:00+00:00"
+    }
+  ],
+  "us_market": {
+    "supplied": true,
+    "assessed_by": "U-0RT4HJ",
+    "assessed_at": "2026-12-01T09:00:00+00:00",
+    "rules": [
+      {
+        "rule": "cfr11",
+        "applies": true,
+        "outcome": "no_conflict_found",
+        "evidence_ref": "ref-gmp-assess-01",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr210",
+        "applies": true,
+        "outcome": "no_conflict_found",
+        "evidence_ref": "ref-gmp-assess-01",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr211-a",
+        "applies": true,
+        "outcome": "no_conflict_found",
+        "evidence_ref": "ref-gmp-assess-01",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr211-b",
+        "applies": true,
+        "outcome": "no_conflict_found",
+        "evidence_ref": "ref-gmp-assess-01",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr211-c",
+        "applies": true,
+        "outcome": "no_conflict_found",
+        "evidence_ref": "ref-gmp-assess-01",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr211-d",
+        "applies": true,
+        "outcome": "no_conflict_found",
+        "evidence_ref": "ref-gmp-assess-01",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr211-e",
+        "applies": true,
+        "outcome": "no_conflict_found",
+        "evidence_ref": "ref-gmp-assess-01",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr211-f",
+        "applies": true,
+        "outcome": "no_conflict_found",
+        "evidence_ref": "ref-gmp-assess-01",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr211-g",
+        "applies": true,
+        "outcome": "no_conflict_found",
+        "evidence_ref": "ref-gmp-assess-01",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr211-h",
+        "applies": true,
+        "outcome": "no_conflict_found",
+        "evidence_ref": "ref-gmp-assess-01",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr211-i",
+        "applies": true,
+        "outcome": "no_conflict_found",
+        "evidence_ref": "ref-gmp-assess-01",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr211-j",
+        "applies": true,
+        "outcome": "no_conflict_found",
+        "evidence_ref": "ref-gmp-assess-01",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr211-k",
+        "applies": true,
+        "outcome": "no_conflict_found",
+        "evidence_ref": "ref-gmp-assess-01",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "us-active-ingredients",
+        "applies": false,
+        "reason": "The fictional site makes no active substances",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr212",
+        "applies": false,
+        "reason": "No PET drugs",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr213",
+        "applies": false,
+        "reason": "No medical gases",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr4",
+        "applies": false,
+        "reason": "No combination products",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr600-680",
+        "applies": false,
+        "reason": "No biological products",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      },
+      {
+        "rule": "cfr1271",
+        "applies": false,
+        "reason": "No cell or tissue products",
+        "assessed_by": "U-0RT4HJ",
+        "assessed_at": "2026-12-01T09:00:00+00:00"
+      }
+    ]
+  },
+  "ai_act": {
+    "applies": true,
+    "prohibited_practices": [],
+    "risk_class": "not_high_risk",
+    "people_informed": "not_needed",
+    "people_informed_reason": "Only trained staff see the output, inside a system labelled as AI",
+    "ai_literacy_ref": "ref-ai-act-01",
+    "assessed_by": "U-0RT4HJ",
+    "assessed_at": "2026-12-01T09:00:00+00:00",
+    "evidence_ref": "ref-ai-act-01"
+  }
+}

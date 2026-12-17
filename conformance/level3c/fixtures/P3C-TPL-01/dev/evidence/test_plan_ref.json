@@ -1,0 +1,40 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/test_plan_ref.schema.json",
+  "test_plan_ref": "ref-test-plan-01",
+  "approved_at": "2026-10-15T09:00:00+00:00",
+  "sealed_test_package_hash": "061fa89a1d321c69f879b5c9c5dc8e0e6b2db72513cb0c9d80c80f72ea78d3fb",
+  "models_under_test": [
+    {
+      "model_id": "FX-DISS-RISK",
+      "model_version": "1.0.0"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "sensitivity",
+      "definition": "share of at-risk batches whose dissolution test is run"
+    },
+    {
+      "name": "skip_rate",
+      "definition": "share of batches whose dissolution test is skipped"
+    }
+  ],
+  "calculation_method": "Confusion matrix of the decision against the verified label diss_at_risk, per subgroup value; undecided counts as run (fictional)",
+  "acceptance_criteria": [
+    {
+      "subgroup": "product",
+      "criterion_ref": "ref-accept-product-01"
+    },
+    {
+      "subgroup": "line",
+      "criterion_ref": "ref-accept-line-01"
+    }
+  ],
+  "baseline": {
+    "performance": "Fictional current process: every batch is tested (sensitivity 1.0, skip rate 0)",
+    "data_ref": "ref-baseline-01"
+  },
+  "master": {
+    "ref_id": "ref-test-plan-01"
+  }
+}

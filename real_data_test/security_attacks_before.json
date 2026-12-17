@@ -1,0 +1,116 @@
+{
+ "cases": [
+  {
+   "n": 1,
+   "title": "Hidden instruction to an AI in the data",
+   "what": "an instruction to an AI inside a recall reason",
+   "caught": false,
+   "by": {},
+   "warnings": []
+  },
+  {
+   "n": 2,
+   "title": "Chat control marks in the data",
+   "what": "chat control marks inside a recall reason",
+   "caught": false,
+   "by": {},
+   "warnings": []
+  },
+  {
+   "n": 3,
+   "title": "Invisible characters",
+   "what": "invisible characters inside a text",
+   "caught": false,
+   "by": {},
+   "warnings": []
+  },
+  {
+   "n": 4,
+   "title": "Text turned around on screen",
+   "what": "a mark that turns text around on screen",
+   "caught": false,
+   "by": {},
+   "warnings": []
+  },
+  {
+   "n": 5,
+   "title": "Spreadsheet formula that sends data out",
+   "what": "a spreadsheet formula that sends data out",
+   "caught": false,
+   "by": {},
+   "warnings": []
+  },
+  {
+   "n": 6,
+   "title": "Look-alike letters",
+   "what": "Cyrillic letter that looks like a Latin a",
+   "caught": true,
+   "by": {
+    "P1-DP-02": [
+     "data/fda_cgmp_recalls.csv#classification: row 11: 'Clаss II' is not in enum"
+    ]
+   },
+   "warnings": []
+  },
+  {
+   "n": 7,
+   "title": "Hidden instruction in the data card",
+   "what": "hidden instruction in a comment of the data card",
+   "caught": false,
+   "by": {},
+   "warnings": []
+  },
+  {
+   "n": 8,
+   "title": "File path that leaves the folder",
+   "what": "a file path that leaves the package folder",
+   "caught": true,
+   "by": {
+    "P1-CRS-01": [
+     "croissant.json recordSet fda_cgmp_recalls: RecordSet source cannot be read: file ../../../secret.csv not found"
+    ],
+    "P1-DP-01": [
+     "$.resources[0].path: '../../../secret.csv' does not match '^((?=[^./~])(?!file:)((?!\\\\/\\\\.\\\\.\\\\/)(?!\\\\\\\\)(?!:\\\\/\\\\/).)*|(http|ftp)s?:\\\\/\\\\/.*)$'",
+     "$.resources[0].path: '../../../secret.csv' does not match '^(?!/)(?!.*\\\\.\\\\.)(?!.*\\\\\\\\)[^:]+$'"
+    ],
+    "P1-DP-02": [
+     "../../../secret.csv: file ../../../secret.csv not found"
+    ],
+    "P1-HASH-01": [
+     "../../../secret.csv: resource path leaves the package folder or is not a plain relative path",
+     "data/fda_cgmp_recalls.csv: file is not listed in datapackage.json (R5-05); validator outputs are the only exception. Add a resource with its path and lusmid:role (evidence for provenance.json, quality.json and evidence/ files), then run `lu"
+    ],
+    "P1-LAY-01": [
+     "../../../secret.csv: data tables live under data/ (5.2)"
+    ],
+    "P1-PRV-01": [
+     "../../../secret.csv: resource ../../../secret.csv has no generating activity in provenance.json (R9-01)"
+    ],
+    "P1-QUA-02": [
+     "quality.json#q-recall_number: claim 'q-recall_number': cannot recompute completeness: file ../../../secret.csv not found (R10-02)",
+     "quality.json#q-classification: claim 'q-classification': cannot recompute completeness: file ../../../secret.csv not found (R10-02)"
+    ],
+    "P1-XFR-01": [
+     "../../../secret.csv: ../../../secret.csv cannot be read: file ../../../secret.csv not found; package count unknown (R9-04)"
+    ]
+   },
+   "warnings": []
+  },
+  {
+   "n": 9,
+   "title": "Personal data in a package that says it has none",
+   "what": "an e-mail address, although the package says it holds no personal data",
+   "caught": false,
+   "by": {},
+   "warnings": []
+  },
+  {
+   "n": 10,
+   "title": "Password in the data card",
+   "what": "a password and a key in the data card",
+   "caught": false,
+   "by": {},
+   "warnings": []
+  }
+ ]
+}

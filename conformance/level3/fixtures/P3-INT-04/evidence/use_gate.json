@@ -1,0 +1,28 @@
+{
+  "$schema": "https://w3id.org/lusmid/schemas/0.1/use_gate.schema.json",
+  "connections": [
+    {
+      "component": 1,
+      "hosting": "inside_control",
+      "acts_without_approval": false,
+      "sends_package_data": false
+    },
+    {
+      "component": 2,
+      "hosting": "inside_control",
+      "acts_without_approval": false,
+      "sends_package_data": false
+    }
+  ],
+  "ai_act": {
+    "applies": true,
+    "prohibited_practices": [],
+    "risk_class": "not_high_risk",
+    "people_informed": "not_needed",
+    "people_informed_reason": "Only trained staff see the output, inside a system labelled as AI",
+    "ai_literacy_ref": "ref-qa-scope-01",
+    "assessed_by": "U-6RB31N",
+    "assessed_at": "2026-12-01T09:00:00+00:00",
+    "evidence_ref": "ref-qa-scope-01"
+  }
+}
