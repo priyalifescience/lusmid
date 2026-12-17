@@ -29,10 +29,12 @@
 
 <p align="center">
   <a href="#documents">Documents</a> ·
-  <a href="#the-four-levels">The four levels</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#the-four-levels">Levels</a> ·
+  <a href="#the-use-gate">Use gate</a> ·
   <a href="#install">Install</a> ·
   <a href="#try-it-on-the-examples">Try it</a> ·
-  <a href="real_data_test/README.md">Real-data test</a> ·
+  <a href="#what-our-tests-found">Test results</a> ·
   <a href="#known-limits">Known limits</a> ·
   <a href="#who-makes-lusmid">Who makes it</a>
 </p>
@@ -59,21 +61,65 @@
 | **Real-data test** | What we tested, and what the tool missed | [Open](real_data_test/README.md) | |
 | **Legal notices** | Terms, liability and third-party licences | [Open](LEGAL_NOTICES.md) · [Third parties](THIRD_PARTY_NOTICES.md) | |
 
+## How it works
+
+<p align="center"><img src="docs/img/how-it-works.png" width="100%" alt="Five steps: copy your records, describe them, run lusmid validate, run lusmid gate, and QA decides. Everything runs on your own computer, without internet."></p>
+
+## What is in a package
+
+<p align="center"><img src="docs/img/whats-in-a-package.png" width="100%" alt="The files in a LUSMID package: README.md data card, datapackage.json contents list, data and dictionary, provenance.json, quality.json, croissant.json and dcat.jsonld, and the evidence folder."></p>
+
+Make your own: [step by step](#make-your-own-package).
+
 ## The four levels
 
-Each level includes the ones before it. Stop where it is useful.
+<p align="center"><img src="docs/img/four-levels.png" width="100%" alt="Level 1 Described, 28 checks. Level 2 Traceable, 34 more. Level 3 AI-ready, 23 more, provisional. Level 3+C Critical use, 11 more, provisional. 96 checks in all."></p>
 
-```mermaid
-flowchart LR
-  A["<b>Level 1</b><br>Described<br>28 checks"] --> B["<b>Level 2</b><br>Traceable<br>34 checks"] --> C["<b>Level 3</b><br>AI-ready<br>23 checks<br><i>provisional</i>"] --> D["<b>Level 3+C</b><br>Module C<br>11 checks<br><i>provisional</i>"]
-  classDef g fill:#86BC24,stroke:#111111,color:#111111
-  classDef p fill:#F4F5F1,stroke:#111111,color:#111111,stroke-dasharray:4 3
-  class A,B g
-  class C,D p
-```
+All checks by name: [Level 1](#the-28-level-1-checks) · [Level 2](#the-34-level-2-checks) · [Level 3](#the-23-level-3-checks) · [Level 3+C](#the-11-module-c-checks-level-3c)
 
-Provisional means that version 0.1 gives advice at Levels 3 and 3+C. It never confirms more than Level 2. A separate fail-safe
-[use gate](#use-gate-fail-safe) stays closed until the AI use is declared and answered for.
+## See it run
+
+<p align="center"><img src="docs/img/terminal.png" width="100%" alt="Screen of lusmid validate on 1,005 real tablet batches: level claimed 2, confirmed 2, 37 checks passed, 1 warning, 0 failed, and the use gate says not cleared for AI because no AI use is declared."></p>
+
+Try it yourself: [install](#install), then [run the examples](#try-it-on-the-examples).
+
+## The use gate
+
+<p align="center"><img src="docs/img/use-gate.png" width="100%" alt="One language model declared in four ways. Not blocked when a trained person checks every answer. Do not use when it is declared as a fixed model, runs at an outside service, or can act before a person approves."></p>
+
+What each gate asks: [UG-0 to UG-9](#use-gate-fail-safe).
+
+## Which AI for which work
+
+Our reading of the July 2025 draft of [EU GMP Annex 22](https://priyalifescience.com/guides/eu-gmp-annex-22). The final text was not published on 17 December 2026 and may differ.
+
+| Type of AI | Critical GMP step | Other GMP work |
+|---|---|---|
+| Fixed rules and limit checks | Possible. Annex 11 applies | Possible |
+| Trained model that is frozen and repeatable | Possible, with Level 3+C evidence | Possible, with Level 3 evidence |
+| Model that keeps learning during use | **Not as the decider** | Human review recommended |
+| Model whose answers can vary | **Not as the decider** | Human review required |
+| Chatbots and other language models | **Not as the decider** | Human review of every output required |
+
+## What our tests found
+
+<p align="center"><img src="docs/img/chart-attacks.png" width="100%" alt="Share of attacks caught. Change the tablet data: 12 of 13 alone, 1 with the fingerprint. Ten more packages: 109 of 120 alone, 11 with the fingerprint. Ten hidden tricks: 2 before the fix, 10 after. New hidden orders to an AI: 7 of 15."></p>
+
+<p align="center"><img src="docs/img/chart-95-datasets.png" width="100%" alt="95 open datasets checked, 3,330,058 rows. 55 had no problem in the data, 40 had something to look at: placeholders in 30, control characters in 14, hidden or look-alike characters in 8, incomplete dates in 5."></p>
+
+Files and limits: [real-data test](real_data_test/README.md). Full story: [test page](https://priyalifescience.com/lusmid/proof).
+
+## Who it is for
+
+<p align="center"><img src="docs/img/who-for.png" width="100%" alt="Medicine manufacturers, contract manufacturers and labs, QA and Qualified Persons, IT and data engineers, AI and software suppliers, researchers and public bodies."></p>
+
+## What it does not do
+
+- It does not make a site, system, model or batch GMP compliant.
+- It does not approve an AI use. Your QA decides.
+- It sees only what you declare. It cannot find a hidden AI connection.
+- It has not been tried at a real manufacturing site.
+- No authority has reviewed, approved or endorsed it.
 
 ## About the tool
 
