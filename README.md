@@ -722,10 +722,13 @@ their own terms: see `THIRD_PARTY_NOTICES.md`.
 ## Who makes LUSMID
 
 LUSMID is made in Ireland by [Priya Life Science](https://priyalifescience.com), a life-science publisher founded by
-**Sreepriya Prasannan**, Founder & Editor.
+**Sreepriya Prasannan**, Founder & Editor ([ORCID 0009-0002-2392-0806](https://orcid.org/0009-0002-2392-0806)).
+
+**How to cite:** Prasannan, S. and Priya Life Science (2026). *LUSMID: open standard and self-check tool for AI-ready GMP data*, version 0.1.0-draft. https://doi.org/10.5281/zenodo.25329179
 
 <p>
   <a href="https://github.com/priyalifescience"><img alt="Sreepriya Prasannan on GitHub" src="https://img.shields.io/badge/GitHub-Sreepriya%20Prasannan-86BC24?style=for-the-badge&labelColor=111111&logo=github&logoColor=white"></a>
+  <a href="https://orcid.org/0009-0002-2392-0806"><img alt="Sreepriya Prasannan on ORCID, 0009-0002-2392-0806" src="https://img.shields.io/badge/ORCID-0009--0002--2392--0806-A6CE39?style=for-the-badge&labelColor=111111&logo=orcid&logoColor=white"></a>
   <a href="https://www.kaggle.com/sreepriyaprasannan"><img alt="Sreepriya Prasannan on Kaggle" src="https://img.shields.io/badge/Kaggle-sreepriyaprasannan-20BEFF?style=for-the-badge&labelColor=111111&logo=kaggle&logoColor=white"></a>
   <a href="https://priyalifescience.com/about"><img alt="About Priya Life Science" src="https://img.shields.io/badge/about-Priya%20Life%20Science-86BC24?style=for-the-badge&labelColor=111111"></a>
 </p>

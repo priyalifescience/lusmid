@@ -5,6 +5,10 @@ title: "LUSMID: open standard and self-check tool for AI-ready GMP data"
 abstract: >-
   LUSMID is a free, open draft standard and an offline self-check tool for GMP and other life-science data that is used with AI. It describes how to package data with its meaning, units, origin, quality claims and evidence, checks the package at four levels, and has a fail-safe gate that stays closed until the AI use is declared and answered for. Public draft 0.1, aligned to the July 2025 consultation draft of EU GMP Annex 22. It is a self-check, not a certification, and no authority has endorsed it.
 authors:
+  - family-names: "Prasannan"
+    given-names: "Sreepriya"
+    orcid: "https://orcid.org/0009-0002-2392-0806"
+    affiliation: "Priya Life Science"
   - name: "Priya Life Science"
     website: "https://priyalifescience.com"
     email: "info@priyalifescience.com"
