@@ -50,6 +50,17 @@
 </tr>
 </table>
 
+## Watch the demo
+
+<p align="center"><a href="https://priyalifescience.com/lusmid#demo"><img src="docs/img/demo-poster.jpg" width="100%" alt="LUSMID Start Guide demo, 4 minutes 53 seconds: install the tool, try the examples, make a first package, read the result and see the protection work. Click to watch."></a></p>
+
+<p align="center">
+  <a href="https://priyalifescience.com/lusmid#demo"><img alt="Watch the 5-minute demo" src="https://img.shields.io/badge/watch-5--minute%20demo-86BC24?style=for-the-badge&labelColor=111111"></a>
+  <a href="https://github.com/priyalifescience/lusmid/releases/download/v0.1.0-draft/LUSMID_Start_Guide_demo_0.1.mp4"><img alt="Download the MP4, 45 MB" src="https://img.shields.io/badge/download-MP4%2C%2045%20MB-86BC24?style=for-the-badge&labelColor=111111"></a>
+</p>
+
+Install, use and read the result, with the real commands and real results from a fresh download on Windows 11. Subtitles are in the picture. The voice was made with Kokoro, an AI text-to-speech model.
+
 ## Documents
 
 | Document | What it is for | Read | Edit |
