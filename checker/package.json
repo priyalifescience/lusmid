@@ -1,0 +1,9 @@
+{
+  "name": "lusmid-checker",
+  "private": true,
+  "description": "Build and test tools for the LUSMID browser checker",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "pyodide": "314.0.8"
+  }
+}

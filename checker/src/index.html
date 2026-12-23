@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUSMID checker: check a pharma data package in your browser | Priya Life Science</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Free LUSMID self-check for QA and QC teams. Runs in your browser: your files never leave your computer.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="app">
+<a class="skip" href="#content">Skip to the page</a>
+<div class="shell">
+
+<!-- ===== side menu: four groups with solid bands ===== -->
+<aside class="side" aria-label="Main menu">
+ <div class="side-brand">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="5" height="18" fill="#fff"/><rect x="8" y="16" width="13" height="5" fill="#fff"/><path d="M14 4c4 0 6 2.5 6 7-4 0-6-2.5-6-7z" fill="#86BC24"/></svg>
+  <span class="nm">LUSMID</span><span class="tag">Checker</span>
+ </div>
+ <nav class="side-nav" aria-label="Check">
+  <p class="side-g">Check</p>
+  <a href="#/dashboard" data-v="dashboard"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z"/></svg><span>Dashboard</span></a>
+  <a href="#/new" data-v="new"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>New check</span></a>
+  <a href="#/draft" data-v="draft" class="rv" id="nav-draft" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10l4 4v12H5zM9 12h6M9 16h6"/></svg><span>Draft: fill in</span><b class="cnt" id="c-draft"></b></a>
+ </nav>
+ <nav class="side-nav" aria-label="Results">
+  <p class="side-g">Results</p>
+  <a href="#/findings" data-v="findings" class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 16H3zM12 10v4M12 17h.01"/></svg><span>Findings</span><b class="cnt" id="c-find"></b></a>
+  <a href="#/register" data-v="register" class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M4 14h16M9 4v16"/></svg><span>Checks register</span><b class="cnt" id="c-reg"></b></a>
+  <a href="#/gate" data-v="gate" class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>AI use gate</span></a>
+  <a href="#/evidence" data-v="evidence" class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg><span>Evidence</span><b class="cnt" id="c-ev"></b></a>
+  <a href="#/notes" data-v="notes" class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16H6zM9 9h6M9 13h6"/></svg><span>Checker notes</span></a>
+ </nav>
+ <nav class="side-nav" aria-label="Review tools">
+  <p class="side-g">Review tools</p>
+  <a href="#/qms" data-v="qms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h11M4 10h11M4 15h7M17 13v8M13 17l4 4 4-4"/></svg><span>QMS import</span></a>
+  <a href="#/reconcile" data-v="reconcile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h12M12 3l4 4-4 4M20 17H8M12 13l-4 4 4 4"/></svg><span>Data move check</span></a>
+  <a href="#/audit" data-v="audit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"/></svg><span>Audit trail review</span></a>
+  <a href="#/testdata" data-v="testdata"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 13h7v7h-7zM14 4l6 6M20 4l-6 6M4 14l6 6M10 14l-6 6"/></svg><span>AI test data check</span></a>
+  <a href="#/exchange" data-v="exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h13l-3-3M21 17H8l3 3M5 11v2M19 11v2"/></svg><span>Partner exchange</span></a>
+  <a href="#/qualify" data-v="qualify"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4M7 3h10l3 4v14H4V7z"/></svg><span>Qualification kit</span></a>
+ </nav>
+ <nav class="side-nav" aria-label="Help">
+  <p class="side-g">Help</p>
+  <a href="#/guide" data-v="guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17h.01"/></svg><span>User guide</span></a>
+  <a href="/lusmid" class="xt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v5M12 8h.01"/></svg><span>About LUSMID</span></a>
+  <a href="/lusmid/standard" class="xt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/></svg><span>Standard</span></a>
+  <a href="/lusmid/guides" class="xt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg><span>Guides</span></a>
+ </nav>
+ <div class="side-session">
+  <span class="lamp" aria-hidden="true"></span>
+  <div><b>Local session</b><span>Files stay on this computer</span><span id="sys-ver">Engine loading&hellip;</span></div>
+ </div>
+</aside>
+
+<!-- ===== work area ===== -->
+<div class="main">
+ <header class="topbar">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="#/dashboard">LUSMID checker</a><span aria-hidden="true">/</span><span id="crumb" aria-current="page">Dashboard</span></nav>
+  <div class="top-right">
+   <div class="engine" id="engine" role="status" aria-live="polite"><i class="lamp" aria-hidden="true"></i><span id="engine-text">Preparing the checker&hellip;</span><span class="bar" aria-hidden="true"><i id="engine-bar"></i></span></div>
+   <button type="button" class="btn pri" id="a-print" hidden><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span>Save PDF report</button>
+  </div>
+ </header>
+ <div class="demo" id="demo" hidden><span class="tag">Demo data</span><span id="demo-t">You are looking at the fictional tablet plant example. It is made up, not real data.</span><a href="#/new" id="demo-a">Check your own package</a></div>
+
+ <main class="content" id="content" tabindex="-1">
+
+ <!-- ===== Dashboard ===== -->
+ <section class="view" id="v-dashboard" data-title="Dashboard">
+  <div class="page-h">
+   <div class="page-t"><div class="h"><h1 id="h-dashboard" tabindex="-1">Dashboard</h1><button type="button" class="info" aria-expanded="false" aria-controls="i-dashboard" aria-label="About this page">i</button></div></div>
+   <div class="fkeys" id="d-act" hidden>
+    <a class="fk pri" href="#/new"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New check</a>
+    <a class="fk" href="#/findings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 16H3zM12 10v4M12 17h.01"/></svg>Findings</a>
+    <a class="fk" href="#/register"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M4 14h16M9 4v16"/></svg>Register</a>
+    <button type="button" class="fk" id="a-json"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Data file</button>
+    <button type="button" class="fk" id="a-zip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg>Draft ZIP</button>
+    <button type="button" class="fk" id="a-sign"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM14 6l4 4"/></svg>Sign-off</button>
+   </div>
+  </div>
+  <div class="info-box" id="i-dashboard" hidden><p>The result of the last check, read from the top down. <b>Result and required actions</b> says what to do next. <b>Checks by level and status</b> splits the 96 LUSMID checks: select a number to open those checks in the register. Nothing on this page is stored or uploaded.</p></div>
+
+  <div class="panel wait" id="dash-wait"><span class="spin" aria-hidden="true"></span><div><b id="dash-wait-h">Loading the demo data</b><p id="dash-wait-p">The checker is starting in this browser tab. The first time takes up to a minute; then the fictional example is checked so you can see a full result.</p></div></div>
+  <div class="panel err" id="dash-err" hidden></div>
+
+  <div class="dash" id="dash" hidden>
+   <section class="sec"><div class="sec-h"><span class="sec-n">1</span><h2>Record details</h2></div><p class="sec-p"><b>Purpose</b><span>Identifies the record that this page is about.</span></p><div class="sec-b flush rec-wrap"><dl class="rec" id="d-rec"></dl></div></section>
+   <div class="row2">
+    <section class="sec"><div class="sec-h"><span class="sec-n">2</span><h2>Result and required actions</h2></div><p class="sec-p"><b>Purpose</b><span>States the outcome of the self-check and what must be done next.</span></p><div class="sec-b flush" id="d-answer"></div></section>
+    <section class="sec"><div class="sec-h"><span class="sec-n">3</span><h2>Level reached</h2><div class="sec-r"><span class="note">Passed of all checks</span></div></div><p class="sec-p"><b>Purpose</b><span>Shows which LUSMID levels are met and how many checks passed.</span></p><div class="sec-b flush" id="d-checks"></div></section>
+   </div>
+   <section class="sec"><div class="sec-h"><span class="sec-n">4</span><h2>Summary of results</h2></div><p class="sec-p"><b>Purpose</b><span>Gives the main results at a glance. The top line shows the status.</span></p><div class="sec-b flush rec-wrap"><div class="kpis" id="d-kpis"></div></div></section>
+   <section class="sec"><div class="sec-h"><span class="sec-n">5</span><h2>Checks by level and status</h2><div class="sec-r"><span class="note" id="d-mx-note"></span><a class="btn sa" href="#/register"><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Open register</a></div></div><p class="sec-p"><b>Purpose</b><span id="d-mx-p">Splits the checks by level and status. Select a number to open those checks.</span></p><div class="sec-b flush" id="d-matrix"></div></section>
+   <div class="row3">
+    <section class="sec"><div class="sec-h"><span class="sec-n">6</span><h2>Findings</h2><div class="sec-r"><a class="btn sa" href="#/findings"><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Open</a></div></div><div class="sec-b flush" id="d-find"></div></section>
+    <section class="sec"><div class="sec-h"><span class="sec-n">7</span><h2>AI use gate</h2><div class="sec-r"><a class="btn sa" href="#/gate"><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Open</a></div></div><div class="sec-b flush" id="d-gate"></div></section>
+    <section class="sec"><div class="sec-h"><span class="sec-n">8</span><h2>Evidence</h2><div class="sec-r"><a class="btn sa" href="#/evidence" id="d-ev-open"><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Open</a></div></div><div class="sec-b flush" id="d-ev"></div></section>
+   </div>
+   <section class="sec"><div class="sec-h"><span class="sec-n">9</span><h2>Review tools</h2></div><p class="sec-p"><b>Purpose</b><span>Starts a separate review. A tool never changes the level of a package.</span></p>
+    <div class="tkeys">
+     <a class="tkey" href="#/qms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h11M4 10h11M4 15h7M17 13v8M13 17l4 4 4-4"/></svg><span><b>QMS import</b><small>Turn an eQMS list into a QMS index</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+     <a class="tkey" href="#/reconcile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h12M12 3l4 4-4 4M20 17H8M12 13l-4 4 4 4"/></svg><span><b>Data move check</b><small>Compare data before and after a move</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+     <a class="tkey" href="#/audit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"/></svg><span><b>Audit trail review</b><small>Flag entries for a closer look</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+     <a class="tkey" href="#/testdata"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 13h7v7h-7zM14 4l6 6M20 4l-6 6M4 14l6 6M10 14l-6 6"/></svg><span><b>AI test data check</b><small>Find overlap with training data</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+     <a class="tkey" href="#/exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h13l-3-3M21 17H8l3 3M5 11v2M19 11v2"/></svg><span><b>Partner exchange</b><small>Make or check a file manifest</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+     <a class="tkey" href="#/qualify"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4M7 3h10l3 4v14H4V7z"/></svg><span><b>Qualification kit</b><small>Record what is installed</small></span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    </div>
+   </section>
+   <section class="sec" id="d-sign"><div class="sec-h"><span class="sec-n">10</span><h2>Review and sign-off</h2></div><p class="sec-p"><b>Purpose</b><span>Records who reviewed this result and what was decided.</span></p><div id="d-sign-b"></div></section>
+   <p class="disc" id="r-disc">This is a self-check made by software. It is not an approval. A qualified person in your company still decides.</p>
+  </div>
+ </section>
+
+ <!-- ===== New check ===== -->
+ <section class="view" id="v-new" data-title="New check" hidden>
+  <div class="page-h">
+   <div class="page-t"><div class="h"><h1 id="h-new" tabindex="-1">New check</h1><button type="button" class="info" aria-expanded="false" aria-controls="i-new" aria-label="About this page">i</button></div>
+    <p class="lead">Check a data package, or turn an Excel or CSV file into a first draft package.</p></div>
+  </div>
+  <div class="info-box" id="i-new" hidden><p>Everything runs inside this browser tab: your files are read on your computer and never uploaded. A check usually takes 10 to 30 seconds.</p></div>
+  <div class="split">
+   <div class="sidecol">
+    <section class="sec" aria-label="Steps"><div class="sec-h"><h2>Steps</h2></div>
+     <ol class="steps" id="stepper">
+      <li data-s="1" aria-current="step"><span class="num">1</span><span>Select what to check<small>Now</small></span></li>
+      <li data-s="2"><span class="num">2</span><span>Add files<small>Next</small></span></li>
+      <li data-s="3"><span class="num">3</span><span>Run the check<small>Next</small></span></li>
+      <li data-s="4"><span class="num">4</span><span>Review the results<small>Last</small></span></li>
+     </ol>
+    </section>
+    <section class="sec howto-box"><div class="sec-h"><h2>Good to know</h2></div>
+     <div class="howto"><p>Your files stay on this computer. Nothing is uploaded and nothing is installed.</p><p>A check usually takes 10 to 30 seconds.</p><p>Not sure? Choose the example first, or read the <a href="#/guide">user guide</a>.</p></div>
+    </section>
+   </div>
+   <div class="stack">
+    <section class="sec step" id="s1"><div class="sec-h"><span class="sec-n">1</span><h2 id="h-s1">Select what to check</h2></div><p class="sec-p"><b>Purpose</b><span>Sets the type of input for this check.</span></p>
+     <div class="pick" role="group" aria-labelledby="h-s1">
+      <button type="button" class="choice" data-path="pkg" aria-pressed="false" disabled><span class="rad" aria-hidden="true"></span><span class="t">A LUSMID package</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h7l2 2h9v11H3z"/></svg></span><span class="d">A folder with <code>datapackage.json</code> in it, or a ZIP of that folder.</span></button>
+      <button type="button" class="choice" data-path="csv" aria-pressed="false" disabled><span class="rad" aria-hidden="true"></span><span class="t">An Excel or CSV file</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 9h16M4 14h16M10 4v16"/></svg></span><span class="d">The checker makes a draft package and lists what a person must fill in. Excel (.xlsx), CSV or Parquet.</span></button>
+      <button type="button" class="choice" data-path="ex" aria-pressed="false" disabled><span class="rad" aria-hidden="true"></span><span class="t">The example</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="d">A made-up tablet plant with batch records and QC results.</span></button>
+     </div>
+    </section>
+
+    <section class="sec step" id="s2" hidden><div class="sec-h"><span class="sec-n">2</span><h2 id="h-s2">Add files</h2></div><p class="sec-p"><b>Purpose</b><span id="s2-help">Adds the files. They are read on this computer and never uploaded.</span></p>
+     <div class="sec-b">
+      <div class="pane" data-path="pkg">
+       <div class="btns">
+        <label class="btn pri file"><input type="file" id="in-folder" webkitdirectory directory multiple disabled><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h7l2 2h9v11H3z"/></svg></span>Choose folder</label>
+        <label class="btn file"><input type="file" id="in-zip" accept=".zip,application/zip" disabled><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V9M7 14l5-5 5 5M5 4h14"/></svg></span>Choose ZIP file</label>
+       </div>
+       <div class="drop" id="drop" tabindex="-1">or drag the folder or ZIP file and drop it here</div>
+       <p class="tip" style="margin-top:10px">Choose the folder that holds <code>datapackage.json</code>, not a folder above it.</p>
+      </div>
+      <div class="pane" data-path="csv">
+       <div class="btns">
+        <label class="btn pri file"><input type="file" id="in-csv" accept=".xlsx,.xlsm,.csv,.parquet,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" multiple disabled><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M4 14h16M10 4v16"/></svg></span>Choose Excel or CSV file</label>
+       </div>
+       <p class="tip" style="margin-top:10px">Put the column names in the first row. Each Excel sheet with data becomes one table. Old <code>.xls</code> files: open them in Excel and save as <code>.xlsx</code> first.</p>
+      </div>
+      <div class="pane" data-path="ex"><p class="tip">The example files are built in. Nothing to add: go to step 3.</p></div>
+      <p class="picked" id="picked" role="status" aria-live="polite" hidden></p>
+     </div>
+    </section>
+
+    <section class="sec" id="opt" hidden><div class="sec-h"><h2>Additional QA information</h2><div class="sec-r"><span class="note">Optional</span></div></div><p class="sec-p"><b>Purpose</b><span>Links the check to records in your quality system.</span></p>
+     <div class="fgrid">
+      <label>Level to check
+       <select id="o-level">
+        <option value="">The level the package claims</option>
+        <option value="1">Level 1: Described</option>
+        <option value="2">Level 2: Traceable</option>
+        <option value="3">Level 3: Evidence-ready</option>
+        <option value="3+C">Level 3+C: with sealed test custody</option>
+       </select>
+      </label>
+      <div class="lab">QMS index from your quality system
+       <label class="btn sa file"><input type="file" id="o-qms" accept=".csv,.json,text/csv,application/json" multiple><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V9M7 14l5-5 5 5M5 4h14"/></svg></span>Choose CSV and meta.json</label>
+       <small id="o-qms-n">No index yet? Make one on the <a href="#/qms">QMS import</a> page.</small>
+       <span class="q-inuse" id="q-inuse" hidden><span id="q-inuse-t"></span> <button type="button" class="btn sa" id="q-inuse-x">Remove</button></span>
+      </div>
+      <label>Package fingerprint kept in your quality system
+       <input type="text" id="o-hash" inputmode="text" autocomplete="off" spellcheck="false" placeholder="64 characters, SHA-256">
+       <small>Without it, the AI use gate stays closed for GMP data.</small>
+      </label>
+      <label>AI about to be connected
+       <select id="o-family">
+        <option value="">Not asked</option>
+        <option value="rule_based">Rule-based</option>
+        <option value="statistical_classical">Classical statistics</option>
+        <option value="ml_classical">Classical machine learning</option>
+        <option value="deep_learning_vision">Deep learning, images</option>
+        <option value="deep_learning_sequence">Deep learning, sequences</option>
+        <option value="probabilistic_bayesian">Probabilistic or Bayesian</option>
+        <option value="online_learning">Online learning</option>
+        <option value="generative_llm">Large language model (LLM)</option>
+        <option value="generative_media">Generative images or media</option>
+       </select>
+      </label>
+      <label>Where that AI runs
+       <select id="o-hosting">
+        <option value="">Not asked</option>
+        <option value="inside_control">Inside our control (own servers)</option>
+        <option value="external_service">External service (cloud provider)</option>
+       </select>
+      </label>
+      <label class="chk"><input type="checkbox" id="o-strict"> Strict: count warnings as failures</label>
+     </div>
+    </section>
+
+    <section class="sec step" id="s3" hidden><div class="sec-h"><span class="sec-n">3</span><h2>Run the check</h2></div><p class="sec-p"><b>Purpose</b><span>Starts the 96 LUSMID checks. This usually takes 10 to 30 seconds.</span></p>
+     <div class="sec-b btns">
+      <button type="button" class="btn pri start" id="go" disabled><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span id="go-t">Start the check</span></button>
+      <button type="button" class="btn" id="stop" hidden><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg></span>Stop the check</button>
+      <button type="button" class="btn" id="restart"><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg></span>Start over</button>
+      <span class="tip">Runs inside this browser tab.</span>
+     </div>
+    </section>
+   </div>
+  </div>
+ </section>
+
+ <!-- ===== QMS import (set-up, then result) ===== -->
+ <section class="view" id="v-qms" data-title="QMS import" hidden>
+  <div class="page-h">
+   <div class="page-t"><div class="h"><h1 id="h-qms" tabindex="-1">QMS import</h1><button type="button" class="info" aria-expanded="false" aria-controls="i-qms" aria-label="About this page">i</button></div>
+    <p class="lead" id="q-lead">Turn the document list from your eQMS into the QMS index that LUSMID uses to find evidence. No connection to your eQMS is needed.</p></div>
+   <div class="fkeys" id="q-keys" hidden>
+    <button type="button" class="fk pri" id="q-use"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Use in check</button>
+    <button type="button" class="fk" id="q-dl-csv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Index CSV</button>
+    <button type="button" class="fk" id="q-dl-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Meta JSON</button>
+    <button type="button" class="fk" id="q-dl-map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Save mapping</button>
+    <button type="button" class="fk" id="q-back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1M15 4v4M9 10v4M17 16v4"/></svg>Back to set-up</button>
+   </div>
+  </div>
+  <div class="info-box" id="i-qms" hidden><p>Any eQMS works: export the controlled-documents list report to Excel or CSV, choose it here, confirm the columns and convert. No connection to your eQMS and no password are needed, and the file is not uploaded. The same mapping gives the same result every time; save it as a mapping file for next month's export. The command line does the same: <code>lusmid qms-import</code>.</p></div>
+
+  <section class="sec step" id="q-s1"><div class="sec-h"><span class="sec-n">1</span><h2>Select the eQMS export</h2></div><p class="sec-p"><b>Purpose</b><span>Loads the controlled-documents list. It needs at least document number, version and status.</span></p>
+   <div class="sec-b">
+    <div class="btns">
+     <label class="btn pri file"><input type="file" id="q-file" accept=".csv,.xlsx,.xlsm,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" disabled><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V9M7 14l5-5 5 5M5 4h14"/></svg></span>Choose export file</label>
+     <label class="btn file"><input type="file" id="q-prof" accept=".json,application/json" disabled><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></span>Use a saved mapping file</label>
+     <button type="button" class="btn" id="q-sample" disabled><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></span>Try the sample export</button>
+    </div>
+    <p class="picked" id="q-picked" role="status" aria-live="polite" hidden></p>
+   </div>
+  </section>
+
+  <section class="sec step" id="q-s2" hidden><div class="sec-h"><span class="sec-n">2</span><h2>Map the columns</h2></div><p class="sec-p"><b>Purpose</b><span>Matches the columns in your export to the LUSMID fields.</span></p>
+   <div class="fgrid">
+    <p class="tip full" id="q-found"></p>
+    <label id="q-sheet-l" hidden>Excel sheet<select id="q-sheet"></select></label>
+    <label>Row with the column names<input type="number" id="q-hrow" min="1" step="1"></label>
+    <label>ID of your eQMS in the index<input type="text" id="q-system" autocomplete="off" spellcheck="false" placeholder="eqms:QMS-01"><small>Use the same ID in every package.</small></label>
+    <label>Date order<select id="q-order"><option value="">Found from the data</option><option value="dmy">Day/month/year</option><option value="mdy">Month/day/year</option><option value="ymd">Year/month/day</option></select><small id="q-order-hint"></small></label>
+    <label>Time zone of times in the export<input type="text" id="q-off" autocomplete="off" spellcheck="false" placeholder="+00:00"><small>For example +00:00 or -05:00. Without it, approval times are cut to the date.</small></label>
+    <label>How pointer IDs are made<input type="text" id="q-tpl" autocomplete="off" spellcheck="false" value="{document_id}@{version}"><small>For example SOP-0042@3.0</small></label>
+    <label>Document number inside a longer value<input type="text" id="q-pid" autocomplete="off" spellcheck="false" placeholder="^(\S+)"><small>Advanced. Leave empty if the column holds only the number.</small></label>
+    <label>Version inside a longer value<input type="text" id="q-pver" autocomplete="off" spellcheck="false" placeholder="-(\d+)$"><small>Advanced. Leave empty if the column holds only the version.</small></label>
+   </div>
+   <div class="grid-wrap"><table class="grid q-map"><thead><tr><th scope="col">LUSMID field</th><th scope="col">Column in your export</th><th scope="col">First value</th></tr></thead><tbody id="q-map"></tbody></table></div>
+  </section>
+  <section class="sec step" id="q-s2w" hidden><div class="sec-h"><span class="sec-n">3</span><h2>Map the status words</h2></div><p class="sec-p"><b>Purpose</b><span>Sets which documents count as in force. Only effective and approved count.</span></p>
+   <div class="grid-wrap"><table class="grid q-words"><thead><tr><th scope="col">Word</th><th scope="col">Rows</th><th scope="col">Means in LUSMID</th><th scope="col">Leave out</th></tr></thead><tbody id="q-words"></tbody></table></div>
+  </section>
+  <section class="sec step" id="q-s2p" hidden><div class="sec-h"><span class="sec-n">4</span><h2>Preview of the export</h2></div><p class="sec-p"><b>Purpose</b><span>Shows the first rows, so you can check that they were read correctly.</span></p>
+   <div class="grid-wrap"><table class="grid q-sample"><thead id="q-shead"></thead><tbody id="q-sbody"></tbody></table></div>
+  </section>
+  <section class="sec step" id="q-s3" hidden><div class="sec-h"><span class="sec-n">5</span><h2>Export record</h2></div><p class="sec-p"><b>Purpose</b><span>Records when and by whom the eQMS report was run. Needed for Level 2 and above.</span></p>
+   <div class="fgrid">
+    <label>When the report was run<input type="datetime-local" id="q-at" step="60"></label>
+    <label>Who ran it<input type="text" id="q-by" autocomplete="off" spellcheck="false" placeholder="for example U-201"></label>
+    <label>Validation report: document number<input type="text" id="q-vdoc" autocomplete="off" spellcheck="false"><small>It must be in this export.</small></label>
+    <label>Validation report: version<input type="text" id="q-vver" autocomplete="off" spellcheck="false"></label>
+   </div>
+   <div class="t-run btns"><button type="button" class="btn pri start" id="q-go" disabled><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>Convert</button><span class="tip">You can skip this record for a first try.</span></div>
+  </section>
+
+  <div class="panel err" id="q-err" hidden></div>
+  <div class="stack" id="q-res" hidden>
+   <p class="sr" id="q-sum"></p>
+   <section class="sec"><div class="sec-h"><span class="sec-n">1</span><h2>Record details</h2></div><p class="sec-p"><b>Purpose</b><span>Identifies the record that this page is about.</span></p><div class="sec-b flush rec-wrap"><dl class="rec" id="q-rec"></dl></div></section>
+   <section class="sec"><div class="sec-h"><span class="sec-n">2</span><h2>Summary of results</h2></div><p class="sec-p"><b>Purpose</b><span>Gives the main results at a glance. The top line shows the status.</span></p><div class="sec-b flush rec-wrap"><div class="kpis" id="q-tiles"></div></div></section>
+   <section class="sec"><div class="sec-h"><span class="sec-n">3</span><h2>Warnings and remarks</h2><div class="sec-r"><button type="button" class="btn sa" id="q-words-go"><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V9M7 14l5-5 5 5M5 4h14"/></svg></span>Change status words</button></div></div><p class="sec-p"><b>Purpose</b><span>Lists points to check before you use this index.</span></p><ul class="msgs" id="q-msgs"></ul></section>
+   <section class="sec"><div class="sec-h"><span class="sec-n">4</span><h2>QMS index</h2><div class="sec-r"><button type="button" class="btn sa" id="q-dl-csv2"><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span>Export to CSV</button></div></div><p class="sec-p"><b>Purpose</b><span>Lists the documents that LUSMID will use to find evidence.</span></p>
+    <div class="grid-wrap tall"><table class="grid q-out"><thead><tr><th class="rn" scope="col">No.</th><th scope="col">Pointer ID</th><th scope="col">Title</th><th scope="col">Version</th><th scope="col">Status</th><th scope="col">Effective from</th></tr></thead><tbody id="q-out"></tbody></table></div>
+    <div class="sec-foot"><span id="q-shown"></span><button type="button" class="btn sa" id="q-more" hidden>Show all documents</button></div>
+   </section>
+   <section class="sec"><div class="sec-h"><span class="sec-n">5</span><h2>Conversion record</h2></div><p class="sec-p"><b>Purpose</b><span>Records the source file, mapping and tool version of this conversion.</span></p><div class="grid-wrap"><table class="grid"><thead><tr><th scope="col">Item</th><th scope="col">Value</th></tr></thead><tbody id="q-conv"></tbody></table></div></section>
+  </div>
+ </section>
+
+ <!-- ===== Review tools (one page, filled from the tool's description in lusmid.tools) ===== -->
+ <section class="view" id="v-tool" data-title="Review tool" hidden>
+  <div class="page-h">
+   <div class="page-t"><div class="h"><h1 id="h-tool" tabindex="-1">Review tool</h1><button type="button" class="info" aria-expanded="false" aria-controls="i-tool" aria-label="About this page">i</button></div>
+    <p class="lead" id="t-lead"></p></div>
+   <div class="fkeys" id="t-keys" hidden></div>
+  </div>
+  <div class="info-box" id="i-tool" hidden><p id="t-help"></p><p>A review aid beside the LUSMID checks: it never changes a package's level. Files are read in this browser tab and not uploaded. The command line does the same: <code id="t-cmd"></code>.</p></div>
+  <div class="panel wait" id="t-wait"><span class="spin" aria-hidden="true"></span><div><b>The checker is starting</b><p>The tool can be used when the status at the top right says Ready.</p></div></div>
+  <div class="t-verdict" id="t-verdict" hidden></div>
+  <nav class="goto" id="t-goto" aria-label="Go to section" hidden></nav>
+  <div class="stack" id="t-res" hidden>
+   <section class="sec num" id="t-s-rec"><div class="sec-h"><span class="sec-n"></span><h2>Record details</h2></div><p class="sec-p"><b>Purpose</b><span>Identifies the record that this page is about.</span></p><div class="sec-b flush rec-wrap"><dl class="rec" id="t-rec"></dl></div></section>
+   <section class="sec num" id="t-s-sum"><div class="sec-h"><span class="sec-n"></span><h2>Summary of results</h2></div><p class="sec-p"><b>Purpose</b><span>Gives the main results at a glance. The top line shows the status.</span></p><div class="sec-b flush rec-wrap"><div class="kpis" id="t-tiles"></div></div></section>
+   <div class="stack" id="t-sections"></div>
+  </div>
+  <section class="sec num step" id="t-body" hidden><div class="sec-h"><span class="sec-n"></span><h2 id="t-body-h">Files and settings</h2></div><p class="sec-p"><b>Purpose</b><span>Records the exact input and settings, so the review can be repeated.</span></p>
+   <div class="fgrid" id="t-inputs"></div>
+   <div id="t-optcard"><div class="fgrid" id="t-opts" style="padding-top:0"></div></div>
+   <div class="t-run btns"><button type="button" class="btn pri start" id="t-go" disabled><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg></span><span id="t-go-t">Run the review</span></button><button type="button" class="btn" id="t-sample" hidden><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></span>Try the sample files</button></div>
+  </section>
+  <div class="panel err" id="t-err" hidden></div>
+  <div class="stack" id="t-after" hidden>
+   <section class="sec num" id="t-s-files"><div class="sec-h"><span class="sec-n"></span><h2>Source files and fingerprints</h2></div><p class="sec-p"><b>Purpose</b><span>Identifies each file that was read by its SHA-256 fingerprint.</span></p><div class="grid-wrap"><table class="grid"><thead><tr><th scope="col">File</th><th scope="col">Size (bytes)</th><th scope="col">SHA-256</th></tr></thead><tbody id="t-files"></tbody></table></div></section>
+   <section class="sec num" id="t-s-notes"><div class="sec-h"><span class="sec-n"></span><h2>Remarks</h2></div><p class="sec-p"><b>Purpose</b><span>Gives method notes and limits for the reviewer.</span></p><ul class="rows" id="t-notes"></ul></section>
+   <section class="sec num" id="t-s-sign"><div class="sec-h"><span class="sec-n"></span><h2>Review and sign-off</h2></div><p class="sec-p"><b>Purpose</b><span>Records who reviewed this result and what was decided.</span></p><div id="t-sign-b"></div></section>
+   <p class="disc" id="t-disc"></p>
+  </div>
+ </section>
+
+ <!-- ===== Findings ===== -->
+ <section class="view" id="v-findings" data-title="Findings" hidden>
+  <div class="page-h">
+   <div class="page-t"><div class="h"><h1 id="h-findings" tabindex="-1">Findings</h1><button type="button" class="info" aria-expanded="false" aria-controls="i-findings" aria-label="About this page">i</button></div>
+    <p class="lead">What needs action, worst first.</p></div>
+   <div class="fkeys">
+    <button type="button" class="fk pri" id="f-again"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>Check again</button>
+    <a class="fk" href="#/register"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M4 14h16M9 4v16"/></svg>Open register</a>
+    <button type="button" class="fk" id="f-csv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Export CSV</button>
+    <button type="button" class="fk pp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5v-6h14v6h-2M7 14h10v6H7z"/></svg>Print</button>
+   </div>
+  </div>
+  <div class="info-box" id="i-findings" hidden><p>Failed checks first, then warnings, then checks that are waiting for more information. Each finding names the file and the requirement number in the LUSMID standard. Fix the failed items first, then check the package again.</p></div>
+  <section class="sec"><div class="sec-h"><span class="sec-n">1</span><h2>Record details</h2></div><p class="sec-p"><b>Purpose</b><span>Identifies the record that this page is about.</span></p><div class="sec-b flush rec-wrap"><dl class="rec" id="f-rec"></dl></div></section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">2</span><h2>Open findings</h2><div class="sec-r"><div class="seg" id="f-seg" role="group" aria-label="Show"></div></div></div><p class="sec-p"><b>Purpose</b><span>Lists each check that needs action, with the reason and the action required.</span></p><div id="r-fix"></div></section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">3</span><h2>Observations for information</h2><div class="sec-r"><span class="note">No action needed for the level</span></div></div><p class="sec-p"><b>Purpose</b><span>Lists points a reviewer should know. They do not block a level.</span></p><div id="f-obs"></div></section>
+ </section>
+
+ <!-- ===== Checks register ===== -->
+ <section class="view" id="v-register" data-title="Checks register" hidden>
+  <div class="page-h">
+   <div class="page-t"><div class="h"><h1 id="h-register" tabindex="-1">Checks register</h1><button type="button" class="info" aria-expanded="false" aria-controls="i-register" aria-label="About this page">i</button></div>
+    <p class="lead" id="r-lead">All LUSMID checks for this package.</p></div>
+   <div class="fkeys">
+    <button type="button" class="fk" id="r-csv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Export CSV</button>
+    <button type="button" class="fk pp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5v-6h14v6h-2M7 14h10v6H7z"/></svg>Print</button>
+    <a class="fk" href="#/findings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 16H3zM12 10v4M12 17h.01"/></svg>Open findings</a>
+   </div>
+  </div>
+  <div class="info-box" id="i-register" hidden><p>Filter by status or level, or search an ID, title or finding. Select a row to see its findings. Export CSV saves the rows you see. "Not run" means the check is above the claimed level or out of scope.</p></div>
+  <section class="sec"><div class="sec-h"><span class="sec-n">1</span><h2>Record details</h2></div><p class="sec-p"><b>Purpose</b><span>Identifies the record that this page is about.</span></p><div class="sec-b flush rec-wrap"><dl class="rec" id="r-rec"></dl></div></section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">2</span><h2>Summary of results</h2></div><p class="sec-p"><b>Purpose</b><span>Gives the main results at a glance. The top line shows the status.</span></p><div class="sec-b flush rec-wrap"><div class="kpis" id="r-tiles"></div></div></section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">3</span><h2>List of checks</h2></div><p class="sec-p"><b>Purpose</b><span>Lists every check with its status. Use the filters to narrow the list.</span></p>
+   <div class="toolbar">
+    <label>Status <select id="r-st"></select></label>
+    <label>Level <select id="r-lv"><option value="">All levels</option><option value="1">Level 1</option><option value="2">Level 2</option><option value="3">Level 3</option><option value="3+C">Level 3+C</option></select></label>
+    <label class="search">Search<input type="search" id="r-q" placeholder="ID, title or finding"></label>
+    <button type="button" class="btn sa" id="r-clear"><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Clear</button>
+   </div>
+   <div class="grid-wrap">
+    <table class="grid" id="t-all">
+     <thead><tr><th class="rn" scope="col">No.</th><th scope="col">ID</th><th scope="col">Status</th><th scope="col">Check</th><th scope="col">Level</th><th scope="col">Findings</th></tr></thead>
+     <tbody id="r-all"></tbody>
+    </table>
+   </div>
+   <div class="sec-foot"><span id="r-count" role="status"></span><div class="pager" id="r-pages"></div></div>
+  </section>
+ </section>
+
+ <!-- ===== AI use gate ===== -->
+ <section class="view" id="v-gate" data-title="AI use gate" hidden>
+  <div class="page-h">
+   <div class="page-t"><div class="h"><h1 id="h-gate" tabindex="-1">AI use gate</h1><button type="button" class="info" aria-expanded="false" aria-controls="i-gate" aria-label="About this page">i</button></div>
+    <p class="lead">Says whether a LUSMID rule blocks connecting AI to this data. It is not an approval.</p></div>
+   <div class="fkeys">
+    <button type="button" class="fk pri" id="g-fp" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add fingerprint</button>
+    <button type="button" class="fk" id="g-again"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>Check again</button>
+    <button type="button" class="fk pp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5v-6h14v6h-2M7 14h10v6H7z"/></svg>Print</button>
+   </div>
+  </div>
+  <div class="info-box" id="i-gate" hidden><p>The same decision as the command-line <code>lusmid gate</code>. It only says whether a LUSMID rule blocks connecting AI to this data. Even when nothing blocks it, it is not an approval.</p></div>
+  <div class="gate-big" id="g-band"></div>
+  <section class="sec"><div class="sec-h"><span class="sec-n">1</span><h2>Record details</h2></div><p class="sec-p"><b>Purpose</b><span>Identifies the record that this page is about.</span></p><div class="sec-b flush rec-wrap"><dl class="rec" id="g-rec"></dl></div></section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">2</span><h2 id="g-reasons-h">Reasons for closure</h2></div><p class="sec-p"><b>Purpose</b><span>Lists every rule that blocks AI use. All must be solved.</span></p><div id="g-reasons"></div></section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">3</span><h2>Gate conditions</h2></div><p class="sec-p"><b>Purpose</b><span>Shows each condition the gate looked at and its result.</span></p><div id="g-cond"></div></section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">4</span><h2>Package fingerprint</h2></div><p class="sec-p"><b>Purpose</b><span>Identifies this exact set of files. If any file changes, the code changes.</span></p><div class="sec-b" id="g-fpb"></div></section>
+ </section>
+
+ <!-- ===== Evidence ===== -->
+ <section class="view" id="v-evidence" data-title="Evidence" hidden>
+  <div class="page-h">
+   <div class="page-t"><div class="h"><h1 id="h-evidence" tabindex="-1">Evidence</h1><button type="button" class="info" aria-expanded="false" aria-controls="i-evidence" aria-label="About this page">i</button></div>
+    <p class="lead">References from the package to records in your quality system.</p></div>
+   <div class="fkeys">
+    <button type="button" class="fk" id="e-idx"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Change index</button>
+    <button type="button" class="fk" id="e-csv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Export CSV</button>
+    <button type="button" class="fk pp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5v-6h14v6h-2M7 14h10v6H7z"/></svg>Print</button>
+   </div>
+  </div>
+  <div class="info-box" id="i-evidence" hidden><p><b>Resolved</b> = found in the QMS index you gave. <b>Found, details differ</b> or <b>Not found</b> = check the record in your quality system. <b>Format only</b> or <b>Attested</b> = written correctly, but not looked up.</p></div>
+  <section class="sec"><div class="sec-h"><span class="sec-n">1</span><h2>Record details</h2></div><p class="sec-p"><b>Purpose</b><span>Identifies the record that this page is about.</span></p><div class="sec-b flush rec-wrap"><dl class="rec" id="e-rec"></dl></div></section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">2</span><h2>Summary of results</h2></div><p class="sec-p"><b>Purpose</b><span>Gives the main results at a glance. The top line shows the status.</span></p><div class="sec-b flush rec-wrap"><div class="kpis" id="ev-sum"></div></div></section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">3</span><h2>Evidence by record type</h2></div><p class="sec-p"><b>Purpose</b><span>Counts the evidence pointers for each type of QMS record.</span></p><div class="grid-wrap"><table class="grid"><thead><tr><th scope="col">Record type</th><th scope="col">Pointers</th></tr></thead><tbody id="e-kinds"></tbody></table></div></section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">4</span><h2>Evidence pointer list</h2><div class="sec-r"><button type="button" class="btn sa" id="e-csv2"><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span>Export to CSV</button></div></div><p class="sec-p"><b>Purpose</b><span>Lists each pointer, its status and where the package cites it.</span></p>
+   <div class="grid-wrap">
+    <table class="grid" id="t-ptr">
+     <thead><tr><th class="rn" scope="col">No.</th><th scope="col">Pointer</th><th scope="col">Record type</th><th scope="col">Status</th><th scope="col">Cited in</th></tr></thead>
+     <tbody id="r-ptr"></tbody>
+    </table>
+   </div>
+   <div class="sec-foot"><span id="e-count"></span><button type="button" class="btn sa" id="e-more" hidden><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Show the next 20</button></div>
+  </section>
+ </section>
+
+ <!-- ===== Draft ===== -->
+ <section class="view" id="v-draft" data-title="Draft: fill in" hidden>
+  <div class="page-h">
+   <div class="page-t"><div class="h"><h1 id="h-draft" tabindex="-1">Draft: fill in</h1></div>
+    <p class="lead">The checker made a first draft package from your Excel or CSV file. A person must complete it.</p></div>
+   <div class="fkeys">
+    <button type="button" class="fk pri" id="a-zip2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg>Draft ZIP</button>
+    <a class="fk" href="#/dashboard"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z"/></svg>Draft results</a>
+    <button type="button" class="fk pp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5v-6h14v6h-2M7 14h10v6H7z"/></svg>Print</button>
+   </div>
+  </div>
+  <section class="sec"><div class="sec-h"><span class="sec-n">1</span><h2>Items to complete</h2><div class="sec-r"><button type="button" class="btn sa" id="dr-csv"><span class="ib"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span>Export to CSV</button></div></div><p class="sec-p"><b>Purpose</b><span>Lists what a person must fill in or check before the package can pass.</span></p>
+   <div class="grid-wrap"><table class="grid"><thead><tr><th class="rn" scope="col">No.</th><th scope="col">File</th><th scope="col">What to fill in or check</th><th scope="col">Check</th><th scope="col">Status</th></tr></thead><tbody id="r-notes"></tbody></table></div>
+  </section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">2</span><h2>How to complete the draft</h2></div><p class="sec-p"><b>Purpose</b><span>Gives the steps from draft to a full check.</span></p>
+   <ol class="nlist"><li>Download the draft ZIP and unzip it.</li><li>Fill in the items in the list above, in the files named there.</li><li>Ask a second person to read the completed text.</li><li>Open New check, choose A LUSMID package and select the completed folder.</li></ol>
+  </section>
+ </section>
+
+ <!-- ===== Checker notes ===== -->
+ <section class="view" id="v-notes" data-title="Checker notes" hidden>
+  <div class="page-h">
+   <div class="page-t"><div class="h"><h1 id="h-notes" tabindex="-1">Checker notes</h1></div><p class="lead">Statements LUSMID wrote about how this check was run.</p></div>
+   <div class="fkeys"><button type="button" class="fk pp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5v-6h14v6h-2M7 14h10v6H7z"/></svg>Print</button></div>
+  </div>
+  <section class="sec"><div class="sec-h"><span class="sec-n">1</span><h2>Record details</h2></div><p class="sec-p"><b>Purpose</b><span>Identifies the record that this page is about.</span></p><div class="sec-b flush rec-wrap"><dl class="rec" id="n-rec"></dl></div></section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">2</span><h2>Statements</h2></div><p class="sec-p"><b>Purpose</b><span>Gives the formal statements for this version of LUSMID.</span></p><ul class="rows" id="r-stmts"></ul></section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">3</span><h2>Level notes</h2></div><p class="sec-p"><b>Purpose</b><span>Explains checks that were limited or not run.</span></p><ul class="rows" id="r-lnotes"></ul></section>
+  <section class="sec"><div class="sec-h"><span class="sec-n">4</span><h2>Scope and limits of this result</h2></div><p class="sec-p"><b>Purpose</b><span>States what this self-check does and does not confirm.</span></p><div class="sec-b"><p id="n-disc"></p></div></section>
+ </section>
+
+ <!-- ===== User guide ===== -->
+ <section class="view" id="v-guide" data-title="User guide" hidden>
+  <div class="page-h">
+   <div class="page-t"><div class="h"><h1 id="h-guide" tabindex="-1">User guide</h1></div></div>
+   <div class="fkeys">
+    <button type="button" class="fk" id="g-pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Save PDF</button>
+    <button type="button" class="fk" id="g-print"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5v-6h14v6h-2M7 14h10v6H7z"/></svg>Print</button>
+   </div>
+  </div>
+  <div class="split guide" id="guide">
+  <div class="sidecol toc-box">
+   <nav class="sec toc" aria-label="Guide contents"><div class="sec-h"><h2>Contents</h2></div>
+   <ol>
+    <li><a href="#g1">What this checker does</a></li>
+    <li><a href="#g2">What you need</a></li>
+    <li><a href="#g3">Your first check, step by step</a></li>
+    <li><a href="#g4">Reading the results</a></li>
+    <li><a href="#g5">Status words and colours</a></li>
+    <li><a href="#g6">The three levels</a></li>
+    <li><a href="#g7">The AI use gate</a></li>
+    <li><a href="#g8">Fixing problems</a></li>
+    <li><a href="#g9">Starting from Excel or CSV</a></li>
+    <li><a href="#g10">Additional QA information</a></li>
+    <li><a href="#g11">Saving the report as a PDF</a></li>
+    <li><a href="#g12">Privacy</a></li>
+    <li><a href="#g13">Words used on this page</a></li>
+    <li><a href="#g14">Making the QMS index from your eQMS</a></li>
+    <li><a href="#g15">Review tools</a></li>
+    <li><a href="#help">Questions and answers</a></li>
+   </ol>
+   </nav>
+  </div>
+
+  <div class="sec doc">
+   <section id="g1">
+    <h2>1. What this checker does</h2>
+    <p>Before a company uses its data with AI, someone must be sure the data is described, traceable and backed by evidence. <b>LUSMID</b> is a free, open standard from Priya Life Science that writes these expectations down as 96 checks. This page runs those checks for you.</p>
+    <p>You give it a <b>data package</b> (a folder of data files with a description file) or a spreadsheet. It tells you, in plain words, what is fine, what is missing, and whether a rule blocks connecting AI to the data. It also gives you a report you can file.</p>
+    <p class="chk-note">The checker is a self-check. It does not approve anything, and passing it is not evidence of compliance. A qualified person in your company still decides.</p>
+   </section>
+
+   <section id="g2">
+    <h2>2. What you need</h2>
+    <ul class="chk-ticks">
+     <li>A Windows, Mac or Linux computer with a current Chrome, Edge, Firefox or Safari. Nothing to install, no account.</li>
+     <li><b>One</b> of these:
+      <ul>
+       <li>a <b>LUSMID package</b>: a folder that contains a file called <code>datapackage.json</code>, or a ZIP of that folder;</li>
+       <li>an <b>Excel workbook</b> (<code>.xlsx</code>), a <b>CSV</b> or a <b>Parquet</b> file: the checker turns it into a first draft package;</li>
+       <li>nothing at all: use <b>The example</b> to see how it works with made-up data.</li>
+      </ul>
+     </li>
+     <li>Optional, for QA reviewers: the QMS index export from your quality system and the package fingerprint you recorded. See <a href="#g10">Additional QA information</a>.</li>
+    </ul>
+   </section>
+
+   <section id="g3">
+    <h2>3. Your first check, step by step</h2>
+    <p>The <b>Steps</b> list on <b>New check</b> shows where you are.</p>
+    <ol class="chk-steplist">
+     <li><b>Select what to check.</b> Click one of the three boxes. The selected box gets a black border. First time? Choose <b>The example</b>.</li>
+     <li><b>Add files.</b> Press <b>Choose folder</b> or <b>Choose ZIP file</b> (for a package), or <b>Choose Excel or CSV file</b>. You can also drag a folder or ZIP onto the dashed box. A line with a tick confirms what you chose, for example "Ready to check: folder batch_records (12 files)". For the example there is nothing to add.</li>
+     <li><b>Run the check.</b> Press <b>Start the check</b>. The status at the top right shows progress. It usually takes 10 to 30 seconds; the first check after opening the page takes a little longer while the checker starts. To end a long check early, press <b>Stop the check</b>; the checker starts again and your files stay chosen.</li>
+     <li><b>Review the results.</b> The dashboard opens by itself. Start with the section <b>Result and required actions</b>.</li>
+    </ol>
+    <p>To check something else, press <b>New check</b> in the side menu or at the top of the dashboard.</p>
+   </section>
+
+   <section id="g4">
+    <h2>4. Reading the results</h2>
+    <p>The <b>Dashboard</b> opens after every check. Its sections are numbered like a batch record. Read it from the top down; you can stop as soon as you know what to do.</p>
+    <dl class="chk-deflist">
+     <dt>Record details</dt><dd>Which package was checked: name, version, record class, the level it claims and the level confirmed, when it was checked and the Report ID.</dd>
+     <dt>Result and required actions</dt><dd>One sentence that says whether the package is ready, and the <b>Required actions</b> in order, each with a key that opens the right page.</dd>
+     <dt>Level reached</dt><dd>One line per level with the checks passed and Met, Not met or Not claimed.</dd>
+     <dt>Summary of results</dt><dd>Five numbers: the <b>level confirmed</b>, the <b>AI use gate</b> (Closed, Not cleared or No block), <b>checks passed</b> out of those in scope, how many things <b>need attention</b>, and how many <b>evidence pointers</b> were resolved.</dd>
+     <dt>Checks by level and status</dt><dd>The checks split by level (rows) and status (columns). Select a number to open exactly those checks in the <b>Checks register</b>.</dd>
+     <dt>Findings</dt><dd>What needs action, worst first. Each finding names the requirement, the LUSMID reference (for example R6-14), the file, what was observed, its effect and the action required.</dd>
+     <dt>Review and sign-off</dt><dd>Fields for the reviewer's ID, role, date, decision and remarks. They go into the PDF report.</dd>
+     <dt>Checks register</dt><dd>Every check in one table. Filter by <b>Status</b> or <b>Level</b>, or type in the search box. Select a row to see its findings. <b>Export CSV</b> saves the rows you see as a file that opens in Excel.</dd>
+     <dt>Evidence</dt><dd>References in the package to records in your quality system, such as an approval or an audit trail export. "Resolved" means the checker found the record in the QMS index you gave.</dd>
+     <dt>Checker notes</dt><dd>Statements about how the check was run, for example which parts were not looked at, and the scope and limits of the result.</dd>
+    </dl>
+   </section>
+
+   <section id="g5">
+    <h2>5. Status words and colours</h2>
+    <dl class="chk-key">
+     <div><dt><span class="st pass">Passed</span></dt><dd>The check ran and found nothing wrong.</dd></div>
+     <div><dt><span class="st fail">Failed</span></dt><dd>Something required is missing or wrong. The level cannot be confirmed until it is fixed.</dd></div>
+     <div><dt><span class="st warn">Warning</span></dt><dd>Allowed, but a reviewer should look at it. In strict mode a warning counts as a failure.</dd></div>
+     <div><dt><span class="st open">Waiting for input</span></dt><dd>The check applies, but needs more information first, such as the QMS index or a release check.</dd></div>
+     <div><dt><span class="st advisory">For information</span></dt><dd>Shown so a reviewer sees it. It never blocks a level.</dd></div>
+     <div><dt><span class="st na">Not applicable</span></dt><dd>The check does not apply here, and the package says why.</dd></div>
+     <div><dt><span class="st notrun">Not run</span></dt><dd>Out of scope for this package, or above the level it claims.</dd></div>
+    </dl>
+    <p>Colours: <b>green</b> = OK, <b>black</b> = failed or closed, <b>amber</b> = warning or not met yet, a <b>dashed</b> edge = waiting for input. The words always say the same as the colour, so you never need to rely on colour alone. Only keys you can press are raised and have rounded corners; underlined text opens a page or a section.</p>
+   </section>
+
+   <section id="g6">
+    <h2>6. The three levels</h2>
+    <dl class="chk-deflist">
+     <dt>Level 1: Described</dt><dd>The data is explained: what each file and column means, units, who made it, and what it must not be used for.</dd>
+     <dt>Level 2: Traceable</dt><dd>You can see where the data came from and who changed it, with links to records in the quality system.</dd>
+     <dt>Level 3: Evidence-ready</dt><dd>A planned AI use is declared, with the evidence a reviewer needs. In this version of LUSMID, Level 3 is provisional, so the checker confirms at most Level 2.</dd>
+     <dt>Level 3+C</dt><dd>Level 3 plus sealed custody of the test data. Only checked when the package claims it.</dd>
+    </dl>
+    <p>A package declares which level it claims. The checker confirms the highest level whose checks all pass.</p>
+   </section>
+
+   <section id="g7">
+    <h2>7. The AI use gate</h2>
+    <p>The gate answers one question: <b>does any LUSMID rule block connecting AI to this data?</b></p>
+    <ul class="chk-ticks">
+     <li><b>Closed</b>: at least one rule blocks it. The reasons are listed with their rule numbers. Do not connect AI until each is solved.</li>
+     <li><b>Not cleared</b>: the package does not declare any AI use, so nothing can be cleared. A new draft is always "Not cleared"; this is expected.</li>
+     <li><b>No block</b>: no blocking rule was found. <b>This is not an approval.</b> Read any warnings, and follow your company's own approval process.</li>
+    </ul>
+    <p>A common reason for "Closed" is that the run did not compare the package with the fingerprint kept in your quality system. Press <b>Add fingerprint</b>, or give it under <a href="#g10">Additional QA information</a>, then check again.</p>
+   </section>
+
+   <section id="g8">
+    <h2>8. Fixing problems</h2>
+    <ol class="chk-steplist">
+     <li>Open <b>Findings</b>. Work from the top: failed checks first.</li>
+     <li>Each finding names the file and what is wrong. The code at the start, such as <code>P1-CARD-01</code>, is the check; the LUSMID reference, such as <code>R6-14</code>, is the requirement in the LUSMID standard if you need the full wording.</li>
+     <li>Fix the package on your computer, in the folder itself.</li>
+     <li>Press <b>Check again</b>, or <b>New check</b> and check the folder again.</li>
+     <li>When nothing fails, ask a reviewer to read the warnings, fill in <b>Review and sign-off</b>, then save the PDF report for your records.</li>
+    </ol>
+    <p>Items marked <b>Waiting for input</b> usually need the QMS index or a release check. Add the QMS index under Additional QA information; the release check runs only in the command-line tool, after QA release.</p>
+   </section>
+
+   <section id="g9">
+    <h2>9. Starting from Excel or CSV</h2>
+    <ol class="chk-steplist">
+     <li>In step 1, choose <b>An Excel or CSV file</b>.</li>
+     <li>In step 2, press <b>Choose Excel or CSV file</b> and pick your file. You can pick several files at once.</li>
+     <li>Press <b>Start the check</b>. Each Excel sheet that has data becomes one table; empty sheets are skipped.</li>
+     <li>Press <b>Draft ZIP</b>. Unzip it, then fill in the items listed on the <b>Draft: fill in</b> page, mainly the <code>README.md</code> data card and the descriptions in <code>datapackage.json</code>.</li>
+     <li>Check the completed folder with <b>A LUSMID package</b>.</li>
+    </ol>
+    <p><b>Prepare the spreadsheet first:</b> column names in the first row; one table per sheet; no merged cells, totals rows or blank title rows above the table; dates in date cells. Formulas are read as the values Excel last saved. Old <code>.xls</code> files must be saved as <code>.xlsx</code> or CSV first.</p>
+   </section>
+
+   <section id="g10">
+    <h2>10. Additional QA information</h2>
+    <p>This section of <b>New check</b> is optional. Leave it empty if you are not sure; the check still works.</p>
+    <dl class="chk-deflist">
+     <dt>Level to check</dt><dd>Checks against a level you choose instead of the level the package claims. Useful to see how close a package is to the next level.</dd>
+     <dt>QMS index from your quality system</dt><dd>The list of records exported from your quality management system (a CSV and its <code>.meta.json</code> file; choose both together). The checker uses it to confirm that approvals and other evidence the package points to really exist.</dd>
+     <dt>Package fingerprint kept in your quality system</dt><dd>Paste the 64-character code you recorded when the package was released. The checker compares it with the files; if they differ, the package has changed.</dd>
+     <dt>AI about to be connected, and where it runs</dt><dd>Choose both, or neither. The gate then also checks that this AI matches the AI use the package declares.</dd>
+     <dt>Strict</dt><dd>Counts warnings as failures. Use it when your procedure says no warnings may remain.</dd>
+    </dl>
+   </section>
+
+   <section id="g11">
+    <h2>11. Saving the report as a PDF</h2>
+    <ol class="chk-steplist">
+     <li>Fill in <b>Review and sign-off</b> at the end of the dashboard, if you review the result now. Your entries go into the PDF.</li>
+     <li>Press <b>Save PDF report</b> at the top right of the screen.</li>
+     <li>The print window shows the <b>LUSMID self-check report</b>: package details, the result, all checks with their findings, the AI gate, the evidence links, a list of <b>files checked</b> with the SHA-256 fingerprint of each file, and the <b>review and sign-off</b> box.</li>
+     <li>Under <b>Destination</b> (Chrome, Edge) choose <b>Save as PDF</b>, then press <b>Save</b>. On a Mac, use the <b>PDF</b> button at the bottom of the print window.</li>
+     <li>Sign the PDF under your own procedure and file it with your quality records. The sign-off fields on this page are not an electronic signature.</li>
+    </ol>
+    <p><b>Data file</b> saves <code>conformance_report.json</code>, the machine-readable result of <code>lusmid validate</code> that other systems can read. Keep it with the PDF if your procedure asks for the original output. The PDF shows a <b>Report ID</b>: the SHA-256 fingerprint of that data file, so a reviewer can confirm the PDF and the data file belong together. The AI use gate on this page and in the PDF is the stricter <code>lusmid gate</code> decision (for GMP data it needs the fingerprint), so the gate entry inside the data file can differ from it. For a draft package the data file is the Level 1 check of the draft.</p>
+   </section>
+
+   <section id="g12">
+    <h2>12. Privacy</h2>
+    <p>The checker runs inside this browser tab on your computer. Your files are <b>not uploaded</b> to Priya Life Science or anyone else, and nothing is stored after you close the tab. The page only downloads the checker itself from this website. You can confirm this yourself: after the page says "Ready", disconnect from the internet and check your package or spreadsheet; it still works. (Parquet files and the built-in example need the connection, because those parts load only when used.)</p>
+   </section>
+
+   <section id="g13">
+    <h2>13. Words used on this page</h2>
+    <dl class="chk-deflist">
+     <dt>Package</dt><dd>A folder of data files plus a description file (<code>datapackage.json</code>) and a data card (<code>README.md</code>).</dd>
+     <dt>Check</dt><dd>One rule of the LUSMID standard, tested automatically. There are 96.</dd>
+     <dt>Finding</dt><dd>One thing a check noticed, with where it was found. E = error, W = warning, A = for information.</dd>
+     <dt>Draft package</dt><dd>A package the checker writes from your spreadsheet. A person must complete it.</dd>
+     <dt>QMS</dt><dd>Quality management system: the software where your company keeps approved documents and records.</dd>
+     <dt>Evidence pointer</dt><dd>A reference in the package to a record in the QMS, such as an approval.</dd>
+     <dt>Fingerprint</dt><dd>A 64-character code calculated from every file in the package. Any change to any file gives a different code.</dd>
+     <dt>AI use gate</dt><dd>The part of the check that says whether a rule blocks connecting AI to the data.</dd>
+     <dt>LUSMID reference</dt><dd>A code such as R6-14 that points to the exact sentence in the LUSMID standard.</dd>
+    </dl>
+   </section>
+   <section id="g14">
+    <h2>14. Making the QMS index from your eQMS</h2>
+    <p>For GMP records, LUSMID looks up the package's evidence (scope decision, validation reports, change controls, SOPs) in a <b>QMS index</b>: a list of your controlled documents. The <b>QMS import</b> page makes that index from the document list your eQMS already exports. It works with any eQMS, because it only reads the exported file: no connection, no password, nothing uploaded.</p>
+    <ol class="chk-steplist">
+     <li>In your eQMS, run the controlled-documents list report and export it to Excel (<code>.xlsx</code>) or CSV. Include at least the document number, version (or revision) and status; add effective, end and approval dates if you can.</li>
+     <li>Open <b>QMS import</b> and press <b>Choose export file</b>. Title rows above the column names are skipped by themselves.</li>
+     <li>Check the table <b>LUSMID field / Column in your export</b> under <b>Map the columns</b>. The checker suggests a column for each field from its name; change any that are wrong. The <b>First value</b> column shows what will be read.</li>
+     <li>Give the <b>ID of your eQMS</b> (for example <code>eqms:QMS-01</code>), the <b>date order</b> if your dates look like 03/04/2026, and the <b>time zone</b> of approval times.</li>
+     <li>Check <b>Map the status words</b>. Only <b>effective</b> and <b>approved</b> count as in force. A word the checker does not know is kept as written and never counts as in force until you choose its meaning. If your export has both "Approved" and "Effective" documents, "Approved" is read as approved but not yet effective.</li>
+     <li>For Level 2 and above, fill in <b>Export record</b>: when the report was run, who ran it, and the validation report that covers this export. That report must be listed in the same export.</li>
+     <li>Press <b>Convert</b>. If any row cannot be read with certainty (an unclear date, a missing number, the same document and version twice), <b>nothing is made</b> and the rows to fix are listed.</li>
+     <li>On the result page, read <b>Warnings and remarks</b>, then press <b>Use in check</b>, or download <b>Index CSV</b> and <b>Meta JSON</b>. Press <b>Save mapping</b>: next month, choose the new export and the same mapping file, and you get the same result.</li>
+    </ol>
+    <div class="chk-note"><p><b>Pointer IDs.</b> Each document gets the ID <code>document number@version</code>, for example <code>SOP-0042@3.0</code>. Use these IDs in the package's <code>evidence/refs.json</code>. If your eQMS keeps its own LUSMID reference field, choose it as <b>Pointer ID</b> instead.</p>
+    <p><b>Validation.</b> Your site validates the export once: your eQMS report, this tool version and your mapping file. The <code>.meta.json</code> file records the tool version and the fingerprints (SHA-256) of the export file and the mapping file, so the validation report can name them. Most eQMS exports have no SHA-256 of each document; a Veeva Vault "checksum" is MD5 and cannot be used as one.</p></div>
+   </section>
+   <section id="g15">
+    <h2>15. Review tools</h2>
+    <p>The side menu has five review tools next to the LUSMID checks. They help with jobs that GMP sites do by hand today. Each one reads the files you choose in this browser tab, suggests the columns to use, and gives a result page with numbered sections, a <b>Go to section</b> bar, a PDF report, a JSON file and a CSV export of every table. Every result lists the SHA-256 fingerprint of each file it read and has a review and sign-off section. The tools never change a package's level. They are review aids: they can miss problems and do not replace the review your procedures require.</p>
+    <dl class="chk-deflist">
+     <dt>Data move check</dt><dd>Compare the export before a transfer, migration or archive with the export after it. It lists missing, added and changed records, lost or emptied columns (often audit-trail or reviewer fields), and gives a fingerprint of each data set. The draft revision of EU GMP Annex 11 (July 2025) asks for this kind of evidence.</dd>
+     <dt>Audit trail review</dt><dd>Choose an audit-trail export from a LIMS, CDS, MES or eQMS. It flags entries for a closer look: changes or deletions without a reason, results changed after entry, reprocessing, changes after approval, admin or shared accounts, audit-trail or clock changes, and time problems. It gives a worksheet with a reviewer comment column.</dd>
+     <dt>AI test data check</dt><dd>Before an AI model is tested, compare the training and test files. It finds rows and IDs (batches, samples) that appear in both, subgroups too small for the confidence you need, generated rows and time-split problems. It follows the draft EU GMP Annex 22 (July 2025). A full Level 3 package is checked more deeply by the LUSMID checks themselves.</dd>
+     <dt>Partner exchange</dt><dd>For data sent between a sponsor and a contract manufacturer or lab. The sender makes a manifest that lists every file with its fingerprint; the receiver checks the files against it. The tool does not sign: record the manifest fingerprint in your quality agreement system, or sign the manifest with your own e-signature tool.</dd>
+     <dt>Qualification kit</dt><dd>Records exactly what is installed (with one installation fingerprint), runs the 31 Level 1 conformance cases that have known expected results, and lists the known limits. Use it when you install or update the tools and keep the report with your qualification records. It supports your own qualification; it is not a validation.</dd>
+    </dl>
+    <p>Each tool has a <b>Try the sample files</b> button with made-up data. The command line has the same tools: <code>lusmid reconcile</code>, <code>lusmid audit-review</code>, <code>lusmid testdata</code>, <code>lusmid exchange</code> and <code>lusmid qualify</code>.</p>
+   </section>
+
+   <section id="help" class="chk-help">
+    <h2>16. Questions and answers</h2>
+    <div class="chk-faq">
+     <details>
+      <summary>I have an Excel file. How do I use it?</summary>
+      <div class="a"><p>Choose <b>An Excel or CSV file</b> in step 1, pick your <code>.xlsx</code> file in step 2 and press <b>Start the check</b>. Full steps: <a href="#g9">Starting from Excel or CSV</a>.</p></div>
+     </details>
+     <details>
+      <summary>Is my data uploaded or stored anywhere?</summary>
+      <div class="a"><p>No. Everything runs in this browser tab on your computer. See <a href="#g12">Privacy</a>.</p></div>
+     </details>
+     <details>
+      <summary>It says "Not met". Is my package wrong?</summary>
+      <div class="a"><p>Not necessarily. It means the package reached a lower level than it claims. Often a check is only waiting for more information, such as the QMS index. <b>Result and required actions</b> and <b>Findings</b> say why.</p></div>
+     </details>
+     <details>
+      <summary>The AI gate is "Closed" but nothing failed. Why?</summary>
+      <div class="a"><p>The gate has its own rules. The most common reason is a missing package fingerprint from your quality system. The reasons are listed under <b>AI use gate</b>; see <a href="#g7">The AI use gate</a>.</p></div>
+     </details>
+     <details>
+      <summary>Can I sign the report?</summary>
+      <div class="a"><p>Fill in <b>Review and sign-off</b>; your entries go into the PDF report, which also has a signature field. Sign the PDF under your own procedure. The fields on this page are not an electronic signature, and the report is not an approval by Priya Life Science.</p></div>
+     </details>
+     <details>
+      <summary>The check stopped, or my file is very large</summary>
+      <div class="a"><p>Reload the page and try again. Very large packages can be too big for a browser tab: use the free command-line tool instead (<code>lusmid validate &lt;folder&gt;</code>), described in the <a href="/lusmid/guides">guides</a>.</p></div>
+     </details>
+     <details>
+      <summary>I still need help</summary>
+      <div class="a"><p>Write to us through the <a href="/contact">contact page</a>. Tell us what you chose in step 1 and the message you saw. Please do not send your data files.</p></div>
+     </details>
+    </div>
+   </section>
+  </div>
+  </div>
+ </section>
+
+ </main>
+</div>
+</div>
+<div class="print" id="print-report"></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+"Batch record list, old LIMS (fictional)"
+
+Batch,Product,Strength,Manufacture date,Yield %,QA status,Reviewed by
+FX-24001,Ibuxa 200,200 mg,2026-02-02,96.2,Released,U-101
+FX-24002,Paracetol 500,200 mg,2026-03-03,98.5,Released,U-102
+FX-24003,Paracetol 500,500 mg,2026-04-04,97.2,Released,U-103
+FX-24004,Paracetol 500,200 mg,2026-05-05,94.5,Released,U-104
+FX-24005,Ibuxa 200,200 mg,2026-06-06,95.3,Released,U-105
+FX-24006,Ibuxa 200,200 mg,2026-07-07,98.5,Released,U-106
+FX-24007,Paracetol 500,200 mg,2026-08-08,97.5,Released,U-100
+FX-24008,Paracetol 500,500 mg,2026-09-09,94.3,Released,U-101
+FX-24009,Paracetol 500,200 mg,2026-10-10,97.1,Released,U-102
+FX-24010,Paracetol 500,500 mg,2026-11-11,96.3,Released,U-103
+FX-24011,Paracetol 500,500 mg,2026-12-12,97.1,Released,U-104
+FX-24012,Paracetol 500,200 mg,2026-01-13,97.2,Released,U-105
+FX-24013,Paracetol 500,500 mg,2026-02-14,94.5,Released,U-106
+FX-24014,Paracetol 500,200 mg,2026-03-15,97.4,Released,U-100
+FX-24015,Ibuxa 200,500 mg,2026-04-16,98.3,Released,U-101
+FX-24016,Ibuxa 200,500 mg,2026-05-17,96.0,Released,U-102
+FX-24017,Paracetol 500,200 mg,2026-06-18,97.8,Released,U-103
+FX-24018,Paracetol 500,200 mg,2026-07-19,97.2,Released,U-104
+FX-24019,Ibuxa 200,500 mg,2026-08-20,98.0,Released,U-105
+FX-24020,Ibuxa 200,200 mg,2026-09-21,94.6,Released,U-106
+FX-24021,Ibuxa 200,200 mg,2026-10-22,98.2,Released,U-100
+FX-24022,Paracetol 500,500 mg,2026-11-23,96.3,Released,U-101
+FX-24023,Paracetol 500,500 mg,2026-12-24,95.9,Released,U-102
+FX-24024,Ibuxa 200,500 mg,2026-01-25,97.2,Released,U-103
+FX-24025,Ibuxa 200,200 mg,2026-02-26,98.6,Released,U-104
+FX-24026,Ibuxa 200,500 mg,2026-03-27,97.8,Released,U-105
+FX-24027,Paracetol 500,200 mg,2026-04-01,98.0,Released,U-106
+FX-24028,Ibuxa 200,500 mg,2026-05-02,95.6,Released,U-100
+FX-24029,Ibuxa 200,500 mg,2026-06-03,94.1,Released,U-101
+FX-24030,Ibuxa 200,500 mg,2026-07-04,94.9,Released,U-102
+FX-24031,Paracetol 500,500 mg,2026-08-05,94.3,Released,U-103
+FX-24032,Ibuxa 200,200 mg,2026-09-06,98.1,Released,U-104
+FX-24033,Ibuxa 200,500 mg,2026-10-07,99.0,Released,U-105
+FX-24034,Ibuxa 200,200 mg,2026-11-08,94.9,Released,U-106
+FX-24035,Ibuxa 200,500 mg,2026-12-09,98.9,Released,U-100
+FX-24036,Ibuxa 200,500 mg,2026-01-10,97.9,Released,U-101
+FX-24037,Ibuxa 200,500 mg,2026-02-11,99.3,Released,U-102
+FX-24038,Paracetol 500,200 mg,2026-03-12,95.0,Released,U-103
+FX-24039,Paracetol 500,200 mg,2026-04-13,94.1,Released,U-104
+FX-24040,Paracetol 500,500 mg,2026-05-14,95.6,Released,U-105

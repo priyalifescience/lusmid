@@ -1,0 +1,52 @@
+Controlled documents report
+Fictional example for the LUSMID checker. Made-up data.
+
+Doc No,Title,Revision,Status,Effective Date,Expiry Date,Approved On
+QA-SCOPE-0001,GMP scope decision for the AI data set,1,Effective,02-Jan-2026,,02-Jan-2026 10:00
+QA-CRIT-0001,Data criticality assessment,1,Effective,01-Jan-2026,,02-Jan-2026 11:00
+QA-RISK-0001,Data risk assessment,1,Effective,01-Jan-2026,,02-Jan-2026 11:30
+VAL-LIMS-0002,Computerised system validation report,2,Effective,01-Jan-2026,,
+VAL-MES-0001,Computerised system validation report,3,Effective,01-Jan-2026,,
+VAL-QMS-0001,Computerised system validation report,4,Effective,01-Jan-2026,,
+VAL-HIST-0001,Computerised system validation report,2,Effective,01-Jan-2026,,
+VAL-HIST-0003,Computerised system validation report,1,Effective,01-Jan-2026,,
+CC-2026-0412,Change control,1,Effective,01-Jan-2026,,
+SOP-DATA-0007,Standard operating procedure,2,Effective,01-Jan-2026,,
+IDMAP-PSEUDO-0001,Pseudonymisation key procedure,12,Effective,01-Jan-2026,,
+ATX-XFER-2026-12-08,Audit trail export record,1,Effective,01-Jan-2026,,
+SDV-2026-12-08,Source data verification record,1,Effective,01-Jan-2026,,
+DEV-2026-003,Deviation report,1,Effective,01-Jan-2026,,
+ATR-XFER-2026-12-08,Audit trail review record,1,Effective,01-Jan-2026,,
+SOP-ATR-LIMS,Audit trail review procedure,3,Effective,01-Jan-2026,,
+ATR-ROUTINE-LIMS-2026-04,Audit trail review record,1,Effective,01-Jan-2026,,
+ATX-COPY-LIMS,Audit trail export record,1,Effective,01-Jan-2026,,
+SOP-ATR-MES,Audit trail review procedure,3,Effective,01-Jan-2026,,
+ATR-ROUTINE-MES-2026-04,Audit trail review record,1,Effective,01-Jan-2026,,
+ATX-COPY-MES,Audit trail export record,1,Effective,01-Jan-2026,,
+SOP-ATR-QMS,Audit trail review procedure,3,Effective,01-Jan-2026,,
+ATR-ROUTINE-QMS-2026-04,Audit trail review record,1,Effective,01-Jan-2026,,
+ATX-COPY-QMS,Audit trail export record,1,Effective,01-Jan-2026,,
+SOP-ATR-HIST,Audit trail review procedure,3,Effective,01-Jan-2026,,
+ATR-ROUTINE-HIST-2026-04,Audit trail review record,1,Effective,01-Jan-2026,,
+ATX-COPY-HIST,Audit trail export record,1,Effective,01-Jan-2026,,
+QA-AI-CRIT-0001,AI use criticality assessment,1,Effective,01-Jan-2026,,30-Nov-2026 10:00
+QA-AI-RISK-0001,AI use risk assessment,1,Effective,01-Jan-2026,,30-Nov-2026 11:00
+AI-IU-0007,Intended use statement,1,Effective,01-Jan-2026,,01-Dec-2026 09:00
+AI-LAB-0003,Labelling instruction,1,Effective,01-Jan-2026,,08-Dec-2026 10:45
+SME-MEMO-0004,Subject matter expert memo,1,Effective,01-Jan-2026,,28-Nov-2026 15:00
+SOP-LAB-0002,Standard operating procedure,1,Effective,01-Jan-2026,,
+TRN-QC-2026,Training record,1,Effective,01-Jan-2026,,
+SYN-JUST-0001,Justification for generated data,1,Effective,01-Jan-2026,,20-Nov-2026 09:00
+SOP-HITL-0001,Standard operating procedure,1,Effective,01-Jan-2026,,
+VAL-DISS-0001,Computerised system validation report,2,Effective,01-Jan-2026,,
+VAL-ETL-0003,Computerised system validation report,1,Effective,01-Jan-2026,,
+EXCL-RULES-0001,Exclusion rules,1,Effective,01-Jan-2026,,05-Jan-2026 09:00
+QA-AI-GMP-0001,GMP assessment of the AI use,1,Effective,01-Jan-2026,,01-Dec-2026 09:00
+DPO-DPIA-0001,Data protection impact assessment,1,Effective,01-Jan-2026,,01-Dec-2026 09:00
+LEG-AIACT-0001,EU AI Act assessment,1,Effective,01-Jan-2026,,01-Dec-2026 09:00
+VAL-QMS-EXPORT-0002,Validation report: eQMS document list export,1,Effective,01-Jan-2026,,
+SOP-ATR-LIMS,Audit trail review procedure,2,Superseded,15-Jan-2025,31-Mar-2026,10-Jan-2025 09:40
+SOP-DATA-0007,Standard operating procedure,1,Superseded,01-Feb-2025,28-Feb-2026,27-Jan-2025 14:05
+SOP-HITL-0001,Standard operating procedure,2,Approved,15-Jan-2027,,20-Dec-2026 11:20
+WI-PRESS-0042,Work instruction: tablet press set-up,0.3,Draft,,,
+SOP-CLEAN-0009,Cleaning procedure (old),4,Obsolete,01-Mar-2022,30-Jun-2025,20-Feb-2022 10:00

@@ -1,0 +1,5 @@
+Batch,Test,Result,Unit,Specification,Analyst
+FX-24011,Assay,99.2,%,95.0-105.0,U-104
+FX-24011,Dissolution 30 min,91,%,Q=80,U-104
+FX-24019,Assay,100.6,%,95.0-105.0,U-101
+FX-24019,Dissolution 30 min,88,%,Q=80,U-101

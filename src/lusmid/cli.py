@@ -3,12 +3,14 @@
 Offline only: no network access, no telemetry, nothing uploaded (R15-03, R15-04).
 """
 import argparse
+import json
 import os
 import sys
 
 from . import SPEC_VERSION, __version__, use_gate
 from .package import load
 from .registry import REGISTRY, CheckResult, run_check
+from . import qms_import
 from .report import EXIT_ERROR, LEVELS, build_report, exit_code, level_number, qms_index_info, write_report
 
 
@@ -313,6 +315,38 @@ def _parser():
     fp = sub.add_parser("fingerprint", help="print the package fingerprint; keep it outside the package, for example in your "
                                             "quality system, and compare it later with --expect-hash")
     fp.add_argument("package", help="package folder")
+    q = sub.add_parser("qms-import", help="turn a document-list export from your eQMS (CSV or Excel report) into "
+                                          "qms_index.csv and qms_index.meta.json for --qms-index (R13-10)")
+    q.add_argument("export", help="the eQMS export: .csv, .xlsx or .xlsm")
+    q.add_argument("--show", action="store_true", help="only show the columns found and the suggested mapping")
+    q.add_argument("--mapping", metavar="FILE", help="a mapping file saved earlier with --save-mapping (same result every month)")
+    q.add_argument("--save-mapping", metavar="FILE", help="write the mapping used to this file, for the next export")
+    q.add_argument("--system", help="ID of your eQMS in the index, scheme:id, for example eqms:QMS-01")
+    q.add_argument("--set", action="append", default=[], metavar="FIELD=COLUMN", help="choose the export column for a field "
+                   "(fields: " + ", ".join(qms_import.FIELDS) + "); repeat as needed")
+    q.add_argument("--status", action="append", default=[], metavar="WORD=STATUS", help="what a status word of your eQMS "
+                   "means (" + ", ".join(qms_import.INDEX_STATUSES) + ")")
+    q.add_argument("--skip-status", action="append", default=[], metavar="WORD", help="leave out rows with this status, "
+                   "for example Draft")
+    q.add_argument("--sheet", help="Excel sheet to read (default: the first sheet with data)")
+    q.add_argument("--header-row", type=int, help="row number of the column names (default: found automatically)")
+    q.add_argument("--date-order", choices=["dmy", "mdy", "ymd"], help="for dates such as 03/04/2026: day-month-year "
+                   "(dmy) or month-day-year (mdy)")
+    q.add_argument("--utc-offset", help="time zone of times written without one, for example +00:00 or -05:00")
+    q.add_argument("--ref-id-template", help="how pointer IDs are made (default {document_id}@{version})")
+    q.add_argument("--pattern", action="append", default=[], metavar="FIELD=REGEX", help="take the document_id or "
+                   "version out of a combined value with a regular expression that has one group, for example "
+                   "document_id=^(\\S+) for 'QP-001 Quality manual', or version=-(\\d+)$ for 'PE 009-18'")
+    q.add_argument("--out", default="qms_index.csv", help="index file to write (default qms_index.csv)")
+    q.add_argument("--force", action="store_true", help="replace existing output files")
+    q.add_argument("--exported-at", help="date and time the eQMS report was run, with UTC offset (for the meta file)")
+    q.add_argument("--exported-by", help="individual ID of the person who ran the export (for the meta file)")
+    q.add_argument("--interface-doc", help="document number of the validation report covering this export interface")
+    q.add_argument("--interface-version", help="version of that validation report")
+    from .tools import available as _tools
+    from .tools.base import add_parser as _tool_parser
+    for _m in _tools():  # review tools (reconcile, audit-review, testdata, exchange, qualify): lusmid/tools/
+        _tool_parser(sub, _m)
     sub.add_parser("version", help="print the tool version and the versions of its dependencies")
     return p
 
@@ -436,6 +470,109 @@ def _run_fingerprint(a):
     return 0
 
 
+def _run_qms_import(a):
+    """lusmid qms-import: eQMS document-list export -> qms_index.csv (+ .meta.json). Exit 0 written, 1 problems
+    in the export (nothing written), 3 usage error."""
+    try:
+        with open(a.export, "rb") as f:
+            data = f.read()
+    except OSError as e:
+        _print(f"cannot read the export: {e}", file=sys.stderr)
+        return EXIT_ERROR
+    try:
+        found = qms_import.detect(data, a.export, a.sheet, (a.header_row - 1) if a.header_row else None)
+    except qms_import.ImportProblem as e:
+        _print(str(e), file=sys.stderr)
+        return 1
+    if a.mapping:
+        try:
+            with open(a.mapping, encoding="utf-8") as f:
+                prof = json.load(f)
+        except (OSError, ValueError) as e:
+            _print(f"cannot read the mapping file: {e}", file=sys.stderr)
+            return EXIT_ERROR
+    else:
+        prof = qms_import.default_profile(columns=found["suggested"])
+        prof["date_order"] = found["date_order_hint"]
+    for k, v in (("system", a.system), ("sheet", a.sheet), ("date_order", a.date_order), ("utc_offset", a.utc_offset),
+                 ("ref_id_template", a.ref_id_template)):
+        if v:
+            prof[k] = v
+    if a.header_row:
+        prof["header_row"] = a.header_row - 1
+    for item in a.set:
+        f, _, col = item.partition("=")
+        if f not in qms_import.FIELDS:
+            _print(f"--set: unknown field {f!r}; fields: {', '.join(qms_import.FIELDS)}", file=sys.stderr)
+            return EXIT_ERROR
+        if col:
+            prof["columns"][f] = col
+        else:
+            prof["columns"].pop(f, None)
+    for item in a.status:
+        w, _, st = item.partition("=")
+        prof.setdefault("status_words", {})[w] = st
+    prof["skip_statuses"] = list(prof.get("skip_statuses") or []) + a.skip_status
+    for item in a.pattern:
+        f, _, rx = item.partition("=")
+        prof.setdefault("patterns", {})[f] = rx
+    if a.show or not prof.get("system"):
+        _print(f"Header row {found['header_row']}" + (f", sheet {found['sheet']!r}" if found["sheet"] else "") +
+               f"; columns: {', '.join(found['columns'])}")
+        _print("Mapping (field -> export column):")
+        for fld in qms_import.FIELDS:
+            _print(f"  {fld:15} -> {prof['columns'].get(fld) or '(none)'}")
+        if found["status_words"]:
+            _print("Status words found: " + "; ".join(f"{w['word']} ({w['count']}) -> {w['maps_to']}" +
+                                                   ("" if w["known"] else " UNKNOWN") for w in found["status_words"]))
+        if found["needs_date_order"] and not prof.get("date_order"):
+            _print("Dates such as 03/04/2026 appear: give --date-order dmy or mdy.")
+        if not prof.get("system"):
+            _print("Give --system (the ID of your eQMS, for example eqms:QMS-01) to write the index.",
+                   file=None if a.show else sys.stderr)
+            return 0 if a.show else EXIT_ERROR
+        return 0
+    res = qms_import.run(data, a.export, prof, a.exported_at or "", a.exported_by or "", a.interface_doc or "",
+                         a.interface_version or "")
+    for n in res["notes"]:
+        _print(f"note: {n}")
+    for w in res["warnings"]:
+        _print(f"warning: {w}", file=sys.stderr)
+    if not res["ok"]:
+        _print(f"The export could not be converted ({len(res['errors'])} problem(s)); nothing was written:", file=sys.stderr)
+        for e in res["errors"][:50]:
+            _print(f"  - {e}", file=sys.stderr)
+        if len(res["errors"]) > 50:
+            _print(f"  ... and {len(res['errors']) - 50} more", file=sys.stderr)
+        return 1
+    meta_path = os.path.splitext(a.out)[0] + ".meta.json"
+    outs = [a.out] + ([meta_path] if not res["meta_problems"] else []) + ([a.save_mapping] if a.save_mapping else [])
+    clash = [p for p in outs if os.path.exists(p) and not a.force]
+    if clash:
+        _print(f"not replacing existing file(s) {', '.join(clash)}; use --force", file=sys.stderr)
+        return EXIT_ERROR
+    with open(a.out, "w", encoding="utf-8", newline="") as f:
+        f.write(res["csv"])
+    st = res["stats"]
+    _print(f"wrote {a.out}: {st['rows_written']} documents ({', '.join(f'{k} {v}' for k, v in st['by_status'].items())})"
+           + (f"; {st['rows_skipped_by_status']} left out by status" if st["rows_skipped_by_status"] else ""))
+    if res["meta_problems"]:
+        _print(f"{meta_path} was not written; for Level 2 and above it needs:", file=sys.stderr)
+        for m in res["meta_problems"]:
+            _print(f"  - {m}", file=sys.stderr)
+    else:
+        with open(meta_path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(res["meta_json"])
+        _print(f"wrote {meta_path}")
+    if a.save_mapping:
+        with open(a.save_mapping, "w", encoding="utf-8", newline="\n") as f:
+            json.dump(prof, f, indent=2, ensure_ascii=False)
+            f.write("\n")
+        _print(f"wrote {a.save_mapping} (mapping sha256 {st['profile_sha256'][:16]}...)")
+    _print(f"use it: lusmid validate <package> --qms-index {a.out}")
+    return 0
+
+
 def _run_diff(a):
     import json
     from . import versions
@@ -457,6 +594,9 @@ def _run_diff(a):
 
 def main(argv=None):
     a = _parser().parse_args(argv)
+    if getattr(a, "_tool", None) is not None:
+        from .tools.base import run_cli
+        return run_cli(a)
     if a.cmd == "validate":
         return _run_validate(a)
     if a.cmd == "fingerprint":
@@ -510,6 +650,8 @@ def main(argv=None):
             _print(f"warning: {w}", file=sys.stderr)
         _print("Keep the sealed test package in the controlled repository only (R6-43).")
         return 0
+    if a.cmd == "qms-import":
+        return _run_qms_import(a)
     if a.cmd == "version":
         from .report import dependency_versions
         _print(f"lusmid {__version__} (specification {SPEC_VERSION}, draft)")

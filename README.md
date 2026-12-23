@@ -409,6 +409,8 @@ developers' build notes.
 | `lusmid diff OLD NEW` | Schema diff between two versions of a package: breaking or not, and the version increase it needs (R14-05) |
 | `lusmid seal PACKAGE --dev-out DIR --test-out DIR` | Module C: splits a `full` Level 3 package into a development package and a sealed test package (R6-43). `--code-ref REF_ID` names the pointer written into the seal activity. See "Level 3+C (module C)" above |
 | `lusmid gate PACKAGE` | The fail-safe use gate (spec 6.17): may this data be used with the declared AI? See "Use gate" below |
+| `lusmid qms-import EXPORT` | Turns the document-list export of your eQMS (CSV or Excel) into `qms_index.csv` and `qms_index.meta.json` for `--qms-index`. Nothing partial is written: any unclear row stops the run. See [docs/QMS_IMPORT.md](docs/QMS_IMPORT.md) |
+| `lusmid reconcile`, `audit-review`, `testdata`, `exchange`, `qualify` | Review tools beside the checks. See "Review tools" below |
 | `lusmid version` | Prints the tool version and the installed versions of its dependencies |
 
 Options for `lusmid validate`:
@@ -424,6 +426,20 @@ Options for `lusmid validate`:
 | `--out DIR` | Folder for the report files |
 | `--no-report` | Prints only; writes no report file |
 | `--quiet` | Prints only the checks that did not pass, the notes and the result lines. Checks out of scope for the package are counted, not listed |
+
+### Review tools
+
+Five review aids work on exported files. They never change the level of a package, and they can miss problems. Each one writes a report with the SHA-256 of every file it read (`--json`, or `--html` for a printable report with a sign-off box). Run `lusmid <command> --help` for the options.
+
+| Command | What it does |
+| --- | --- |
+| `lusmid reconcile` | Data move check: compares the export made before a transfer, migration or archive with the export made after it. Missing, added and changed records, lost or emptied columns, and a fingerprint of each data set. [docs/tools/RECONCILE.md](docs/tools/RECONCILE.md) |
+| `lusmid audit-review` | Audit trail review aid: flags entries for a closer look (changes without a reason, results changed after entry, reprocessing, changes after approval, shared accounts, audit-trail or clock changes, time problems) and makes a worksheet. [docs/tools/AUDIT_REVIEW.md](docs/tools/AUDIT_REVIEW.md) |
+| `lusmid testdata` | AI test data check: rows and IDs in both training and test data, subgroups too small for the confidence you need, generated rows. [docs/tools/TESTDATA.md](docs/tools/TESTDATA.md) |
+| `lusmid exchange` | Partner exchange: makes a manifest of files sent to a partner, or checks received files against it. It does not sign. [docs/tools/EXCHANGE.md](docs/tools/EXCHANGE.md) |
+| `lusmid qualify` | Qualification kit: records what is installed (one installation fingerprint) and runs the 31 Level 1 conformance cases. It supports your own qualification; it is not a validation |
+
+The same tools, and the LUSMID checks, also run in a web browser without uploading anything: see [checker/README.md](checker/README.md).
 
 ### Release (gmp_record, in GMP use)
 
@@ -654,6 +670,8 @@ counts, never test record IDs, because the development package's report must nam
 | `examples/` | The two example packages (see "Try it on the examples") and the fictional module C package set `fictional_tablet_plant_set/` |
 | `conformance/` | Level 1: one good package and 27 broken copies (P1-RPT-01 is checked through a report hook on `good`). `conformance/level2/`: `fixtures/` holds two good packages (`good_gmp`, `good_public`) and 34 broken copies, each failing only its own check; `previous/` holds an earlier version for P1-VER-01; plus a QMS index. `conformance/level3/`: `fixtures/` holds a good package per dataset role (`good_development`, `good_test`, `good_monitoring`, `good_full`) and `good_gmp`, and 21 broken copies, each failing (or warning on) only its own check; `qms/` holds each fixture's QMS index. `conformance/level3c/`: two good package sets (`good`, `good_supplier`) and 11 broken sets, each failing only its own P3C check, run 14 times (the good set also without `--custody-env`). Each has an `expected.json` |
 | `templates/` | Empty descriptor, field and card templates |
+| `checker/` | The browser checker: screens, build script and browser test (see `checker/README.md`) |
+| `docs/QMS_IMPORT.md`, `docs/tools/` | QMS import and the review tools |
 | `scripts/` | Generators for the examples, fixtures and templates. `interop_check.py`, `interop_l2.py`, `interop_l3.py` and `interop_l3c.py` run the outside-tools tests; `input_sweep.py` and `scale_check.py` the Stage 4 robustness runs |
 | `tests/` | The test suite |
 | `build/` | Build plans, token log, spec issues list, outside-tools results, input sweep and scale results, Stage 1 to 4 summaries |

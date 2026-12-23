@@ -1,0 +1,19 @@
+"Audit trail report, CDS-02 (fictional)"
+Exported 2026-11-05 09:00
+
+Date/Time,User,Action,Record,Field,Old Value,New Value,Reason
+2026-11-03 08:01:12,U-201,Login,,,,,
+2026-11-03 08:15:40,U-201,Create,SMP-1001,Result,,99.1,
+2026-11-03 08:20:02,U-201,Modify,SMP-1001,Result,99.1,100.4,
+2026-11-03 08:21:30,U-201,Manual integration,SMP-1001,Peak area,15230,15911,Baseline drift
+2026-11-03 09:02:11,U-305,Approve,SMP-1001,,,,Reviewed
+2026-11-03 09:40:55,U-201,Modify,SMP-1001,Result,100.4,100.1,Typo
+2026-11-03 10:05:00,admin,Modify,SMP-1002,Result,98.7,99.0,Correction
+2026-11-03 10:06:19,U-201,Delete,SMP-1003,Injection 2,,,
+2026-11-03 10:30:00,admin,Audit trail disabled,System,,On,Off,Maintenance
+2026-11-03 10:31:45,admin,Audit trail enabled,System,,Off,On,Maintenance
+2026-11-03 10:12:00,U-118,Reprocess,SMP-1004,Result,97.0,98.2,New method version
+2026-11-03 11:00:03,,Modify,SMP-1005,Result,96.4,96.9,Recalculated
+2026-11-03 22:47:10,U-118,Modify,SMP-1006,Assay,99.8,101.2,Dilution corrected
+2026-11-04 08:05:00,U-305,Approve,SMP-1004,,,,Reviewed
+2026-11-04 08:30:00,U-201,Create,SMP-1007,Result,,98.5,
