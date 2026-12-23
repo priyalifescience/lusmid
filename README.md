@@ -61,6 +61,17 @@
 
 Install, use and read the result, with the real commands and real results from a fresh download on Windows 11. Subtitles are in the picture. The voice was made with Kokoro, an AI text-to-speech model.
 
+## Watch the checker guide
+
+<p align="center"><a href="https://priyalifescience.com/lusmid/guides#checker"><img src="docs/img/checker-guide-poster.jpg" width="100%" alt="LUSMID checker guide, 7 minutes 7 seconds: set up the browser checker, run a check, read every result, save the PDF report and use the six review tools. Click to watch."></a></p>
+
+<p align="center">
+  <a href="https://priyalifescience.com/lusmid/guides#checker"><img alt="Watch the 7-minute checker guide" src="https://img.shields.io/badge/watch-7--minute%20checker%20guide-86BC24?style=for-the-badge&labelColor=111111"></a>
+  <a href="https://github.com/priyalifescience/lusmid/releases/download/v0.1.0-draft/LUSMID_Checker_Guide_0.1.mp4"><img alt="Download the MP4, 79 MB" src="https://img.shields.io/badge/download-MP4%2C%2079%20MB-86BC24?style=for-the-badge&labelColor=111111"></a>
+</p>
+
+The browser checker in [`checker/`](checker/README.md): set it up from a fresh download, run the checks, read every page, save the PDF report, make a QMS index and use the five review tools. Real screens from Windows 11; the data in them is made up. Subtitles are in the picture. The voice was made with Kokoro, an AI text-to-speech model.
+
 ## Documents
 
 | Document | What it is for | Read | Edit |

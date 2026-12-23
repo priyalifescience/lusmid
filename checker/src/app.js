@@ -41,7 +41,11 @@
   function plural(n, w) { return n + " " + w + (n === 1 ? "" : "s"); }
   function bytes(n) { return n < 1024 ? n + " B" : n < 1048576 ? (n / 1024).toFixed(1) + " KB" : (n / 1048576).toFixed(1) + " MB"; }
   function num(n) { return Number(n || 0).toLocaleString("en-GB"); }
-  function sentence(s) { s = String(s || ""); return s ? s.charAt(0).toUpperCase() + s.slice(1) + (/[.!?)]$/.test(s) ? "" : ".") : ""; }
+  function sentence(s) {
+    s = String(s || ""); if (!s) return "";
+    var w = s.split(/\s/)[0], code = /[._$\/#]/.test(w.replace(/[.,:;]$/, "")) || /[a-z][A-Z]/.test(w); // file names and code words keep their case
+    return (code ? s : s.charAt(0).toUpperCase() + s.slice(1)) + (/[.!?)]$/.test(s) ? "" : ".");
+  }
   /* a raised key: icon block on the left, then the words */
   function btn(label, icon, cls, onClick) {
     var b = el("button", "btn" + (cls ? " " + cls : "")); b.type = "button";
@@ -1495,7 +1499,7 @@
   function renderDraft() {
     var tb = clear($("r-notes"));
     draftItems.forEach(function (x, i) {
-      var tr = el("tr"); tr.appendChild(el("td", "rn", String(i + 1))); tr.appendChild(el("td", "mono", x.file)); tr.appendChild(el("td", null, x.what)); tr.appendChild(el("td", "mono", x.check || "\u2013"));
+      var tr = el("tr"); tr.appendChild(el("td", "rn", String(i + 1))); tr.appendChild(el("td", "mono", x.file)); tr.appendChild(el("td", null, x.what)); tr.appendChild(el("td", "mono nw", x.check || "\u2013"));
       var tc = el("td", "stc"); tc.appendChild(el("span", "st " + (x.st === "To complete" ? "open" : "advisory"), x.st)); tr.appendChild(tc); tb.appendChild(tr);
     });
   }

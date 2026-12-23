@@ -363,6 +363,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
 .grid td.mono{font-family:var(--fm);font-size:14px;overflow-wrap:anywhere}
 .grid td.cited div{overflow-wrap:anywhere}
 .grid code{white-space:nowrap}
+.grid td.nw{white-space:nowrap;overflow-wrap:normal}
 .grid td.cited div{font-family:var(--fm);font-size:13.5px}
 .grid td.cited div.more{font-family:var(--f);color:var(--mut)}
 .pager{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-left:auto}

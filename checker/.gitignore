@@ -2,3 +2,4 @@ node_modules/
 wheels/*.whl
 site/
 test_output/
+package-lock.json
