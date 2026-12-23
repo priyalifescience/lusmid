@@ -835,7 +835,7 @@
     var box = clear($("t-inputs")), st = tState(sp.module);
     sp.inputs.forEach(function (inp) {
       if (/command line only/i.test(inp.label)) return;
-      var d = el("div", "t-in"); d.appendChild(el("span", null, inp.label + (inp.required ? "" : " (optional)")));
+      var d = el("div", "t-in"); d.appendChild(el("span", null, inp.label + (inp.required || /optional/i.test(inp.label) ? "" : " (optional)")));
       var have = (st.files[inp.id] || []).length, names = have ? st.files[inp.id].map(function (f) { return f.name; }) : (PREVIEW && st.sampleNames && st.sampleNames[inp.id] || []);
       var row = el("div", "fbtn"), fn = el("span", "fn" + (names.length ? "" : " empty"), names.length ? names.join(", ") : "No file chosen");
       if (have) { fn.title = tPickedText(st.files[inp.id], st.cols[inp.id]); }
