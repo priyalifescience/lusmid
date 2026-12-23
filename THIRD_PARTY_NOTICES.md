@@ -47,6 +47,46 @@ The files are provided by their publishers "as is", without warranties. The warr
 
 `examples/airmid_cso_pharma_exports/` holds table TSM10 from the Central Statistics Office, Ireland (CC BY 4.0), as reshaped by Airmid Éireann. See the README in that folder. All other example data is fictional and under CC0 1.0.
 
+## Browser checker (`checker/`)
+
+The browser checker stores only its own screens, build script and tests in this repository. When it is built
+(`checker/build_site.py`), it downloads and bundles the following software made by others. Each package keeps its
+own licence; the build checks the SHA-256 of every file and writes this list again as `THIRD_PARTY.txt` next to the
+page.
+
+| Software | Version | Licence |
+| --- | --- | --- |
+| Pyodide (Python 3.14.2 for WebAssembly) | 314.0.8 | MPL-2.0 |
+| attrs | 26.1.0 | MIT |
+| jsonschema | 4.26.0 | MIT |
+| jsonschema-specifications | 2025.9.1 | MIT |
+| micropip | 0.11.1 | MPL-2.0 |
+| numpy | 2.4.6 | BSD-3-Clause (with 0BSD, MIT, Zlib and CC0-1.0 parts) |
+| packaging | 26.1 | Apache-2.0 or BSD-2-Clause |
+| pandas | 3.0.2 | BSD-3-Clause |
+| pyarrow | 22.0.0 | Apache-2.0 |
+| pyodide-unix-timezones | 1.0.0 | MIT |
+| pyrsistent | 0.20.0 | MIT |
+| python-dateutil | 2.9.0.post0 | Apache-2.0 or BSD-3-Clause |
+| pytz | 2026.1.post1 | MIT |
+| PyYAML | 6.0.3 | MIT |
+| referencing | 0.37.0 | MIT |
+| rpds-py | 0.30.0 | MIT |
+| six | 1.17.0 | MIT |
+| typing_extensions | 4.15.0 | PSF-2.0 |
+| et_xmlfile | 2.0.0 | MIT |
+| isodate | 0.7.2 | BSD-3-Clause |
+| openpyxl | 3.1.5 | MIT |
+| owlrl | 7.6.2 | W3C Software Notice and License (2015) |
+| prettytable | 3.19.0 | BSD-3-Clause |
+| pyparsing | 3.3.4 | MIT |
+| pyshacl | 0.40.2 | Apache-2.0 |
+| rdflib | 7.6.0 | BSD-3-Clause |
+| wcwidth | 0.2.13 | MIT |
+
+The made-up sample files in `checker/src/tool_samples/` and `checker/src/example_qms_export.csv` were written for
+LUSMID and contain no real company, person or record.
+
 ## Notes
 
 1. W3C does not say which of its licences covers these two vocabulary files. The stricter one, the Document License, is followed here: the files are unchanged, and the link, copyright line and status are given.
