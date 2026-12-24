@@ -1105,7 +1105,8 @@
     var met = conf && claimed && conf === claimed;
     var gs = gate && gate.status, gword = gateWord(gs), nr = (gate && gate.reasons || []).length;
     var ps = rep.pointers || [], rs = ps.filter(function (x) { return x.status === "resolved"; }).length;
-    var passed = k.pass + k.advisory + k["n/a-justified"], nf = k.fail + k.warn + k.open, noted = k.advisory + k["n/a-justified"];
+    // "Passed" means one thing on every screen, in the CSV, in the PDF and in the command line: the check ran and found nothing wrong.
+    var passed = k.pass, nf = k.fail + k.warn + k.open, noted = (k.advisory ? ". " + k.advisory + " for information" : "") + (k["n/a-justified"] ? (k.advisory ? ", " : ". ") + k["n/a-justified"] + " not applicable" : "");
 
     // 2. result and required actions
     var ab = clear($("d-answer")), pl = lastPlain, rb = el("div", "res-box " + pl.cls);
@@ -1125,19 +1126,19 @@
     LEVELS.forEach(function (L) {
       var cs = checks.filter(function (c) { return levelOf(c) === L; }); if (!cs.length) return;
       var kk = counts(cs), li = el("li"), nm = el("div", "nm", "Level " + L); nm.appendChild(el("span", null, LEVEL_SUB[L])); li.appendChild(nm);
-      var good = kk.pass + kk.advisory + kk["n/a-justified"];
-      li.appendChild(sbar([["passed", good, "pass"], ["warnings", kk.warn, "warn"], ["failed", kk.fail, "fail"], ["waiting", kk.open, "open"], ["not run", kk["not-run"], "nr"]], "Level " + L));
-      li.appendChild(el("span", "ct", good + " / " + cs.length));
+      li.appendChild(sbar([["passed", kk.pass, "pass"], ["for information", kk.advisory, "info"], ["not applicable", kk["n/a-justified"], "na"], ["warnings", kk.warn, "warn"], ["failed", kk.fail, "fail"], ["waiting", kk.open, "open"], ["not run", kk["not-run"], "nr"]], "Level " + L));
+      li.appendChild(el("span", "ct", kk.pass + " / " + cs.length));
       li.appendChild(conf && RANK[L] <= RANK[conf] ? el("span", "st pass", "Met") : kk.inScope ? el("span", "st warn", "Not met") : el("span", "st notrun", "Not claimed"));
       lv.appendChild(li);
     });
     cb.appendChild(lv);
+    if (k.advisory || k["n/a-justified"]) cb.appendChild(el("p", "lv-note", "A level can be met when some of its checks are for information or do not apply."));
 
     // 4. summary of results
     kpis($("d-kpis"), [
       ["Level confirmed", conf ? "Level " + conf : "None", claimed ? "Level " + claimed + " claimed, " + (met ? "met" : "not met") : "No level claimed", met ? "ok" : conf ? "mid" : "bad"],
       ["AI use gate", gword, gs === "no_block_found" ? "No blocking rule. Not an approval." : gs === "no_ai_use_declared" ? "No AI use declared" : plural(nr, "reason") + " to solve", gs === "no_block_found" ? "ok" : gs === "no_ai_use_declared" ? "mid" : "bad"],
-      ["Checks passed", passed + " / " + k.inScope, "In scope" + (noted ? ", " + noted + " with a note" : ""), k.fail ? "bad" : k.warn || k.open ? "mid" : "ok"],
+      ["Checks passed", passed + " / " + k.inScope, "In scope" + noted, k.fail ? "bad" : k.warn || k.open ? "mid" : "ok"],
       ["Need attention", String(nf), k.fail + " failed, " + plural(k.warn, "warning") + ", " + k.open + " waiting", k.fail ? "bad" : nf ? "mid" : "ok"],
       ["Evidence resolved", ps.length ? rs + " / " + ps.length : "None", ps.length ? "Found in the QMS index" : "No evidence pointers", !ps.length ? "none" : rs === ps.length ? "ok" : "mid"]]);
 
@@ -1545,7 +1546,7 @@
       else todo.push(A("Open the findings to see what is missing", null, toFind, !ug9only), A("Add it under Additional QA information and check again", "For example the QMS index.", ["New check", "plus", function () { focusField("o-qms"); }]));
       ug9only = false;
     } else if (conf) {
-      cls = "ok"; head = "Ready at Level " + conf + ": every check in scope passed.";
+      cls = "ok"; head = "Ready at Level " + conf + ": no check in scope failed.";
       say = nw ? plural(nw, "warning") + " for a reviewer to look at." : "No failures and no warnings.";
       todo = [A("Fill in Review and sign-off, then save the PDF report", "File it with your quality records.", ["Save PDF report", "down", printReport], true),
         A("Keep the package fingerprint in your quality system", "It is shown on the AI use gate page.", ["Open AI use gate", "shield", function () { go("gate"); }])];
@@ -1603,10 +1604,10 @@
     var s1 = rsec(box, 1, "Result and required actions"), pl = lastPlain || {};
     var ans = el("div", "rp-answer " + (pl.cls || "")); ans.appendChild(el("p", "h", pl.head || "")); ans.appendChild(el("p", null, pl.say || ""));
     ans.appendChild(el("p", "g", pl.g ? pl.g[1] : "")); s1.appendChild(ans);
-    var kt = rtable(["Level claimed", "Level confirmed", "AI use gate", "In scope", "Passed", "Failed", "Warnings", "Info only", "Waiting", "Not run"], "rp-num");
+    var kt = rtable(["Level claimed", "Level confirmed", "AI use gate", "In scope", "Passed", "Failed", "Warnings", "For info", "Not applicable", "Waiting", "Not run"], "rp-num");
     var claimed = rep.level_claimed == null ? "none" : String(rep.level_claimed), conf = rep.level_confirmed ? String(rep.level_confirmed) : "none";
     var gs = gate && gate.status, gw = gs === "no_block_found" ? "No block found" : gs === "no_ai_use_declared" ? "Not cleared (no AI use declared)" : "Closed: do not use";
-    var tr = el("tr"); [claimed, conf, gw, checks.filter(function (c) { return c._group === "in_scope"; }).length, (s.pass || 0) + (s["n/a-justified"] || 0), s.fail || 0, s.warn || 0, s.advisory || 0, nOpen, (s["not-run"] || 0) - nOpen]
+    var tr = el("tr"); [claimed, conf, gw, checks.filter(function (c) { return c._group === "in_scope"; }).length, s.pass || 0, s.fail || 0, s.warn || 0, s.advisory || 0, s["n/a-justified"] || 0, nOpen, (s["not-run"] || 0) - nOpen]
       .forEach(function (v) { cell(tr, "td", String(v)); });
     kt.tBodies[0].appendChild(tr); s1.appendChild(kt);
     if (pl.todo && pl.todo.length) { s1.appendChild(el("h3", null, "Required actions")); var ol = el("ol"); pl.todo.forEach(function (t) { ol.appendChild(el("li", null, t.t + (t.d ? ". " + t.d : ""))); }); s1.appendChild(ol); }
@@ -1616,18 +1617,19 @@
       var sd = rsec(box, n++, "Items to complete"), dt = rtable(["File", "What to fill in or check", "Check", "Status"]);
       draftItems.forEach(function (x) { var r = el("tr"); [x.file, x.what, x.check, x.st].forEach(function (v) { cell(r, "td", v); }); dt.tBodies[0].appendChild(r); }); sd.appendChild(dt);
     }
-    var sl = rsec(box, n++, "Checks per level"), lt = rtable(["Level", "Checks", "In scope", "Passed", "Failed", "Warnings", "Waiting for input", "Not run"], "rp-num");
+    var sl = rsec(box, n++, "Checks per level"), lt = rtable(["Level", "Checks", "In scope", "Passed", "Failed", "Warnings", "For info", "Not applicable", "Waiting", "Not run"], "rp-num");
     LEVELS.forEach(function (L) {
       var cs = checks.filter(function (c) { return levelOf(c) === L; }); if (!cs.length) return;
       var ins = cs.filter(function (c) { return c._group === "in_scope"; });
       var r = el("tr"); [LEVEL_NAME[L], cs.length, ins.length,
-        ins.filter(function (c) { return ["pass", "n/a-justified", "advisory"].indexOf(c.status) >= 0; }).length,
+        ins.filter(function (c) { return c.status === "pass"; }).length,
         ins.filter(function (c) { return c.status === "fail"; }).length, ins.filter(function (c) { return c.status === "warn"; }).length,
+        ins.filter(function (c) { return c.status === "advisory"; }).length, ins.filter(function (c) { return c.status === "n/a-justified"; }).length,
         ins.filter(isOpen).length, cs.length - ins.length].forEach(function (v) { cell(r, "td", String(v)); });
       lt.tBodies[0].appendChild(r);
     });
     sl.appendChild(lt);
-    sl.appendChild(el("p", "rp-small", "Passed includes checks reported for information and checks that do not apply with a reason. Not run = above the claimed level or out of scope."));
+    sl.appendChild(el("p", "rp-small", "Passed = the check ran and found nothing wrong. For info = a reviewer should read it. Not applicable = the check does not apply, with a reason. These two do not stop a level. Not run = above the claimed level or out of scope."));
 
     var sf = rsec(box, n++, "Findings"), items = findingItems(rep);
     if (!items.length) sf.appendChild(el("p", null, "Nothing failed, there are no warnings, and every check in scope ran."));

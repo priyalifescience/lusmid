@@ -55,8 +55,10 @@ try {
   // 6. PDF report
   await ev("location.hash='#/dashboard';await W(200);document.body.dataset.print='report';window.dispatchEvent(new Event('beforeprint'))");
   const pdf = await cmd("Page.printToPDF", { printBackground: true, preferCSSPageSize: true }); writeFileSync(join(dir, "v9_report.pdf"), Buffer.from(pdf.data, "base64"));
-  const sec = await ev("const n=QA('#print-report .rp-sec').length;window.dispatchEvent(new Event('afterprint'));return n");
-  ok("PDF report builds", sec >= 8, sec + " sections, " + Math.round(pdf.data.length * 0.75 / 1024) + " KB");
+  const sec = await ev("const n=QA('#print-report .rp-sec').length,nums=t=>[...t.tBodies[0].rows].map(r=>[...r.cells].map(c=>+c.textContent)),ts=QA('#print-report table.rp-num'),a=nums(ts[0])[0].slice(3),b=nums(ts[1]).map(r=>r.slice(2));window.dispatchEvent(new Event('afterprint'));return {n,a,b,tile:QA('#d-kpis .kpi').map(k=>k.textContent).find(x=>/Checks passed/.test(x)),lv:QA('#d-checks .ct').map(x=>+x.textContent.split('/')[0]),mx:QA('#d-matrix td.c-pass').map(x=>+(x.querySelector('a')||{}).textContent||0),reg:+$('r-tiles').querySelector('.big').textContent}");
+  // "Passed" is the same number on the dashboard, in the register and in the PDF, and the counts of the PDF add up to the checks in scope
+  const add = x => x.reduce((s, v) => s + v, 0), P = sec.a[1], seen = [add(sec.lv), add(sec.mx), sec.reg, add(sec.b.map(r => r[1])), +/(\d+) \/ \d+/.exec(sec.tile)[1]];
+  ok("PDF report builds, with the same counts as the screens", sec.n >= 8 && seen.every(v => v === P) && add(sec.a.slice(1, 7)) === sec.a[0] && sec.b.every(r => add(r.slice(1, 7)) === r[0]), "passed " + P + " of " + sec.a[0] + " | " + seen.join(",") + " | " + sec.n + " sections, " + Math.round(pdf.data.length * 0.75 / 1024) + " KB");
   // 6b. data integrity record: files checked with SHA-256, report ID = SHA-256 of the JSON download; CSV export
   const rec = await ev(`document.body.dataset.print='report';window.dispatchEvent(new Event('beforeprint'));
     const sec=QA('#print-report .rp-sec').find(s=>/Files checked/.test(s.querySelector('h2').textContent));

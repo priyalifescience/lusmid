@@ -339,7 +339,8 @@ Don't:
 
 - Package: `lusmid-example-fictional-tablet-plant`, version 0.3.0+data.2026-12-08, record class gmp_record, claims
   Level 3, confirmed Level 2 (Level 3 claim not met).
-- Checks: 96 in LUSMID, 84 in scope, 83 passed, 0 failed, 0 warnings, 1 waiting for input (P2-REL-01), 12 not run.
+- Checks: 96 in LUSMID, 84 in scope, 80 passed, 2 for information, 1 not applicable, 0 failed, 0 warnings,
+  1 waiting for input (P2-REL-01), 12 not run.
 - AI use gate: Closed, 1 reason. Evidence: 42 of 42 pointers resolved.
 - Data move check sample: 40 rows before, 40 after; 1 record missing, 1 added, 1 changed, 1 column now empty.
 - Audit trail review sample: 15 entries, 5 users, 8 records, 11 flagged (F1 to F10 counts).
@@ -373,8 +374,8 @@ page numbers "Page X of Y" in the footer, tables with repeated headers, a "Files
 
 ## Notes on the build
 
-- **Level reached** and **Checks passed** count checks for information and checks that do not apply (with a reason) as passed,
-  so the two always agree.
+- **Passed** has one meaning on every screen, in the CSV, in the PDF and in the command line: the check ran and found nothing
+  wrong. Checks for information and checks that do not apply (with a reason) are counted on their own. They do not stop a level.
 - The cells of **Summary of results** are flat information, not links. The matrix numbers and the **Open** keys go to the pages.
 - On **Findings**, **Check again** is shown only where the browser can run the check again. It is never shown under P2-REL-01:
   the release check runs only in the command-line tool.

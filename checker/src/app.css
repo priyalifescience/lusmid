@@ -197,6 +197,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
 .lvls{list-style:none;margin:0;padding:0}
 .lvls li{display:grid;grid-template-columns:minmax(0,9.5em) minmax(80px,1fr) auto auto;gap:14px;align-items:center;padding:13px 20px 13px 24px;border-bottom:1px solid var(--rule)}
 .lvls li:last-child{border-bottom:0}
+.lv-note{margin:0;padding:10px 24px 12px;border-top:1px solid var(--rule);font-size:14px;color:var(--ink2)}
 .lvls .nm{font-weight:600}
 .lvls .nm span{display:block;font-weight:400;font-size:14px;color:var(--mut)}
 .lvls .ct{font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:4.5em;text-align:right}
@@ -544,7 +545,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
 .rp-t thead th{background:#EBECE7;font-weight:600;font-size:8.5pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .rp-t thead{display:table-header-group}
 .rp-t tr{break-inside:avoid}
-.rp-num th,.rp-num td{text-align:center;overflow-wrap:break-word}
+.rp-num th,.rp-num td{text-align:center;overflow-wrap:break-word;padding-left:3px !important;padding-right:3px !important}
 .rp-all td.id{font-family:Consolas,monospace;white-space:nowrap}
 .rp-files th:nth-child(1){width:36%}.rp-files th:nth-child(2){width:11%}
 .rp-files td:nth-child(3){font-family:Consolas,monospace;font-size:8pt}
